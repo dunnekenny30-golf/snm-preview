@@ -7,6 +7,7 @@ window.SNM_DATA = {
    "category": "Firearm & Blade Care",
    "order": 1,
    "hasProducts": true,
+   "logo": "gun-butter.svg",
    "productCount": 6
   },
   {
@@ -15,6 +16,7 @@ window.SNM_DATA = {
    "category": "Firearm & Blade Care",
    "order": 2,
    "hasProducts": true,
+   "logo": "seal-1.svg",
    "productCount": 3
   },
   {
@@ -23,6 +25,7 @@ window.SNM_DATA = {
    "category": "Shooting Targets",
    "order": 3,
    "hasProducts": true,
+   "logo": "infinite-defense.svg",
    "productCount": 7
   },
   {
@@ -31,14 +34,16 @@ window.SNM_DATA = {
    "category": "Tactical Gear",
    "order": 4,
    "hasProducts": true,
+   "logo": "goon-tape.svg",
    "productCount": 2
   },
   {
-   "name": "Gripster",
+   "name": "GRPSTR",
    "slug": "gripster",
    "category": "Shooting Sports",
    "order": 5,
    "hasProducts": true,
+   "logo": "gripster.svg",
    "productCount": 1
   },
   {
@@ -47,6 +52,7 @@ window.SNM_DATA = {
    "category": "Cycling",
    "order": 6,
    "hasProducts": true,
+   "logo": "gup.svg",
    "productCount": 2
   },
   {
@@ -55,6 +61,7 @@ window.SNM_DATA = {
    "category": "Body Care",
    "order": 7,
    "hasProducts": true,
+   "logo": "squeaky-cheeks.svg",
    "productCount": 3
   },
   {
@@ -63,38 +70,52 @@ window.SNM_DATA = {
    "category": "Games & Fitness",
    "order": 8,
    "hasProducts": true,
+   "logo": "boulder-ball.svg",
    "productCount": 1
   },
   {
-   "name": "Cyclowax",
-   "slug": "cyclowax",
-   "category": "Cycling",
+   "name": "ARID Manufacturing",
+   "slug": "arid",
+   "category": "Tactical Gear",
    "order": 9,
-   "hasProducts": false,
-   "productCount": 0
+   "hasProducts": true,
+   "logo": "arid.png",
+   "productCount": 2
+  },
+  {
+   "name": "SnapPoint",
+   "slug": "snappoint",
+   "category": "Shooting Sports",
+   "order": 10,
+   "hasProducts": true,
+   "logo": "snappoint.svg",
+   "productCount": 2
   },
   {
    "name": "Infant Dry",
    "slug": "infant-dry",
    "category": "Body Care",
-   "order": 10,
-   "hasProducts": false,
-   "productCount": 0
+   "order": 11,
+   "hasProducts": true,
+   "logo": "infant-dry.svg",
+   "productCount": 3
   },
   {
-   "name": "Snappoint",
-   "slug": "snappoint",
-   "category": "Shooting Sports",
-   "order": 11,
+   "name": "Cyclowax",
+   "slug": "cyclowax",
+   "category": "Cycling",
+   "order": 12,
    "hasProducts": false,
+   "logo": "cyclowax.svg",
    "productCount": 0
   },
   {
    "name": "Hunter Constantine",
    "slug": "hunter-constantine",
    "category": "Apparel",
-   "order": 12,
+   "order": 13,
    "hasProducts": false,
+   "logo": "hunter-constantine.svg",
    "productCount": 0
   }
  ],
@@ -655,8 +676,8 @@ window.SNM_DATA = {
   {
    "asin": "B0GXJ626F7",
    "name": "GRPSAUCE Liquid Grip Enhancer — 50 ml",
-   "slug": "gripster-grpsauce-liquid-grip-enhancer-50-ml",
-   "brand": "Gripster",
+   "slug": "grpstr-grpsauce-liquid-grip-enhancer-50-ml",
+   "brand": "GRPSTR",
    "brandSlug": "gripster",
    "category": "Shooting Sports",
    "fullTitle": "GRPSAUCE Liquid Chalk Alternative for Shooting Sports | Clear Drying Grip Enhancer for Pistols & Rifles | Non-Corrosive, Gun-Safe | No Chalk Residue | Competition Ready | 50ml Carabiner Clip Bottle",
@@ -868,6 +889,188 @@ window.SNM_DATA = {
    "parent": "B0GNLWVZRW",
    "variantLabel": "",
    "priceFlag": false
+  },
+  {
+   "asin": "B0DSJXV9LH",
+   "name": "A.R.S. Mod 1 Rifle Sling",
+   "brand": "ARID Manufacturing",
+   "fullTitle": "A.R.S. Mod 1 Rifle Sling - Heavy Duty, Mil-Spec Hardware, Two-Point Tactical Design, Rapid Adjustment - Made in USA, Berry Compliant",
+   "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+   "gallery": [],
+   "price": 39.99,
+   "listPrice": 0,
+   "rating": 5.0,
+   "ratingCount": 3,
+   "shortDesc": "Two-point tactical rifle sling with all-metal mil-spec hardware and rapid adjustment. Made in USA, Berry compliant.",
+   "features": [
+    "Berry compliant and made in USA",
+    "NIR/IR signature reduction for low-light use",
+    "Durable military-grade all-metal hardware",
+    "Streamlined self-stowing design"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "arid-manufacturing-a-r-s-mod-1-rifle-sling",
+   "brandSlug": "arid",
+   "category": "Tactical Gear",
+   "buyUrl": "https://www.amazon.com/dp/B0DSJXV9LH?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B0GPFKGP4V",
+   "name": "Rail System Overwrap — Picatinny Rail Cover",
+   "brand": "ARID Manufacturing",
+   "fullTitle": "Rail System Overwrap Camo Italian Vegetato – Universal Picatinny Rail Cover I Removable I NIR Compliant I Fire Retardant I Reversible I Berry Compliant I USA Made",
+   "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+   "gallery": [],
+   "price": 29.99,
+   "listPrice": 0,
+   "rating": 0,
+   "ratingCount": 0,
+   "shortDesc": "Universal Picatinny rail cover — installs in seconds with no tools or adhesives, reversible two-tone camo, NIR compliant.",
+   "features": [
+    "Universal fit, zero permanent modifications",
+    "Reversible two-tone color for multi-environment use",
+    "NIR compliant — reduces infrared signature",
+    "Fire retardant, Berry compliant, USA made"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "arid-manufacturing-rail-system-overwrap-picatinny-rail-cover",
+   "brandSlug": "arid",
+   "category": "Tactical Gear",
+   "buyUrl": "https://www.amazon.com/dp/B0GPFKGP4V?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B0H6KJYBBK",
+   "name": "9mm Snap Caps — 20 Pack",
+   "brand": "SnapPoint",
+   "fullTitle": "SnapPoint 9mm Snap Caps 20 Pack | Dry Fire Dummy Rounds | SnapPlug Primer | Inert Reusable | Made in USA",
+   "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+   "gallery": [],
+   "price": 34.99,
+   "listPrice": 0,
+   "rating": 0,
+   "ratingCount": 0,
+   "shortDesc": "Inert, reusable 9mm dummy rounds for draw, reload, and dry-fire drills. Made in USA.",
+   "features": [
+    "9mm dummy rounds for draw, reload, and dry-fire practice",
+    "SnapPlug primer cushions the firing pin",
+    "Inert and reusable — no powder, no primer compound",
+    "Made in USA"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "snappoint-9mm-snap-caps-20-pack",
+   "brandSlug": "snappoint",
+   "category": "Shooting Sports",
+   "buyUrl": "https://www.amazon.com/dp/B0H6KJYBBK?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B0H6H8YPX9",
+   "name": "MagBlock Dry Fire Insert — Set of 5",
+   "brand": "SnapPoint",
+   "fullTitle": "SnapPoint MagBlock Dry Fire Training Insert, Set of 5 | Reusable Trigger Reset Aid for Dry Fire Practice | Laser Training Cartridge Compatible",
+   "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+   "gallery": [],
+   "price": 24.99,
+   "listPrice": 0,
+   "rating": 0,
+   "ratingCount": 0,
+   "shortDesc": "Reusable dry-fire training insert — installs in seconds for extended dry-fire sessions, laser-cartridge compatible.",
+   "features": [
+    "Reusable dry-fire training insert — no modifications needed",
+    "Installs into your setup in seconds",
+    "Compatible with laser training cartridges",
+    "Set of 5"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "snappoint-magblock-dry-fire-insert-set-of-5",
+   "brandSlug": "snappoint",
+   "category": "Shooting Sports",
+   "buyUrl": "https://www.amazon.com/dp/B0H6H8YPX9?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B08C672M5F",
+   "name": "Infant Dry Baby Powder — 10 oz",
+   "brand": "Infant Dry",
+   "fullTitle": "Infant Dry All Natural Baby Powder 10 Oz - Gentle Formula Talc Free, All Natural and Unscented Dusting Powder for Sensitive Baby Skin",
+   "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+   "gallery": [],
+   "price": 15.25,
+   "listPrice": 0,
+   "rating": 4.2,
+   "ratingCount": 260,
+   "shortDesc": "Talc-free, unscented, hypoallergenic baby powder — 100% natural and organic, made for delicate newborn and toddler skin.",
+   "features": [
+    "Talc-free, unscented and hypoallergenic",
+    "100% natural and organic — no oils, perfumes or additives",
+    "Absorbs moisture and soothes diaper rash",
+    "Gentle on delicate, sensitive skin"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "infant-dry-infant-dry-baby-powder-10-oz",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "buyUrl": "https://www.amazon.com/dp/B08C672M5F?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B093QQ1VSB",
+   "name": "Comfort Blend Body & Foot Powder — 5 oz",
+   "brand": "Infant Dry",
+   "fullTitle": "Squeaky Cheeks Comfort Blend Body and Foot Powder(5 oz) | Organic Talc-Free and All Natural Powder | Comfort Formula | Fresh Scent With Essential Oils | Effective Relief From Chafing, Sweat and Odor",
+   "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+   "gallery": [],
+   "price": 15.5,
+   "listPrice": 0,
+   "rating": 4.5,
+   "ratingCount": 112,
+   "shortDesc": "Organic talc-free body and foot powder with essential oils — relieves chafing, sweat and odor, keeps skin dry all day.",
+   "features": [
+    "All-natural bentonite clay, elm bark and essential oils",
+    "Prevents blisters, rash and chafing",
+    "Removes odor and reduces foot sweat",
+    "Organic and talc-free"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "infant-dry-comfort-blend-body-and-foot-powder-5-oz",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "buyUrl": "https://www.amazon.com/dp/B093QQ1VSB?m=A8FR7JLOLEG97&psc=1"
+  },
+  {
+   "asin": "B0BTMSKZ5H",
+   "name": "Unscented Dusting Powder — 5 oz",
+   "brand": "Infant Dry",
+   "fullTitle": "Squeaky Cheek Organic Talc-Free Unscented Dusting Powder (5oz) - Gentle, Nourishing, Fragrance-Free for Sensitive Skin",
+   "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+   "gallery": [],
+   "price": 15.5,
+   "listPrice": 0,
+   "rating": 4.2,
+   "ratingCount": 102,
+   "shortDesc": "Organic, talc-free, fragrance-free dusting powder with a nourishing herbal blend — gentle on sensitive skin.",
+   "features": [
+    "Unscented and fragrance-free — for sensitive skin",
+    "Nourishing natural herbal blend",
+    "Gentle and non-irritating",
+    "Organic and talc-free"
+   ],
+   "parent": "",
+   "variantLabel": "",
+   "priceFlag": false,
+   "slug": "infant-dry-unscented-dusting-powder-5-oz",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "buyUrl": "https://www.amazon.com/dp/B0BTMSKZ5H?m=A8FR7JLOLEG97&psc=1"
   }
  ],
  "listings": [
@@ -1313,8 +1516,8 @@ window.SNM_DATA = {
   {
    "id": "B0GXJ626F7",
    "name": "GRPSAUCE Liquid Grip Enhancer — 50 ml",
-   "slug": "gripster-grpsauce-liquid-grip-enhancer-50-ml",
-   "brand": "Gripster",
+   "slug": "grpstr-grpsauce-liquid-grip-enhancer-50-ml",
+   "brand": "GRPSTR",
    "brandSlug": "gripster",
    "category": "Shooting Sports",
    "image": "https://m.media-amazon.com/images/I/41adNGU8IfL.jpg",
@@ -1541,6 +1744,251 @@ window.SNM_DATA = {
      ],
      "buyUrl": "https://www.amazon.com/dp/B0BLP3Y7RK?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Boulder Ball 3D Climbing Ball I World Novelty I Concentration, Creativity & Dexterity I Puzzle Ball Toy I Bouldering Gift I Portable Climbing Game"
+    }
+   ]
+  },
+  {
+   "id": "B0DSJXV9LH",
+   "name": "A.R.S. Mod 1 Rifle Sling",
+   "slug": "arid-manufacturing-a-r-s-mod-1-rifle-sling",
+   "brand": "ARID Manufacturing",
+   "brandSlug": "arid",
+   "category": "Tactical Gear",
+   "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+   "rating": 5.0,
+   "ratingCount": 3,
+   "priceMin": 39.99,
+   "priceMax": 39.99,
+   "shortDesc": "Two-point tactical rifle sling with all-metal mil-spec hardware and rapid adjustment. Made in USA, Berry compliant.",
+   "features": [
+    "Berry compliant and made in USA",
+    "NIR/IR signature reduction for low-light use",
+    "Durable military-grade all-metal hardware",
+    "Streamlined self-stowing design"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B0DSJXV9LH",
+     "label": "A.R.S. Mod 1 Rifle Sling",
+     "price": 39.99,
+     "listPrice": 0,
+     "rating": 5.0,
+     "ratingCount": 3,
+     "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B0DSJXV9LH?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "A.R.S. Mod 1 Rifle Sling - Heavy Duty, Mil-Spec Hardware, Two-Point Tactical Design, Rapid Adjustment - Made in USA, Berry Compliant"
+    }
+   ]
+  },
+  {
+   "id": "B0GPFKGP4V",
+   "name": "Rail System Overwrap — Picatinny Rail Cover",
+   "slug": "arid-manufacturing-rail-system-overwrap-picatinny-rail-cover",
+   "brand": "ARID Manufacturing",
+   "brandSlug": "arid",
+   "category": "Tactical Gear",
+   "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+   "rating": 0,
+   "ratingCount": 0,
+   "priceMin": 29.99,
+   "priceMax": 29.99,
+   "shortDesc": "Universal Picatinny rail cover — installs in seconds with no tools or adhesives, reversible two-tone camo, NIR compliant.",
+   "features": [
+    "Universal fit, zero permanent modifications",
+    "Reversible two-tone color for multi-environment use",
+    "NIR compliant — reduces infrared signature",
+    "Fire retardant, Berry compliant, USA made"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B0GPFKGP4V",
+     "label": "Rail System Overwrap — Picatinny Rail Cover",
+     "price": 29.99,
+     "listPrice": 0,
+     "rating": 0,
+     "ratingCount": 0,
+     "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B0GPFKGP4V?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "Rail System Overwrap Camo Italian Vegetato – Universal Picatinny Rail Cover I Removable I NIR Compliant I Fire Retardant I Reversible I Berry Compliant I USA Made"
+    }
+   ]
+  },
+  {
+   "id": "B0H6KJYBBK",
+   "name": "9mm Snap Caps — 20 Pack",
+   "slug": "snappoint-9mm-snap-caps-20-pack",
+   "brand": "SnapPoint",
+   "brandSlug": "snappoint",
+   "category": "Shooting Sports",
+   "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+   "rating": 0,
+   "ratingCount": 0,
+   "priceMin": 34.99,
+   "priceMax": 34.99,
+   "shortDesc": "Inert, reusable 9mm dummy rounds for draw, reload, and dry-fire drills. Made in USA.",
+   "features": [
+    "9mm dummy rounds for draw, reload, and dry-fire practice",
+    "SnapPlug primer cushions the firing pin",
+    "Inert and reusable — no powder, no primer compound",
+    "Made in USA"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B0H6KJYBBK",
+     "label": "9mm Snap Caps — 20 Pack",
+     "price": 34.99,
+     "listPrice": 0,
+     "rating": 0,
+     "ratingCount": 0,
+     "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B0H6KJYBBK?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "SnapPoint 9mm Snap Caps 20 Pack | Dry Fire Dummy Rounds | SnapPlug Primer | Inert Reusable | Made in USA"
+    }
+   ]
+  },
+  {
+   "id": "B0H6H8YPX9",
+   "name": "MagBlock Dry Fire Insert — Set of 5",
+   "slug": "snappoint-magblock-dry-fire-insert-set-of-5",
+   "brand": "SnapPoint",
+   "brandSlug": "snappoint",
+   "category": "Shooting Sports",
+   "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+   "rating": 0,
+   "ratingCount": 0,
+   "priceMin": 24.99,
+   "priceMax": 24.99,
+   "shortDesc": "",
+   "features": [
+    "Reusable dry-fire training insert — no modifications needed",
+    "Installs into your setup in seconds",
+    "Compatible with laser training cartridges",
+    "Set of 5"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B0H6H8YPX9",
+     "label": "MagBlock Dry Fire Insert — Set of 5",
+     "price": 24.99,
+     "listPrice": 0,
+     "rating": 0,
+     "ratingCount": 0,
+     "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B0H6H8YPX9?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "SnapPoint MagBlock Dry Fire Training Insert, Set of 5 | Reusable Trigger Reset Aid for Dry Fire Practice | Laser Training Cartridge Compatible"
+    }
+   ]
+  },
+  {
+   "id": "B08C672M5F",
+   "name": "Infant Dry Baby Powder — 10 oz",
+   "slug": "infant-dry-infant-dry-baby-powder-10-oz",
+   "brand": "Infant Dry",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+   "rating": 4.2,
+   "ratingCount": 260,
+   "priceMin": 15.25,
+   "priceMax": 15.25,
+   "shortDesc": "Talc-free, unscented, hypoallergenic baby powder — 100% natural and organic, made for delicate newborn and toddler skin.",
+   "features": [
+    "Talc-free, unscented and hypoallergenic",
+    "100% natural and organic — no oils, perfumes or additives",
+    "Absorbs moisture and soothes diaper rash",
+    "Gentle on delicate, sensitive skin"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B08C672M5F",
+     "label": "Infant Dry Baby Powder — 10 oz",
+     "price": 15.25,
+     "listPrice": 0,
+     "rating": 4.2,
+     "ratingCount": 260,
+     "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B08C672M5F?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "Infant Dry All Natural Baby Powder 10 Oz - Gentle Formula Talc Free, All Natural and Unscented Dusting Powder for Sensitive Baby Skin"
+    }
+   ]
+  },
+  {
+   "id": "B093QQ1VSB",
+   "name": "Comfort Blend Body & Foot Powder — 5 oz",
+   "slug": "infant-dry-comfort-blend-body-and-foot-powder-5-oz",
+   "brand": "Infant Dry",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+   "rating": 4.5,
+   "ratingCount": 112,
+   "priceMin": 15.5,
+   "priceMax": 15.5,
+   "shortDesc": "Organic talc-free body and foot powder with essential oils — relieves chafing, sweat and odor, keeps skin dry all day.",
+   "features": [
+    "All-natural bentonite clay, elm bark and essential oils",
+    "Prevents blisters, rash and chafing",
+    "Removes odor and reduces foot sweat",
+    "Organic and talc-free"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B093QQ1VSB",
+     "label": "Comfort Blend Body & Foot Powder — 5 oz",
+     "price": 15.5,
+     "listPrice": 0,
+     "rating": 4.5,
+     "ratingCount": 112,
+     "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B093QQ1VSB?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "Squeaky Cheeks Comfort Blend Body and Foot Powder(5 oz) | Organic Talc-Free and All Natural Powder | Comfort Formula | Fresh Scent With Essential Oils | Effective Relief From Chafing, Sweat and Odor"
+    }
+   ]
+  },
+  {
+   "id": "B0BTMSKZ5H",
+   "name": "Unscented Dusting Powder — 5 oz",
+   "slug": "infant-dry-unscented-dusting-powder-5-oz",
+   "brand": "Infant Dry",
+   "brandSlug": "infant-dry",
+   "category": "Body Care",
+   "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+   "rating": 4.2,
+   "ratingCount": 102,
+   "priceMin": 15.5,
+   "priceMax": 15.5,
+   "shortDesc": "Organic, talc-free, fragrance-free dusting powder with a nourishing herbal blend — gentle on sensitive skin.",
+   "features": [
+    "Unscented and fragrance-free — for sensitive skin",
+    "Nourishing natural herbal blend",
+    "Gentle and non-irritating",
+    "Organic and talc-free"
+   ],
+   "variantKind": "Option",
+   "variants": [
+    {
+     "asin": "B0BTMSKZ5H",
+     "label": "Unscented Dusting Powder — 5 oz",
+     "price": 15.5,
+     "listPrice": 0,
+     "rating": 4.2,
+     "ratingCount": 102,
+     "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+     "gallery": [],
+     "buyUrl": "https://www.amazon.com/dp/B0BTMSKZ5H?m=A8FR7JLOLEG97&psc=1",
+     "fullTitle": "Squeaky Cheek Organic Talc-Free Unscented Dusting Powder (5oz) - Gentle, Nourishing, Fragrance-Free for Sensitive Skin"
     }
    ]
   }

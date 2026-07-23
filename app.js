@@ -27,6 +27,7 @@
   }
 
   function starsHTML(rating, count) {
+    if (!count) return '<span class="p-newlabel">New</span>';
     return (
       '<span class="stars" role="img" aria-label="' + rating + ' out of 5 stars, ' + count + ' reviews">' +
       '<span class="stars-fill" style="width:' + Math.max(0, Math.min(100, (rating / 5) * 100)) + '%"></span></span>' +
@@ -128,7 +129,7 @@
         '<a class="brand-tile" href="shop.html' + (b.hasProducts ? "#brand-" + b.slug : "") + '"' +
         (clone ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="' + esc(b.name) + '"') + ">" +
         '<span class="bt-sheen" aria-hidden="true"></span>' +
-        '<img src="logos/' + b.slug + '.svg" alt="' + (clone ? "" : esc(b.name) + " logo") + '">' +
+        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '">' +
         '<span class="bt-label">' + label + "</span></a>"
       );
     };
@@ -157,7 +158,7 @@
     hl.innerHTML = picks.map(function (b, i) {
       const p = pos[i] || pos[0];
       return '<span class="hl-chip" style="top:' + p.t + "%;left:" + p.l + "%;--s:" + p.s + ";--d:" + (i * 0.7) + 's">' +
-        '<img src="logos/' + b.slug + '.svg" alt="' + esc(b.name) + '"></span>';
+        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + '"></span>';
     }).join("");
   }
 
@@ -188,7 +189,7 @@
       return (
         '<section class="brand-block rv" id="brand-' + esc(b.slug) + '">' +
         '<div class="bb-head">' +
-        '<img class="bb-logo" src="logos/' + esc(b.slug) + '.svg" alt="' + esc(b.name) + ' logo">' +
+        '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">' +
         '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
         '<span class="bb-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></div>" +
         "</div>" +
@@ -204,7 +205,7 @@
       soon.innerHTML =
         '<h2 class="cs-title">More brands, on the way</h2>' +
         '<div class="cs-row">' + cs.map(function (b) {
-          return '<div class="cs-tile"><img src="logos/' + esc(b.slug) + '.svg" alt="' + esc(b.name) + ' logo"><span>Coming soon</span></div>';
+          return '<div class="cs-tile"><img src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo"><span>Coming soon</span></div>';
         }).join("") + "</div>";
     }
 

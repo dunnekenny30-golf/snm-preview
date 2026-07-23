@@ -367,3 +367,5 @@ html.js .rv.is-in { opacity: 1; transform: none; }
   .container { max-width: 1440px; }
   .shop-grid, .featured-scroll { grid-template-columns: repeat(5, 1fr); }
 }
+
+.p-newlabel { font-family: var(--f-ui); font-size: .8rem; font-weight: 700; letter-spacing: .05em; opacity: .7; }
