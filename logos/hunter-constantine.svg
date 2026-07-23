@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-label="Hunter Constantine">
+  <g fill="#1C1917" font-family="Georgia, 'Times New Roman', serif">
+    <text x="150" y="40" text-anchor="middle" font-size="30" letter-spacing="2" font-style="italic">Hunter</text>
+    <text x="150" y="70" text-anchor="middle" font-size="17" letter-spacing="7">CONSTANTINE</text>
+  </g>
+  <line x1="70" y1="50" x2="110" y2="50" stroke="#A16207" stroke-width="1.5"/>
+  <line x1="190" y1="50" x2="230" y2="50" stroke="#A16207" stroke-width="1.5"/>
+</svg>
