@@ -66,6 +66,14 @@ button { font: inherit; cursor: pointer; }
 
 .container { max-width: 1200px; margin: 0 auto; padding: 0 5%; }
 
+.skip-link {
+  position: absolute; top: -100%; left: 12px; z-index: 100;
+  background: var(--char); color: #fff; font-family: var(--f-ui); font-weight: 700;
+  font-size: .85rem; padding: .8rem 1.2rem; border-radius: var(--radius);
+  transition: top .15s ease-out;
+}
+.skip-link:focus { top: 12px; }
+
 h1, h2 { font-family: var(--f-head); font-weight: 800; line-height: 1.04; letter-spacing: -.02em; color: inherit; }
 h3 { font-family: var(--f-ui); font-weight: 700; line-height: 1.3; letter-spacing: -.005em; color: inherit; }
 h1 { font-size: clamp(2.5rem, 5.2vw, 3.95rem); text-wrap: balance; }
@@ -138,12 +146,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
   background-size: auto, 62px 62px, 62px 62px;
   background-position: center, center, center;
 }
-.hero-arc {
-  position: absolute; right: -7%; top: -20%; width: 540px; height: 540px;
-  border: 1px solid rgba(231, 178, 74, .30); border-radius: var(--radius);
-  transform: rotate(12deg); pointer-events: none;
-}
-.hero-arc::after { content: ""; position: absolute; inset: 52px; border: 1px solid rgba(231, 178, 74, .18); border-radius: var(--radius-sm); }
 .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 4rem; align-items: center; position: relative; }
 .hero-sub { margin: 1.4rem 0 2rem; font-size: 1.13rem; color: var(--on-char-2); max-width: 480px; }
 .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
@@ -151,19 +153,13 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .hero-props li { display: flex; align-items: center; gap: .5rem; font-family: var(--f-ui); font-weight: 600; font-size: .9rem; color: var(--on-char-2); }
 .hero-props svg { width: 18px; height: 18px; color: var(--gold-bright); flex: none; }
 
-/* Hero floating brand logos — WHITE chips on charcoal so the dark SVGs stay visible */
+/* Hero visual — "Loading Dock" line-art: boxes flowing via an animated dash trail
+   into the destination square (the site's amber double-outline motif, reused here
+   as the trail's endpoint rather than a standalone decorative shape). */
 .hero-visual { position: relative; }
-.hero-logos { position: relative; height: 380px; }
-.hl-chip {
-  position: absolute; transform: translate(-50%, -50%) scale(var(--s, 1));
-  background: #fff; border: 1px solid rgba(255, 255, 255, .14); border-radius: var(--radius);
-  box-shadow: var(--shadow-dark); padding: 1rem 1.2rem; width: 140px; height: 92px;
-  display: grid; place-items: center;
-  animation: hl-float 6s ease-in-out infinite; animation-delay: var(--d, 0s);
-}
-.hl-chip::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); box-shadow: inset 0 0 0 1px rgba(22, 21, 20, .06); }
-.hl-chip img { max-height: 52px; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .82; }
-@keyframes hl-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+.ld-wrap { position: relative; height: 380px; }
+.ld-dash { stroke-dasharray: 6 10; animation: ld-flow 2.4s linear infinite; }
+@keyframes ld-flow { to { stroke-dashoffset: -32; } }
 
 /* Brands marquee — off-white band, white sharp-cornered tiles, two counter-scrolling rows */
 .brands { background: var(--bg-soft); border-block: 1px solid var(--border); overflow: hidden; padding-bottom: 84px; }
@@ -283,11 +279,18 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .chip:hover { border-color: var(--gold); color: var(--gold-ink); }
 .chip.active { background: var(--char); border-color: var(--char); color: #fff; }
 .brand-block { padding: 3rem 0 1rem; scroll-margin-top: 140px; }
+/* Thin sections (1-2 products) get a tint band + extra breathing room instead of
+   stretching a lone card across a 4-up grid — the empty space moves from beside
+   the card (reads as missing content) to around the section (reads as a pause). */
+.brand-block.thin { background: var(--bg-soft); border-radius: var(--radius); padding: 3.5rem 1.5rem 2.5rem; margin-bottom: 1rem; }
 .bb-head { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.6rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
 .bb-logo { height: 52px; width: auto; max-width: 160px; object-fit: contain; }
 .bb-name { font-size: 1.55rem; }
 .bb-count { font-family: var(--f-ui); font-size: .82rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
 .shop-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+/* Shop page per-brand grids: only ever create as many columns as there are
+   products — no empty trailing tracks for brands with fewer than 4 listings. */
+.brand-block .shop-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 260px)); justify-content: start; }
 .coming-soon { padding: 3.5rem 0 5rem; margin-top: 2rem; border-top: 1px solid var(--border); }
 .cs-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 1.4rem; color: var(--ink-2); }
 .cs-row { display: flex; flex-wrap: wrap; gap: 1rem; }
@@ -318,6 +321,7 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .form textarea { min-height: 120px; resize: vertical; }
 .form input:focus, .form textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(198, 137, 43, .18); }
 .form-status { font-family: var(--f-ui); font-weight: 600; color: var(--gold-ink); }
+.form-status--error { color: var(--red); }
 
 /* Footer — charcoal band, white-knockout wordmark, gold top rule */
 .site-footer { background: var(--char); color: var(--on-char-2); border-top: 3px solid var(--gold); padding: 3.2rem 0 2rem; }
@@ -357,20 +361,13 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
   .pm-info { padding: 1.5rem 1.4rem 2rem; }
 }
 
-/* Theme switcher — charcoal pill, sharp corners, amber active */
-.theme-switch { position: fixed; left: 16px; bottom: 16px; z-index: 90; display: flex; align-items: center; gap: .25rem; background: var(--char); color: #fff; border: 1px solid rgba(255, 255, 255, .12); border-radius: var(--radius); padding: .25rem .35rem .25rem .8rem; box-shadow: 0 10px 26px rgba(0, 0, 0, .32); }
-.theme-switch .ts-label { font-family: var(--f-ui); font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; opacity: .6; margin-right: .15rem; }
-.ts-btn { min-width: 44px; height: 44px; border-radius: var(--radius-sm); border: none; background: transparent; color: #fff; font-family: var(--f-ui); font-weight: 700; font-size: .82rem; opacity: .6; transition: var(--tr); }
-.ts-btn:hover { opacity: 1; }
-.ts-btn.active { background: var(--gold); color: var(--char); opacity: 1; }
-
 /* Scroll reveal */
 html.js .rv { opacity: 0; transform: translateY(22px); transition: opacity .45s ease-out, transform .45s ease-out; }
 html.js .rv.is-in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .rv { opacity: 1 !important; transform: none !important; transition: none; }
-  .hl-chip { animation: none; }
+  .ld-dash { animation: none; }
   * { transition-duration: .01ms !important; }
 }
 
@@ -393,7 +390,6 @@ html.js .rv.is-in { opacity: 1; transform: none; }
   .map-grid, .contact-grid { gap: 2rem; }
   .hero { padding: 64px 0 76px; }
   .bb-head { gap: .9rem; }
-  .theme-switch { left: 10px; bottom: 10px; padding: .22rem .3rem .22rem .7rem; }
 }
 @media (max-width: 480px) {
   .shop-grid, .featured-scroll { grid-template-columns: 1fr; }

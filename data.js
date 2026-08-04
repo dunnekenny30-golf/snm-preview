@@ -108,15 +108,6 @@ window.SNM_DATA = {
    "hasProducts": false,
    "logo": "cyclowax.svg",
    "productCount": 0
-  },
-  {
-   "name": "Hunter Constantine",
-   "slug": "hunter-constantine",
-   "category": "Apparel",
-   "order": 13,
-   "hasProducts": false,
-   "logo": "hunter-constantine.svg",
-   "productCount": 0
   }
  ],
  "products": [
@@ -128,12 +119,12 @@ window.SNM_DATA = {
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
    "fullTitle": "Gun Butter LITE 1/4oz Pen Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Pen Tip Applicator, Gun Oil Cleaner & Protectant | All Weather & Extreme Temperature Protection",
-   "image": "https://m.media-amazon.com/images/I/41ncXFF91VL.jpg",
+   "image": "/assets/products/B0FFTRCFMG-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/61-yn0f6STL.jpg",
-    "https://m.media-amazon.com/images/I/61h8iH9LbqL.jpg",
-    "https://m.media-amazon.com/images/I/71gkfegKzXL.jpg",
-    "https://m.media-amazon.com/images/I/71crqT9QMRL.jpg"
+    "/assets/products/B0FFTRCFMG-1.jpg",
+    "/assets/products/B0FFTRCFMG-2.jpg",
+    "/assets/products/B0FFTRCFMG-3.jpg",
+    "/assets/products/B0FFTRCFMG-4.jpg"
    ],
    "price": 12.99,
    "listPrice": 17.99,
@@ -159,12 +150,12 @@ window.SNM_DATA = {
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
    "fullTitle": "Gun Butter 1/4oz Pen Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Pen Tip Applicator, Gun Oil Cleaner & Protectant | All Weather & Extreme Temperature Protection",
-   "image": "https://m.media-amazon.com/images/I/41FMOXJ257L.jpg",
+   "image": "/assets/products/B00B2VFWUE-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/61Kovp93VpL.jpg",
-    "https://m.media-amazon.com/images/I/61wimr8eR3L.jpg",
-    "https://m.media-amazon.com/images/I/611FKX83YaL.jpg",
-    "https://m.media-amazon.com/images/I/710b8qFxPwL.jpg"
+    "/assets/products/B00B2VFWUE-1.jpg",
+    "/assets/products/B00B2VFWUE-2.jpg",
+    "/assets/products/B00B2VFWUE-3.jpg",
+    "/assets/products/B00B2VFWUE-4.jpg"
    ],
    "price": 14.76,
    "listPrice": 17.99,
@@ -190,12 +181,12 @@ window.SNM_DATA = {
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
    "fullTitle": "Knife Butter 1/4oz Pen Oiler - Full Synthetic Knife Lubricant Oil for Pocket Knives, Blades & EDC | Pen Tip Applicator, Lubricant Cleaner & Protectant | Rust Prevention & Long-Lasting Blade Care",
-   "image": "https://m.media-amazon.com/images/I/718A4nhOOqL.jpg",
+   "image": "/assets/products/B0FFT3BQH3-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81gdXHgPeHL.jpg",
-    "https://m.media-amazon.com/images/I/61WXasvR7oL.jpg",
-    "https://m.media-amazon.com/images/I/71fJyGtP+0L.jpg",
-    "https://m.media-amazon.com/images/I/717feRxZFHL.jpg"
+    "/assets/products/B0FFT3BQH3-1.jpg",
+    "/assets/products/B0FFT3BQH3-2.jpg",
+    "/assets/products/B0FFT3BQH3-3.jpg",
+    "/assets/products/B0FFT3BQH3-4.jpg"
    ],
    "price": 16.98,
    "listPrice": 17.99,
@@ -221,12 +212,12 @@ window.SNM_DATA = {
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
    "fullTitle": "Gun Butter 1 fl oz Needle Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Precision Applicator, Gun Lubricant Cleaner & Protectant | All Weather & Extreme Temperature Protection",
-   "image": "https://m.media-amazon.com/images/I/613NJLDmeTL.jpg",
+   "image": "/assets/products/B00BYGMNF4-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71abMFq8AxL.jpg",
-    "https://m.media-amazon.com/images/I/71qX-2e5wvL.jpg",
-    "https://m.media-amazon.com/images/I/61K5ySVZuUL.jpg",
-    "https://m.media-amazon.com/images/I/61ncfCNyipL.jpg"
+    "/assets/products/B00BYGMNF4-1.jpg",
+    "/assets/products/B00BYGMNF4-2.jpg",
+    "/assets/products/B00BYGMNF4-3.jpg",
+    "/assets/products/B00BYGMNF4-4.jpg"
    ],
    "price": 27.99,
    "listPrice": 25.99,
@@ -252,12 +243,12 @@ window.SNM_DATA = {
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
    "fullTitle": "Gun Butter Needle Oiler 1 fl oz - All-Purpose Gun Oil & Cleaner | Gun Lube for EDC, Pistols, Rifles & Firearms | Long-Lasting Protection in All Weather & Extreme Temperatures (LITE)",
-   "image": "https://m.media-amazon.com/images/I/51voeqxOtiL.jpg",
+   "image": "/assets/products/B0FFTP3RRG-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71uh7R0uJML.jpg",
-    "https://m.media-amazon.com/images/I/61yB2q2W-4L.jpg",
-    "https://m.media-amazon.com/images/I/71mXAorQEOL.jpg",
-    "https://m.media-amazon.com/images/I/614LFxhZi7L.jpg"
+    "/assets/products/B0FFTP3RRG-1.jpg",
+    "/assets/products/B0FFTP3RRG-2.jpg",
+    "/assets/products/B0FFTP3RRG-3.jpg",
+    "/assets/products/B0FFTP3RRG-4.jpg"
    ],
    "price": 20.0,
    "listPrice": 25.99,
@@ -280,7 +271,7 @@ window.SNM_DATA = {
    "name": "Trigger Butter Grease Syringe — 15cc",
    "brand": "Gun Butter",
    "fullTitle": "Trigger & Locking Lug Gun Oil Grease 15cc Syringe with Precision Needle Tip | Trigger Butter Gun Lubricant | Best for Upper & Lower Locking Lugs, Hammer Hooks, Sear Tip & Sear Spring Tip",
-   "image": "https://m.media-amazon.com/images/I/41T-saWcsqL.jpg",
+   "image": "/assets/products/B0CBQMBTTP-0.jpg",
    "gallery": [],
    "price": 27.99,
    "listPrice": 0,
@@ -309,12 +300,12 @@ window.SNM_DATA = {
    "brandSlug": "seal-1",
    "category": "Firearm & Blade Care",
    "fullTitle": "Seal 1 CLP Plus® Liquid 8 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance",
-   "image": "https://m.media-amazon.com/images/I/41ekikBtW+L.jpg",
+   "image": "/assets/products/B00BR1TK4S-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/41W8nL9kBpL.jpg",
-    "https://m.media-amazon.com/images/I/61hTQjzAlZL.jpg",
-    "https://m.media-amazon.com/images/I/61aEPgyRP6L.jpg",
-    "https://m.media-amazon.com/images/I/610q8xcChyL.jpg"
+    "/assets/products/B00BR1TK4S-1.jpg",
+    "/assets/products/B00BR1TK4S-2.jpg",
+    "/assets/products/B00BR1TK4S-3.jpg",
+    "/assets/products/B00BR1TK4S-4.jpg"
    ],
    "price": 32.98,
    "listPrice": 24.95,
@@ -340,12 +331,12 @@ window.SNM_DATA = {
    "brandSlug": "seal-1",
    "category": "Firearm & Blade Care",
    "fullTitle": "SEAL 1 CLP Plus® Liquid 1 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance",
-   "image": "https://m.media-amazon.com/images/I/41AQyJhrZiL.jpg",
+   "image": "/assets/products/B0FSL5Y1V9-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/610Cu7roLBL.jpg",
-    "https://m.media-amazon.com/images/I/61OA+xMSRwL.jpg",
-    "https://m.media-amazon.com/images/I/61MrjT8xklL.jpg",
-    "https://m.media-amazon.com/images/I/61YP5-lbWVL.jpg"
+    "/assets/products/B0FSL5Y1V9-1.jpg",
+    "/assets/products/B0FSL5Y1V9-2.jpg",
+    "/assets/products/B0FSL5Y1V9-3.jpg",
+    "/assets/products/B0FSL5Y1V9-4.jpg"
    ],
    "price": 11.99,
    "listPrice": 20.99,
@@ -371,12 +362,12 @@ window.SNM_DATA = {
    "brandSlug": "seal-1",
    "category": "Firearm & Blade Care",
    "fullTitle": "SEAL 1 CLP Plus® Liquid 4 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance",
-   "image": "https://m.media-amazon.com/images/I/41XSCoC5gyL.jpg",
+   "image": "/assets/products/B0CBN9QYZQ-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/41K3O2Bp8DL.jpg",
-    "https://m.media-amazon.com/images/I/719qzwxqecL.jpg",
-    "https://m.media-amazon.com/images/I/717oa8tq3sL.jpg",
-    "https://m.media-amazon.com/images/I/71OifwZEy5L.jpg"
+    "/assets/products/B0CBN9QYZQ-1.jpg",
+    "/assets/products/B0CBN9QYZQ-2.jpg",
+    "/assets/products/B0CBN9QYZQ-3.jpg",
+    "/assets/products/B0CBN9QYZQ-4.jpg"
    ],
    "price": 20.99,
    "listPrice": 20.99,
@@ -402,12 +393,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "ID TQ-20 Self-Healing Infinity Target - Durable, Reusable Rubber Shooting Target for Thousands of Rounds | Reactive Hit Response | Weatherproof, No Ricochet | Supports Calibers Up to .50 BMG",
-   "image": "https://m.media-amazon.com/images/I/71y-14k54RL.jpg",
+   "image": "/assets/products/B0CPGMKLRL-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81J4Nla+1FL.jpg",
-    "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-    "https://m.media-amazon.com/images/I/71Dbr-DAkwL.jpg",
-    "https://m.media-amazon.com/images/I/71y4qRQ8OrL.jpg"
+    "/assets/products/B0CPGMKLRL-1.jpg",
+    "/assets/products/B0CPGMKLRL-2.jpg",
+    "/assets/products/B0CPGMKLRL-3.jpg",
+    "/assets/products/B0CPGMKLRL-4.jpg"
    ],
    "price": 66.99,
    "listPrice": 59.99,
@@ -433,12 +424,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (2/3 IPSC)",
-   "image": "https://m.media-amazon.com/images/I/71y5JZ-OxIL.jpg",
+   "image": "/assets/products/B0F7BQL8T4-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71JJF-yKoQL.jpg",
-    "https://m.media-amazon.com/images/I/811RtmevASL.jpg",
-    "https://m.media-amazon.com/images/I/71r-baQy+lL.jpg",
-    "https://m.media-amazon.com/images/I/81KWb4pqgnL.jpg"
+    "/assets/products/B0F7BQL8T4-1.jpg",
+    "/assets/products/B0F7BQL8T4-2.jpg",
+    "/assets/products/B0F7BQL8T4-3.jpg",
+    "/assets/products/B0F7BQL8T4-4.jpg"
    ],
    "price": 102.99,
    "listPrice": 59.99,
@@ -464,12 +455,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Torso)",
-   "image": "https://m.media-amazon.com/images/I/71WGB3+r0kL.jpg",
+   "image": "/assets/products/B0CRSRBKGR-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81rXYPvnT9L.jpg",
-    "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-    "https://m.media-amazon.com/images/I/717y4O-IOSL.jpg",
-    "https://m.media-amazon.com/images/I/81GRJosNDFL.jpg"
+    "/assets/products/B0CRSRBKGR-1.jpg",
+    "/assets/products/B0CRSRBKGR-2.jpg",
+    "/assets/products/B0CRSRBKGR-3.jpg",
+    "/assets/products/B0CRSRBKGR-4.jpg"
    ],
    "price": 148.49,
    "listPrice": 59.99,
@@ -495,12 +486,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Speed Bag Target Accessory)",
-   "image": "https://m.media-amazon.com/images/I/61ns4+YW8vL.jpg",
+   "image": "/assets/products/B0F646QTJS-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81fhM543KBL.jpg",
-    "https://m.media-amazon.com/images/I/61ASLPOrVAL.jpg",
-    "https://m.media-amazon.com/images/I/71pLtBYF1kL.jpg",
-    "https://m.media-amazon.com/images/I/61np7OYqDHL.jpg"
+    "/assets/products/B0F646QTJS-1.jpg",
+    "/assets/products/B0F646QTJS-2.jpg",
+    "/assets/products/B0F646QTJS-3.jpg",
+    "/assets/products/B0F646QTJS-4.jpg"
    ],
    "price": 24.99,
    "listPrice": 59.99,
@@ -526,12 +517,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "ID Half-Size Infinity Target - Self-Healing Reusable Rubber Silhouette Target | Reactive Hits, No Ricochet | Weatherproof for Thousands of Rounds | Works with Calibers Up to .50 BMG",
-   "image": "https://m.media-amazon.com/images/I/71rHdunpXyL.jpg",
+   "image": "/assets/products/B0DS4BVMF7-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81fC70d1DOL.jpg",
-    "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-    "https://m.media-amazon.com/images/I/81AEnSSMA6L.jpg",
-    "https://m.media-amazon.com/images/I/714H6w58u0L.jpg"
+    "/assets/products/B0DS4BVMF7-1.jpg",
+    "/assets/products/B0DS4BVMF7-2.jpg",
+    "/assets/products/B0DS4BVMF7-3.jpg",
+    "/assets/products/B0DS4BVMF7-4.jpg"
    ],
    "price": 69.99,
    "listPrice": 59.99,
@@ -557,12 +548,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (B6)",
-   "image": "https://m.media-amazon.com/images/I/71przdAVRfL.jpg",
+   "image": "/assets/products/B0D16GKV1D-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-    "https://m.media-amazon.com/images/I/811-W-NIZPL.jpg",
-    "https://m.media-amazon.com/images/I/81j9kkhIzzL.jpg",
-    "https://m.media-amazon.com/images/I/81DPxP-pGOL.jpg"
+    "/assets/products/B0D16GKV1D-1.jpg",
+    "/assets/products/B0D16GKV1D-2.jpg",
+    "/assets/products/B0D16GKV1D-3.jpg",
+    "/assets/products/B0D16GKV1D-4.jpg"
    ],
    "price": 120.0,
    "listPrice": 59.99,
@@ -588,12 +579,12 @@ window.SNM_DATA = {
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
    "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Circle Drill Target)",
-   "image": "https://m.media-amazon.com/images/I/71wPNZZ17mL.jpg",
+   "image": "/assets/products/B0DT4THT35-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81STcs22S5L.jpg",
-    "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-    "https://m.media-amazon.com/images/I/71aQBWa-vIL.jpg",
-    "https://m.media-amazon.com/images/I/819Yqana1LL.jpg"
+    "/assets/products/B0DT4THT35-1.jpg",
+    "/assets/products/B0DT4THT35-2.jpg",
+    "/assets/products/B0DT4THT35-3.jpg",
+    "/assets/products/B0DT4THT35-4.jpg"
    ],
    "price": 164.99,
    "listPrice": 59.99,
@@ -619,12 +610,12 @@ window.SNM_DATA = {
    "brandSlug": "goon-tape",
    "category": "Tactical Gear",
    "fullTitle": "Goon Tape Raid Tape 1.5 in x 60 FT - Premium Moisture-Wicking Tactical Gun Grip Tape for Firearms, AR, Pistol, Handguard, Magazines - Cotton & Synthetic Blend (Black)",
-   "image": "https://m.media-amazon.com/images/I/71jKjNiEzmL.jpg",
+   "image": "/assets/products/B0DZ3LWMYF-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/611cBZTe3JL.jpg",
-    "https://m.media-amazon.com/images/I/71YZ0X4N0fL.jpg",
-    "https://m.media-amazon.com/images/I/71h3y5i8nUL.jpg",
-    "https://m.media-amazon.com/images/I/81rGyltWb7L.jpg"
+    "/assets/products/B0DZ3LWMYF-1.jpg",
+    "/assets/products/B0DZ3LWMYF-2.jpg",
+    "/assets/products/B0DZ3LWMYF-3.jpg",
+    "/assets/products/B0DZ3LWMYF-4.jpg"
    ],
    "price": 20.99,
    "listPrice": 17.99,
@@ -650,12 +641,12 @@ window.SNM_DATA = {
    "brandSlug": "goon-tape",
    "category": "Tactical Gear",
    "fullTitle": "Goon Tape Raid Tape 1.5 in x 60 FT - Premium Moisture-Wicking Tactical Grip Tape for Firearms, AR, Pistol, Handguard, Magazines - Cotton & Synthetic Blend (OD Green)",
-   "image": "https://m.media-amazon.com/images/I/71khJ9c08iL.jpg",
+   "image": "/assets/products/B0GRWL3LKF-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71JzUWJ5yEL.jpg",
-    "https://m.media-amazon.com/images/I/71gCIfaNeNL.jpg",
-    "https://m.media-amazon.com/images/I/81WRPSJ0drL.jpg",
-    "https://m.media-amazon.com/images/I/712S-FBPpbL.jpg"
+    "/assets/products/B0GRWL3LKF-1.jpg",
+    "/assets/products/B0GRWL3LKF-2.jpg",
+    "/assets/products/B0GRWL3LKF-3.jpg",
+    "/assets/products/B0GRWL3LKF-4.jpg"
    ],
    "price": 16.99,
    "listPrice": 17.99,
@@ -681,12 +672,12 @@ window.SNM_DATA = {
    "brandSlug": "gripster",
    "category": "Shooting Sports",
    "fullTitle": "GRPSAUCE Liquid Chalk Alternative for Shooting Sports | Clear Drying Grip Enhancer for Pistols & Rifles | Non-Corrosive, Gun-Safe | No Chalk Residue | Competition Ready | 50ml Carabiner Clip Bottle",
-   "image": "https://m.media-amazon.com/images/I/41adNGU8IfL.jpg",
+   "image": "/assets/products/B0GXJ626F7-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71xWxWX28cL.jpg",
-    "https://m.media-amazon.com/images/I/61GfyP56UNL.jpg",
-    "https://m.media-amazon.com/images/I/61tH3gAVSPL.jpg",
-    "https://m.media-amazon.com/images/I/61OGFRfUdhL.jpg"
+    "/assets/products/B0GXJ626F7-1.jpg",
+    "/assets/products/B0GXJ626F7-2.jpg",
+    "/assets/products/B0GXJ626F7-3.jpg",
+    "/assets/products/B0GXJ626F7-4.jpg"
    ],
    "price": 23.99,
    "listPrice": 19.99,
@@ -712,12 +703,12 @@ window.SNM_DATA = {
    "brandSlug": "gup",
    "category": "Cycling",
    "fullTitle": "G U P Kwiki Quick Fix Tire Sealant and Inflator 2 Pack | Instantly Seals and Inflates Tubeless or Tubed Tires for Mountain, Road, Gravel Bikes | Hose Top Adapter for Schrader and Presta Valves",
-   "image": "https://m.media-amazon.com/images/I/81n7LkjKQmL.jpg",
+   "image": "/assets/products/B0DJWBNXF1-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71BW7SFJtaL.jpg",
-    "https://m.media-amazon.com/images/I/81Q5mrZfOzL.jpg",
-    "https://m.media-amazon.com/images/I/710EL6c-oQL.jpg",
-    "https://m.media-amazon.com/images/I/813L6wBc8FL.jpg"
+    "/assets/products/B0DJWBNXF1-1.jpg",
+    "/assets/products/B0DJWBNXF1-2.jpg",
+    "/assets/products/B0DJWBNXF1-3.jpg",
+    "/assets/products/B0DJWBNXF1-4.jpg"
    ],
    "price": 29.99,
    "listPrice": 36.98,
@@ -743,12 +734,12 @@ window.SNM_DATA = {
    "brandSlug": "gup",
    "category": "Cycling",
    "fullTitle": "GUP (GÜP Kwiki) Quick Fix Tire Sealant and Inflator; for Mountain Bike, Road, Cyclocross, Gravel; Seal and Repair Flat or Punctured Tires (Hose Top Adapter Schrader/Presta)",
-   "image": "https://m.media-amazon.com/images/I/61jRIMEs4-L.jpg",
+   "image": "/assets/products/B07Y7LL7P5-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/81MDpx0GZaL.jpg",
-    "https://m.media-amazon.com/images/I/81N2PDr4IOL.jpg",
-    "https://m.media-amazon.com/images/I/71uKWM2Y5SL.jpg",
-    "https://m.media-amazon.com/images/I/71ErzMEYemL.jpg"
+    "/assets/products/B07Y7LL7P5-1.jpg",
+    "/assets/products/B07Y7LL7P5-2.jpg",
+    "/assets/products/B07Y7LL7P5-3.jpg",
+    "/assets/products/B07Y7LL7P5-4.jpg"
    ],
    "price": 24.99,
    "listPrice": 16.99,
@@ -774,12 +765,12 @@ window.SNM_DATA = {
    "brandSlug": "squeaky-cheeks",
    "category": "Body Care",
    "fullTitle": "Squeaky Cheeks Foot & Body Powder (5oz)- All Natural and Talc-free, Effective Relief from Chafing, Sweaty Feet and Odor. Prevents Blister, keeps Feet Dry Minty Fresh Scent",
-   "image": "https://m.media-amazon.com/images/I/61APkIJaJIL.jpg",
+   "image": "/assets/products/B00K35VHHW-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71-gbs2X8gL.jpg",
-    "https://m.media-amazon.com/images/I/819ArwIuvNL.jpg",
-    "https://m.media-amazon.com/images/I/81oOW5Zi-6L.jpg",
-    "https://m.media-amazon.com/images/I/81XEd0M+HwL.jpg"
+    "/assets/products/B00K35VHHW-1.jpg",
+    "/assets/products/B00K35VHHW-2.jpg",
+    "/assets/products/B00K35VHHW-3.jpg",
+    "/assets/products/B00K35VHHW-4.jpg"
    ],
    "price": 15.5,
    "listPrice": 13.95,
@@ -805,12 +796,12 @@ window.SNM_DATA = {
    "brandSlug": "squeaky-cheeks",
    "category": "Body Care",
    "fullTitle": "Squeaky Cheeks Cooling Body and Foot Powder (5oz) 2 Pack | Talc-Free and All Natural Powder | Active Formula | Minty Fresh Scent With Essential Oils | Relief From Chafing Sweat and Odor",
-   "image": "https://m.media-amazon.com/images/I/71QJ84dFuVL.jpg",
+   "image": "/assets/products/B0B9ZD8GVV-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/71c1-DgfxQL.jpg",
-    "https://m.media-amazon.com/images/I/61JVu+qPpDL.jpg",
-    "https://m.media-amazon.com/images/I/71vbKIr4N5L.jpg",
-    "https://m.media-amazon.com/images/I/81sxUg1-tIL.jpg"
+    "/assets/products/B0B9ZD8GVV-1.jpg",
+    "/assets/products/B0B9ZD8GVV-2.jpg",
+    "/assets/products/B0B9ZD8GVV-3.jpg",
+    "/assets/products/B0B9ZD8GVV-4.jpg"
    ],
    "price": 28.99,
    "listPrice": 24.45,
@@ -836,12 +827,12 @@ window.SNM_DATA = {
    "brandSlug": "squeaky-cheeks",
    "category": "Body Care",
    "fullTitle": "Squeaky Cheeks Baby Powder (5oz) | Organic | Unscented Talc-Free and All Natural Powder | Effective Relief from Rash Wetness and Itching | Also Ideal for Adults",
-   "image": "https://m.media-amazon.com/images/I/61UJOzYIFDL.jpg",
+   "image": "/assets/products/B0BD64YWHY-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/61Lqt5rUBtL.jpg",
-    "https://m.media-amazon.com/images/I/71xcIpmaiRL.jpg",
-    "https://m.media-amazon.com/images/I/8182MQ+YEZL.jpg",
-    "https://m.media-amazon.com/images/I/81ZL8tOnWoL.jpg"
+    "/assets/products/B0BD64YWHY-1.jpg",
+    "/assets/products/B0BD64YWHY-2.jpg",
+    "/assets/products/B0BD64YWHY-3.jpg",
+    "/assets/products/B0BD64YWHY-4.jpg"
    ],
    "price": 15.5,
    "listPrice": 13.95,
@@ -867,12 +858,12 @@ window.SNM_DATA = {
    "brandSlug": "boulder-ball",
    "category": "Games & Fitness",
    "fullTitle": "Boulder Ball 3D Climbing Ball I World Novelty I Concentration, Creativity & Dexterity I Puzzle Ball Toy I Bouldering Gift I Portable Climbing Game",
-   "image": "https://m.media-amazon.com/images/I/81XJhBVoMRL.jpg",
+   "image": "/assets/products/B0BLP3Y7RK-0.jpg",
    "gallery": [
-    "https://m.media-amazon.com/images/I/611xvVl-O+L.jpg",
-    "https://m.media-amazon.com/images/I/6123u-1CkqL.jpg",
-    "https://m.media-amazon.com/images/I/61UVTA4Bh0L.jpg",
-    "https://m.media-amazon.com/images/I/611bI6wTwcL.jpg"
+    "/assets/products/B0BLP3Y7RK-1.jpg",
+    "/assets/products/B0BLP3Y7RK-2.jpg",
+    "/assets/products/B0BLP3Y7RK-3.jpg",
+    "/assets/products/B0BLP3Y7RK-4.jpg"
    ],
    "price": 54.99,
    "listPrice": 56.99,
@@ -895,7 +886,7 @@ window.SNM_DATA = {
    "name": "A.R.S. Mod 1 Rifle Sling",
    "brand": "ARID Manufacturing",
    "fullTitle": "A.R.S. Mod 1 Rifle Sling - Heavy Duty, Mil-Spec Hardware, Two-Point Tactical Design, Rapid Adjustment - Made in USA, Berry Compliant",
-   "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+   "image": "/assets/products/B0DSJXV9LH-0.jpg",
    "gallery": [],
    "price": 39.99,
    "listPrice": 0,
@@ -921,7 +912,7 @@ window.SNM_DATA = {
    "name": "Rail System Overwrap — Picatinny Rail Cover",
    "brand": "ARID Manufacturing",
    "fullTitle": "Rail System Overwrap Camo Italian Vegetato – Universal Picatinny Rail Cover I Removable I NIR Compliant I Fire Retardant I Reversible I Berry Compliant I USA Made",
-   "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+   "image": "/assets/products/B0GPFKGP4V-0.jpg",
    "gallery": [],
    "price": 29.99,
    "listPrice": 0,
@@ -947,7 +938,7 @@ window.SNM_DATA = {
    "name": "9mm Snap Caps — 20 Pack",
    "brand": "SnapPoint",
    "fullTitle": "SnapPoint 9mm Snap Caps 20 Pack | Dry Fire Dummy Rounds | SnapPlug Primer | Inert Reusable | Made in USA",
-   "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+   "image": "/assets/products/B0H6KJYBBK-0.jpg",
    "gallery": [],
    "price": 34.99,
    "listPrice": 0,
@@ -973,7 +964,7 @@ window.SNM_DATA = {
    "name": "MagBlock Dry Fire Insert — Set of 5",
    "brand": "SnapPoint",
    "fullTitle": "SnapPoint MagBlock Dry Fire Training Insert, Set of 5 | Reusable Trigger Reset Aid for Dry Fire Practice | Laser Training Cartridge Compatible",
-   "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+   "image": "/assets/products/B0H6H8YPX9-0.jpg",
    "gallery": [],
    "price": 24.99,
    "listPrice": 0,
@@ -999,7 +990,7 @@ window.SNM_DATA = {
    "name": "Infant Dry Baby Powder — 10 oz",
    "brand": "Infant Dry",
    "fullTitle": "Infant Dry All Natural Baby Powder 10 Oz - Gentle Formula Talc Free, All Natural and Unscented Dusting Powder for Sensitive Baby Skin",
-   "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+   "image": "/assets/products/B08C672M5F-0.jpg",
    "gallery": [],
    "price": 15.25,
    "listPrice": 0,
@@ -1025,7 +1016,7 @@ window.SNM_DATA = {
    "name": "Comfort Blend Body & Foot Powder — 5 oz",
    "brand": "Infant Dry",
    "fullTitle": "Squeaky Cheeks Comfort Blend Body and Foot Powder(5 oz) | Organic Talc-Free and All Natural Powder | Comfort Formula | Fresh Scent With Essential Oils | Effective Relief From Chafing, Sweat and Odor",
-   "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+   "image": "/assets/products/B093QQ1VSB-0.jpg",
    "gallery": [],
    "price": 15.5,
    "listPrice": 0,
@@ -1051,7 +1042,7 @@ window.SNM_DATA = {
    "name": "Unscented Dusting Powder — 5 oz",
    "brand": "Infant Dry",
    "fullTitle": "Squeaky Cheek Organic Talc-Free Unscented Dusting Powder (5oz) - Gentle, Nourishing, Fragrance-Free for Sensitive Skin",
-   "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+   "image": "/assets/products/B0BTMSKZ5H-0.jpg",
    "gallery": [],
    "price": 15.5,
    "listPrice": 0,
@@ -1081,7 +1072,7 @@ window.SNM_DATA = {
    "brand": "Gun Butter",
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
-   "image": "https://m.media-amazon.com/images/I/41ncXFF91VL.jpg",
+   "image": "/assets/products/B0FFTRCFMG-0.jpg",
    "rating": 4.8,
    "ratingCount": 1731,
    "priceMin": 12.99,
@@ -1102,12 +1093,12 @@ window.SNM_DATA = {
      "listPrice": 17.99,
      "rating": 4.8,
      "ratingCount": 1731,
-     "image": "https://m.media-amazon.com/images/I/41ncXFF91VL.jpg",
+     "image": "/assets/products/B0FFTRCFMG-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/61-yn0f6STL.jpg",
-      "https://m.media-amazon.com/images/I/61h8iH9LbqL.jpg",
-      "https://m.media-amazon.com/images/I/71gkfegKzXL.jpg",
-      "https://m.media-amazon.com/images/I/71crqT9QMRL.jpg"
+      "/assets/products/B0FFTRCFMG-1.jpg",
+      "/assets/products/B0FFTRCFMG-2.jpg",
+      "/assets/products/B0FFTRCFMG-3.jpg",
+      "/assets/products/B0FFTRCFMG-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0FFTRCFMG?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Gun Butter LITE 1/4oz Pen Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Pen Tip Applicator, Gun Oil Cleaner & Protectant | All Weather & Extreme Temperature Protection"
@@ -1119,12 +1110,12 @@ window.SNM_DATA = {
      "listPrice": 17.99,
      "rating": 4.8,
      "ratingCount": 1731,
-     "image": "https://m.media-amazon.com/images/I/41FMOXJ257L.jpg",
+     "image": "/assets/products/B00B2VFWUE-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/61Kovp93VpL.jpg",
-      "https://m.media-amazon.com/images/I/61wimr8eR3L.jpg",
-      "https://m.media-amazon.com/images/I/611FKX83YaL.jpg",
-      "https://m.media-amazon.com/images/I/710b8qFxPwL.jpg"
+      "/assets/products/B00B2VFWUE-1.jpg",
+      "/assets/products/B00B2VFWUE-2.jpg",
+      "/assets/products/B00B2VFWUE-3.jpg",
+      "/assets/products/B00B2VFWUE-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B00B2VFWUE?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Gun Butter 1/4oz Pen Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Pen Tip Applicator, Gun Oil Cleaner & Protectant | All Weather & Extreme Temperature Protection"
@@ -1136,12 +1127,12 @@ window.SNM_DATA = {
      "listPrice": 17.99,
      "rating": 4.8,
      "ratingCount": 1729,
-     "image": "https://m.media-amazon.com/images/I/718A4nhOOqL.jpg",
+     "image": "/assets/products/B0FFT3BQH3-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81gdXHgPeHL.jpg",
-      "https://m.media-amazon.com/images/I/61WXasvR7oL.jpg",
-      "https://m.media-amazon.com/images/I/71fJyGtP+0L.jpg",
-      "https://m.media-amazon.com/images/I/717feRxZFHL.jpg"
+      "/assets/products/B0FFT3BQH3-1.jpg",
+      "/assets/products/B0FFT3BQH3-2.jpg",
+      "/assets/products/B0FFT3BQH3-3.jpg",
+      "/assets/products/B0FFT3BQH3-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0FFT3BQH3?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Knife Butter 1/4oz Pen Oiler - Full Synthetic Knife Lubricant Oil for Pocket Knives, Blades & EDC | Pen Tip Applicator, Lubricant Cleaner & Protectant | Rust Prevention & Long-Lasting Blade Care"
@@ -1155,7 +1146,7 @@ window.SNM_DATA = {
    "brand": "Gun Butter",
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
-   "image": "https://m.media-amazon.com/images/I/613NJLDmeTL.jpg",
+   "image": "/assets/products/B00BYGMNF4-0.jpg",
    "rating": 4.8,
    "ratingCount": 1268,
    "priceMin": 20.0,
@@ -1176,12 +1167,12 @@ window.SNM_DATA = {
      "listPrice": 25.99,
      "rating": 4.8,
      "ratingCount": 1268,
-     "image": "https://m.media-amazon.com/images/I/613NJLDmeTL.jpg",
+     "image": "/assets/products/B00BYGMNF4-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71abMFq8AxL.jpg",
-      "https://m.media-amazon.com/images/I/71qX-2e5wvL.jpg",
-      "https://m.media-amazon.com/images/I/61K5ySVZuUL.jpg",
-      "https://m.media-amazon.com/images/I/61ncfCNyipL.jpg"
+      "/assets/products/B00BYGMNF4-1.jpg",
+      "/assets/products/B00BYGMNF4-2.jpg",
+      "/assets/products/B00BYGMNF4-3.jpg",
+      "/assets/products/B00BYGMNF4-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B00BYGMNF4?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Gun Butter 1 fl oz Needle Oiler - Full Synthetic Gun Oil for Pistols, Rifles & EDC | Precision Applicator, Gun Lubricant Cleaner & Protectant | All Weather & Extreme Temperature Protection"
@@ -1193,12 +1184,12 @@ window.SNM_DATA = {
      "listPrice": 25.99,
      "rating": 4.8,
      "ratingCount": 1268,
-     "image": "https://m.media-amazon.com/images/I/51voeqxOtiL.jpg",
+     "image": "/assets/products/B0FFTP3RRG-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71uh7R0uJML.jpg",
-      "https://m.media-amazon.com/images/I/61yB2q2W-4L.jpg",
-      "https://m.media-amazon.com/images/I/71mXAorQEOL.jpg",
-      "https://m.media-amazon.com/images/I/614LFxhZi7L.jpg"
+      "/assets/products/B0FFTP3RRG-1.jpg",
+      "/assets/products/B0FFTP3RRG-2.jpg",
+      "/assets/products/B0FFTP3RRG-3.jpg",
+      "/assets/products/B0FFTP3RRG-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0FFTP3RRG?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Gun Butter Needle Oiler 1 fl oz - All-Purpose Gun Oil & Cleaner | Gun Lube for EDC, Pistols, Rifles & Firearms | Long-Lasting Protection in All Weather & Extreme Temperatures (LITE)"
@@ -1212,7 +1203,7 @@ window.SNM_DATA = {
    "brand": "Gun Butter",
    "brandSlug": "gun-butter",
    "category": "Firearm & Blade Care",
-   "image": "https://m.media-amazon.com/images/I/41T-saWcsqL.jpg",
+   "image": "/assets/products/B0CBQMBTTP-0.jpg",
    "rating": 5.0,
    "ratingCount": 4,
    "priceMin": 27.99,
@@ -1233,7 +1224,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 5.0,
      "ratingCount": 4,
-     "image": "https://m.media-amazon.com/images/I/41T-saWcsqL.jpg",
+     "image": "/assets/products/B0CBQMBTTP-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0CBQMBTTP?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Trigger & Locking Lug Gun Oil Grease 15cc Syringe with Precision Needle Tip | Trigger Butter Gun Lubricant | Best for Upper & Lower Locking Lugs, Hammer Hooks, Sear Tip & Sear Spring Tip"
@@ -1247,7 +1238,7 @@ window.SNM_DATA = {
    "brand": "Seal 1",
    "brandSlug": "seal-1",
    "category": "Firearm & Blade Care",
-   "image": "https://m.media-amazon.com/images/I/41ekikBtW+L.jpg",
+   "image": "/assets/products/B00BR1TK4S-0.jpg",
    "rating": 4.6,
    "ratingCount": 119,
    "priceMin": 11.99,
@@ -1268,12 +1259,12 @@ window.SNM_DATA = {
      "listPrice": 24.95,
      "rating": 4.6,
      "ratingCount": 119,
-     "image": "https://m.media-amazon.com/images/I/41ekikBtW+L.jpg",
+     "image": "/assets/products/B00BR1TK4S-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/41W8nL9kBpL.jpg",
-      "https://m.media-amazon.com/images/I/61hTQjzAlZL.jpg",
-      "https://m.media-amazon.com/images/I/61aEPgyRP6L.jpg",
-      "https://m.media-amazon.com/images/I/610q8xcChyL.jpg"
+      "/assets/products/B00BR1TK4S-1.jpg",
+      "/assets/products/B00BR1TK4S-2.jpg",
+      "/assets/products/B00BR1TK4S-3.jpg",
+      "/assets/products/B00BR1TK4S-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B00BR1TK4S?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Seal 1 CLP Plus® Liquid 8 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance"
@@ -1285,12 +1276,12 @@ window.SNM_DATA = {
      "listPrice": 20.99,
      "rating": 4.6,
      "ratingCount": 119,
-     "image": "https://m.media-amazon.com/images/I/41AQyJhrZiL.jpg",
+     "image": "/assets/products/B0FSL5Y1V9-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/610Cu7roLBL.jpg",
-      "https://m.media-amazon.com/images/I/61OA+xMSRwL.jpg",
-      "https://m.media-amazon.com/images/I/61MrjT8xklL.jpg",
-      "https://m.media-amazon.com/images/I/61YP5-lbWVL.jpg"
+      "/assets/products/B0FSL5Y1V9-1.jpg",
+      "/assets/products/B0FSL5Y1V9-2.jpg",
+      "/assets/products/B0FSL5Y1V9-3.jpg",
+      "/assets/products/B0FSL5Y1V9-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0FSL5Y1V9?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "SEAL 1 CLP Plus® Liquid 1 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance"
@@ -1302,12 +1293,12 @@ window.SNM_DATA = {
      "listPrice": 20.99,
      "rating": 4.6,
      "ratingCount": 117,
-     "image": "https://m.media-amazon.com/images/I/41XSCoC5gyL.jpg",
+     "image": "/assets/products/B0CBN9QYZQ-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/41K3O2Bp8DL.jpg",
-      "https://m.media-amazon.com/images/I/719qzwxqecL.jpg",
-      "https://m.media-amazon.com/images/I/717oa8tq3sL.jpg",
-      "https://m.media-amazon.com/images/I/71OifwZEy5L.jpg"
+      "/assets/products/B0CBN9QYZQ-1.jpg",
+      "/assets/products/B0CBN9QYZQ-2.jpg",
+      "/assets/products/B0CBN9QYZQ-3.jpg",
+      "/assets/products/B0CBN9QYZQ-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0CBN9QYZQ?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "SEAL 1 CLP Plus® Liquid 4 oz Bottle I Cleaner Lubricant Protectant I Dissolves Carbon & Fouling I Protective Barrier I Long Lasting Firearm Maintenance"
@@ -1321,7 +1312,7 @@ window.SNM_DATA = {
    "brand": "Infinite Defense",
    "brandSlug": "infinite-defense",
    "category": "Shooting Targets",
-   "image": "https://m.media-amazon.com/images/I/71y-14k54RL.jpg",
+   "image": "/assets/products/B0CPGMKLRL-0.jpg",
    "rating": 4.4,
    "ratingCount": 52,
    "priceMin": 24.99,
@@ -1342,12 +1333,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 4.4,
      "ratingCount": 52,
-     "image": "https://m.media-amazon.com/images/I/71y-14k54RL.jpg",
+     "image": "/assets/products/B0CPGMKLRL-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81J4Nla+1FL.jpg",
-      "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-      "https://m.media-amazon.com/images/I/71Dbr-DAkwL.jpg",
-      "https://m.media-amazon.com/images/I/71y4qRQ8OrL.jpg"
+      "/assets/products/B0CPGMKLRL-1.jpg",
+      "/assets/products/B0CPGMKLRL-2.jpg",
+      "/assets/products/B0CPGMKLRL-3.jpg",
+      "/assets/products/B0CPGMKLRL-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0CPGMKLRL?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "ID TQ-20 Self-Healing Infinity Target - Durable, Reusable Rubber Shooting Target for Thousands of Rounds | Reactive Hit Response | Weatherproof, No Ricochet | Supports Calibers Up to .50 BMG"
@@ -1359,12 +1350,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 4.1,
      "ratingCount": 7,
-     "image": "https://m.media-amazon.com/images/I/71y5JZ-OxIL.jpg",
+     "image": "/assets/products/B0F7BQL8T4-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71JJF-yKoQL.jpg",
-      "https://m.media-amazon.com/images/I/811RtmevASL.jpg",
-      "https://m.media-amazon.com/images/I/71r-baQy+lL.jpg",
-      "https://m.media-amazon.com/images/I/81KWb4pqgnL.jpg"
+      "/assets/products/B0F7BQL8T4-1.jpg",
+      "/assets/products/B0F7BQL8T4-2.jpg",
+      "/assets/products/B0F7BQL8T4-3.jpg",
+      "/assets/products/B0F7BQL8T4-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0F7BQL8T4?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (2/3 IPSC)"
@@ -1376,12 +1367,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 5.0,
      "ratingCount": 6,
-     "image": "https://m.media-amazon.com/images/I/71WGB3+r0kL.jpg",
+     "image": "/assets/products/B0CRSRBKGR-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81rXYPvnT9L.jpg",
-      "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-      "https://m.media-amazon.com/images/I/717y4O-IOSL.jpg",
-      "https://m.media-amazon.com/images/I/81GRJosNDFL.jpg"
+      "/assets/products/B0CRSRBKGR-1.jpg",
+      "/assets/products/B0CRSRBKGR-2.jpg",
+      "/assets/products/B0CRSRBKGR-3.jpg",
+      "/assets/products/B0CRSRBKGR-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0CRSRBKGR?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Torso)"
@@ -1393,12 +1384,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 4.7,
      "ratingCount": 5,
-     "image": "https://m.media-amazon.com/images/I/61ns4+YW8vL.jpg",
+     "image": "/assets/products/B0F646QTJS-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81fhM543KBL.jpg",
-      "https://m.media-amazon.com/images/I/61ASLPOrVAL.jpg",
-      "https://m.media-amazon.com/images/I/71pLtBYF1kL.jpg",
-      "https://m.media-amazon.com/images/I/61np7OYqDHL.jpg"
+      "/assets/products/B0F646QTJS-1.jpg",
+      "/assets/products/B0F646QTJS-2.jpg",
+      "/assets/products/B0F646QTJS-3.jpg",
+      "/assets/products/B0F646QTJS-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0F646QTJS?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Speed Bag Target Accessory)"
@@ -1410,12 +1401,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 4.6,
      "ratingCount": 3,
-     "image": "https://m.media-amazon.com/images/I/71rHdunpXyL.jpg",
+     "image": "/assets/products/B0DS4BVMF7-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81fC70d1DOL.jpg",
-      "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-      "https://m.media-amazon.com/images/I/81AEnSSMA6L.jpg",
-      "https://m.media-amazon.com/images/I/714H6w58u0L.jpg"
+      "/assets/products/B0DS4BVMF7-1.jpg",
+      "/assets/products/B0DS4BVMF7-2.jpg",
+      "/assets/products/B0DS4BVMF7-3.jpg",
+      "/assets/products/B0DS4BVMF7-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0DS4BVMF7?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "ID Half-Size Infinity Target - Self-Healing Reusable Rubber Silhouette Target | Reactive Hits, No Ricochet | Weatherproof for Thousands of Rounds | Works with Calibers Up to .50 BMG"
@@ -1427,12 +1418,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 5.0,
      "ratingCount": 2,
-     "image": "https://m.media-amazon.com/images/I/71przdAVRfL.jpg",
+     "image": "/assets/products/B0D16GKV1D-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-      "https://m.media-amazon.com/images/I/811-W-NIZPL.jpg",
-      "https://m.media-amazon.com/images/I/81j9kkhIzzL.jpg",
-      "https://m.media-amazon.com/images/I/81DPxP-pGOL.jpg"
+      "/assets/products/B0D16GKV1D-1.jpg",
+      "/assets/products/B0D16GKV1D-2.jpg",
+      "/assets/products/B0D16GKV1D-3.jpg",
+      "/assets/products/B0D16GKV1D-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0D16GKV1D?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (B6)"
@@ -1444,12 +1435,12 @@ window.SNM_DATA = {
      "listPrice": 59.99,
      "rating": 5.0,
      "ratingCount": 1,
-     "image": "https://m.media-amazon.com/images/I/71wPNZZ17mL.jpg",
+     "image": "/assets/products/B0DT4THT35-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81STcs22S5L.jpg",
-      "https://m.media-amazon.com/images/I/813XKhZpPQL.jpg",
-      "https://m.media-amazon.com/images/I/71aQBWa-vIL.jpg",
-      "https://m.media-amazon.com/images/I/819Yqana1LL.jpg"
+      "/assets/products/B0DT4THT35-1.jpg",
+      "/assets/products/B0DT4THT35-2.jpg",
+      "/assets/products/B0DT4THT35-3.jpg",
+      "/assets/products/B0DT4THT35-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0DT4THT35?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Self-Healing, Durable, Reusable Shooting Target for Thousands of Rounds | Reactive Hit | Weatherproof, No Ricochet | Rated for All Calibers Up to .50 BMG (Circle Drill Target)"
@@ -1463,7 +1454,7 @@ window.SNM_DATA = {
    "brand": "Goon Tape",
    "brandSlug": "goon-tape",
    "category": "Tactical Gear",
-   "image": "https://m.media-amazon.com/images/I/71jKjNiEzmL.jpg",
+   "image": "/assets/products/B0DZ3LWMYF-0.jpg",
    "rating": 4.6,
    "ratingCount": 133,
    "priceMin": 16.99,
@@ -1484,12 +1475,12 @@ window.SNM_DATA = {
      "listPrice": 17.99,
      "rating": 4.6,
      "ratingCount": 133,
-     "image": "https://m.media-amazon.com/images/I/71jKjNiEzmL.jpg",
+     "image": "/assets/products/B0DZ3LWMYF-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/611cBZTe3JL.jpg",
-      "https://m.media-amazon.com/images/I/71YZ0X4N0fL.jpg",
-      "https://m.media-amazon.com/images/I/71h3y5i8nUL.jpg",
-      "https://m.media-amazon.com/images/I/81rGyltWb7L.jpg"
+      "/assets/products/B0DZ3LWMYF-1.jpg",
+      "/assets/products/B0DZ3LWMYF-2.jpg",
+      "/assets/products/B0DZ3LWMYF-3.jpg",
+      "/assets/products/B0DZ3LWMYF-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0DZ3LWMYF?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Goon Tape Raid Tape 1.5 in x 60 FT - Premium Moisture-Wicking Tactical Gun Grip Tape for Firearms, AR, Pistol, Handguard, Magazines - Cotton & Synthetic Blend (Black)"
@@ -1501,12 +1492,12 @@ window.SNM_DATA = {
      "listPrice": 17.99,
      "rating": 4.6,
      "ratingCount": 131,
-     "image": "https://m.media-amazon.com/images/I/71khJ9c08iL.jpg",
+     "image": "/assets/products/B0GRWL3LKF-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71JzUWJ5yEL.jpg",
-      "https://m.media-amazon.com/images/I/71gCIfaNeNL.jpg",
-      "https://m.media-amazon.com/images/I/81WRPSJ0drL.jpg",
-      "https://m.media-amazon.com/images/I/712S-FBPpbL.jpg"
+      "/assets/products/B0GRWL3LKF-1.jpg",
+      "/assets/products/B0GRWL3LKF-2.jpg",
+      "/assets/products/B0GRWL3LKF-3.jpg",
+      "/assets/products/B0GRWL3LKF-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0GRWL3LKF?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Goon Tape Raid Tape 1.5 in x 60 FT - Premium Moisture-Wicking Tactical Grip Tape for Firearms, AR, Pistol, Handguard, Magazines - Cotton & Synthetic Blend (OD Green)"
@@ -1520,7 +1511,7 @@ window.SNM_DATA = {
    "brand": "GRPSTR",
    "brandSlug": "gripster",
    "category": "Shooting Sports",
-   "image": "https://m.media-amazon.com/images/I/41adNGU8IfL.jpg",
+   "image": "/assets/products/B0GXJ626F7-0.jpg",
    "rating": 4.1,
    "ratingCount": 14,
    "priceMin": 23.99,
@@ -1541,12 +1532,12 @@ window.SNM_DATA = {
      "listPrice": 19.99,
      "rating": 4.1,
      "ratingCount": 14,
-     "image": "https://m.media-amazon.com/images/I/41adNGU8IfL.jpg",
+     "image": "/assets/products/B0GXJ626F7-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71xWxWX28cL.jpg",
-      "https://m.media-amazon.com/images/I/61GfyP56UNL.jpg",
-      "https://m.media-amazon.com/images/I/61tH3gAVSPL.jpg",
-      "https://m.media-amazon.com/images/I/61OGFRfUdhL.jpg"
+      "/assets/products/B0GXJ626F7-1.jpg",
+      "/assets/products/B0GXJ626F7-2.jpg",
+      "/assets/products/B0GXJ626F7-3.jpg",
+      "/assets/products/B0GXJ626F7-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0GXJ626F7?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "GRPSAUCE Liquid Chalk Alternative for Shooting Sports | Clear Drying Grip Enhancer for Pistols & Rifles | Non-Corrosive, Gun-Safe | No Chalk Residue | Competition Ready | 50ml Carabiner Clip Bottle"
@@ -1560,7 +1551,7 @@ window.SNM_DATA = {
    "brand": "GUP",
    "brandSlug": "gup",
    "category": "Cycling",
-   "image": "https://m.media-amazon.com/images/I/81n7LkjKQmL.jpg",
+   "image": "/assets/products/B0DJWBNXF1-0.jpg",
    "rating": 3.9,
    "ratingCount": 543,
    "priceMin": 24.99,
@@ -1581,12 +1572,12 @@ window.SNM_DATA = {
      "listPrice": 36.98,
      "rating": 3.9,
      "ratingCount": 543,
-     "image": "https://m.media-amazon.com/images/I/81n7LkjKQmL.jpg",
+     "image": "/assets/products/B0DJWBNXF1-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71BW7SFJtaL.jpg",
-      "https://m.media-amazon.com/images/I/81Q5mrZfOzL.jpg",
-      "https://m.media-amazon.com/images/I/710EL6c-oQL.jpg",
-      "https://m.media-amazon.com/images/I/813L6wBc8FL.jpg"
+      "/assets/products/B0DJWBNXF1-1.jpg",
+      "/assets/products/B0DJWBNXF1-2.jpg",
+      "/assets/products/B0DJWBNXF1-3.jpg",
+      "/assets/products/B0DJWBNXF1-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0DJWBNXF1?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "G U P Kwiki Quick Fix Tire Sealant and Inflator 2 Pack | Instantly Seals and Inflates Tubeless or Tubed Tires for Mountain, Road, Gravel Bikes | Hose Top Adapter for Schrader and Presta Valves"
@@ -1598,12 +1589,12 @@ window.SNM_DATA = {
      "listPrice": 16.99,
      "rating": 3.9,
      "ratingCount": 543,
-     "image": "https://m.media-amazon.com/images/I/61jRIMEs4-L.jpg",
+     "image": "/assets/products/B07Y7LL7P5-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/81MDpx0GZaL.jpg",
-      "https://m.media-amazon.com/images/I/81N2PDr4IOL.jpg",
-      "https://m.media-amazon.com/images/I/71uKWM2Y5SL.jpg",
-      "https://m.media-amazon.com/images/I/71ErzMEYemL.jpg"
+      "/assets/products/B07Y7LL7P5-1.jpg",
+      "/assets/products/B07Y7LL7P5-2.jpg",
+      "/assets/products/B07Y7LL7P5-3.jpg",
+      "/assets/products/B07Y7LL7P5-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B07Y7LL7P5?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "GUP (GÜP Kwiki) Quick Fix Tire Sealant and Inflator; for Mountain Bike, Road, Cyclocross, Gravel; Seal and Repair Flat or Punctured Tires (Hose Top Adapter Schrader/Presta)"
@@ -1617,7 +1608,7 @@ window.SNM_DATA = {
    "brand": "Squeaky Cheeks",
    "brandSlug": "squeaky-cheeks",
    "category": "Body Care",
-   "image": "https://m.media-amazon.com/images/I/61APkIJaJIL.jpg",
+   "image": "/assets/products/B00K35VHHW-0.jpg",
    "rating": 4.7,
    "ratingCount": 564,
    "priceMin": 15.5,
@@ -1638,12 +1629,12 @@ window.SNM_DATA = {
      "listPrice": 13.95,
      "rating": 4.7,
      "ratingCount": 564,
-     "image": "https://m.media-amazon.com/images/I/61APkIJaJIL.jpg",
+     "image": "/assets/products/B00K35VHHW-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71-gbs2X8gL.jpg",
-      "https://m.media-amazon.com/images/I/819ArwIuvNL.jpg",
-      "https://m.media-amazon.com/images/I/81oOW5Zi-6L.jpg",
-      "https://m.media-amazon.com/images/I/81XEd0M+HwL.jpg"
+      "/assets/products/B00K35VHHW-1.jpg",
+      "/assets/products/B00K35VHHW-2.jpg",
+      "/assets/products/B00K35VHHW-3.jpg",
+      "/assets/products/B00K35VHHW-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B00K35VHHW?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Squeaky Cheeks Foot & Body Powder (5oz)- All Natural and Talc-free, Effective Relief from Chafing, Sweaty Feet and Odor. Prevents Blister, keeps Feet Dry Minty Fresh Scent"
@@ -1655,12 +1646,12 @@ window.SNM_DATA = {
      "listPrice": 24.45,
      "rating": 4.7,
      "ratingCount": 563,
-     "image": "https://m.media-amazon.com/images/I/71QJ84dFuVL.jpg",
+     "image": "/assets/products/B0B9ZD8GVV-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/71c1-DgfxQL.jpg",
-      "https://m.media-amazon.com/images/I/61JVu+qPpDL.jpg",
-      "https://m.media-amazon.com/images/I/71vbKIr4N5L.jpg",
-      "https://m.media-amazon.com/images/I/81sxUg1-tIL.jpg"
+      "/assets/products/B0B9ZD8GVV-1.jpg",
+      "/assets/products/B0B9ZD8GVV-2.jpg",
+      "/assets/products/B0B9ZD8GVV-3.jpg",
+      "/assets/products/B0B9ZD8GVV-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0B9ZD8GVV?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Squeaky Cheeks Cooling Body and Foot Powder (5oz) 2 Pack | Talc-Free and All Natural Powder | Active Formula | Minty Fresh Scent With Essential Oils | Relief From Chafing Sweat and Odor"
@@ -1674,7 +1665,7 @@ window.SNM_DATA = {
    "brand": "Squeaky Cheeks",
    "brandSlug": "squeaky-cheeks",
    "category": "Body Care",
-   "image": "https://m.media-amazon.com/images/I/61UJOzYIFDL.jpg",
+   "image": "/assets/products/B0BD64YWHY-0.jpg",
    "rating": 4.4,
    "ratingCount": 136,
    "priceMin": 15.5,
@@ -1695,12 +1686,12 @@ window.SNM_DATA = {
      "listPrice": 13.95,
      "rating": 4.4,
      "ratingCount": 136,
-     "image": "https://m.media-amazon.com/images/I/61UJOzYIFDL.jpg",
+     "image": "/assets/products/B0BD64YWHY-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/61Lqt5rUBtL.jpg",
-      "https://m.media-amazon.com/images/I/71xcIpmaiRL.jpg",
-      "https://m.media-amazon.com/images/I/8182MQ+YEZL.jpg",
-      "https://m.media-amazon.com/images/I/81ZL8tOnWoL.jpg"
+      "/assets/products/B0BD64YWHY-1.jpg",
+      "/assets/products/B0BD64YWHY-2.jpg",
+      "/assets/products/B0BD64YWHY-3.jpg",
+      "/assets/products/B0BD64YWHY-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0BD64YWHY?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Squeaky Cheeks Baby Powder (5oz) | Organic | Unscented Talc-Free and All Natural Powder | Effective Relief from Rash Wetness and Itching | Also Ideal for Adults"
@@ -1714,7 +1705,7 @@ window.SNM_DATA = {
    "brand": "Boulder Ball",
    "brandSlug": "boulder-ball",
    "category": "Games & Fitness",
-   "image": "https://m.media-amazon.com/images/I/81XJhBVoMRL.jpg",
+   "image": "/assets/products/B0BLP3Y7RK-0.jpg",
    "rating": 4.6,
    "ratingCount": 920,
    "priceMin": 54.99,
@@ -1735,12 +1726,12 @@ window.SNM_DATA = {
      "listPrice": 56.99,
      "rating": 4.6,
      "ratingCount": 920,
-     "image": "https://m.media-amazon.com/images/I/81XJhBVoMRL.jpg",
+     "image": "/assets/products/B0BLP3Y7RK-0.jpg",
      "gallery": [
-      "https://m.media-amazon.com/images/I/611xvVl-O+L.jpg",
-      "https://m.media-amazon.com/images/I/6123u-1CkqL.jpg",
-      "https://m.media-amazon.com/images/I/61UVTA4Bh0L.jpg",
-      "https://m.media-amazon.com/images/I/611bI6wTwcL.jpg"
+      "/assets/products/B0BLP3Y7RK-1.jpg",
+      "/assets/products/B0BLP3Y7RK-2.jpg",
+      "/assets/products/B0BLP3Y7RK-3.jpg",
+      "/assets/products/B0BLP3Y7RK-4.jpg"
      ],
      "buyUrl": "https://www.amazon.com/dp/B0BLP3Y7RK?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Boulder Ball 3D Climbing Ball I World Novelty I Concentration, Creativity & Dexterity I Puzzle Ball Toy I Bouldering Gift I Portable Climbing Game"
@@ -1754,7 +1745,7 @@ window.SNM_DATA = {
    "brand": "ARID Manufacturing",
    "brandSlug": "arid",
    "category": "Tactical Gear",
-   "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+   "image": "/assets/products/B0DSJXV9LH-0.jpg",
    "rating": 5.0,
    "ratingCount": 3,
    "priceMin": 39.99,
@@ -1775,7 +1766,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 5.0,
      "ratingCount": 3,
-     "image": "https://m.media-amazon.com/images/I/61k70qj1G0L.jpg",
+     "image": "/assets/products/B0DSJXV9LH-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0DSJXV9LH?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "A.R.S. Mod 1 Rifle Sling - Heavy Duty, Mil-Spec Hardware, Two-Point Tactical Design, Rapid Adjustment - Made in USA, Berry Compliant"
@@ -1789,7 +1780,7 @@ window.SNM_DATA = {
    "brand": "ARID Manufacturing",
    "brandSlug": "arid",
    "category": "Tactical Gear",
-   "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+   "image": "/assets/products/B0GPFKGP4V-0.jpg",
    "rating": 0,
    "ratingCount": 0,
    "priceMin": 29.99,
@@ -1810,7 +1801,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 0,
      "ratingCount": 0,
-     "image": "https://m.media-amazon.com/images/I/61eI2WCq0AL.jpg",
+     "image": "/assets/products/B0GPFKGP4V-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0GPFKGP4V?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Rail System Overwrap Camo Italian Vegetato – Universal Picatinny Rail Cover I Removable I NIR Compliant I Fire Retardant I Reversible I Berry Compliant I USA Made"
@@ -1824,7 +1815,7 @@ window.SNM_DATA = {
    "brand": "SnapPoint",
    "brandSlug": "snappoint",
    "category": "Shooting Sports",
-   "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+   "image": "/assets/products/B0H6KJYBBK-0.jpg",
    "rating": 0,
    "ratingCount": 0,
    "priceMin": 34.99,
@@ -1845,7 +1836,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 0,
      "ratingCount": 0,
-     "image": "https://m.media-amazon.com/images/I/5113I6OsoqL.jpg",
+     "image": "/assets/products/B0H6KJYBBK-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0H6KJYBBK?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "SnapPoint 9mm Snap Caps 20 Pack | Dry Fire Dummy Rounds | SnapPlug Primer | Inert Reusable | Made in USA"
@@ -1859,7 +1850,7 @@ window.SNM_DATA = {
    "brand": "SnapPoint",
    "brandSlug": "snappoint",
    "category": "Shooting Sports",
-   "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+   "image": "/assets/products/B0H6H8YPX9-0.jpg",
    "rating": 0,
    "ratingCount": 0,
    "priceMin": 24.99,
@@ -1880,7 +1871,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 0,
      "ratingCount": 0,
-     "image": "https://m.media-amazon.com/images/I/51EbN4V+k6L.jpg",
+     "image": "/assets/products/B0H6H8YPX9-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0H6H8YPX9?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "SnapPoint MagBlock Dry Fire Training Insert, Set of 5 | Reusable Trigger Reset Aid for Dry Fire Practice | Laser Training Cartridge Compatible"
@@ -1894,7 +1885,7 @@ window.SNM_DATA = {
    "brand": "Infant Dry",
    "brandSlug": "infant-dry",
    "category": "Body Care",
-   "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+   "image": "/assets/products/B08C672M5F-0.jpg",
    "rating": 4.2,
    "ratingCount": 260,
    "priceMin": 15.25,
@@ -1915,7 +1906,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 4.2,
      "ratingCount": 260,
-     "image": "https://m.media-amazon.com/images/I/61SW+cC9LBL.jpg",
+     "image": "/assets/products/B08C672M5F-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B08C672M5F?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Infant Dry All Natural Baby Powder 10 Oz - Gentle Formula Talc Free, All Natural and Unscented Dusting Powder for Sensitive Baby Skin"
@@ -1929,7 +1920,7 @@ window.SNM_DATA = {
    "brand": "Infant Dry",
    "brandSlug": "infant-dry",
    "category": "Body Care",
-   "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+   "image": "/assets/products/B093QQ1VSB-0.jpg",
    "rating": 4.5,
    "ratingCount": 112,
    "priceMin": 15.5,
@@ -1950,7 +1941,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 4.5,
      "ratingCount": 112,
-     "image": "https://m.media-amazon.com/images/I/61UCj6xsQGL.jpg",
+     "image": "/assets/products/B093QQ1VSB-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B093QQ1VSB?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Squeaky Cheeks Comfort Blend Body and Foot Powder(5 oz) | Organic Talc-Free and All Natural Powder | Comfort Formula | Fresh Scent With Essential Oils | Effective Relief From Chafing, Sweat and Odor"
@@ -1964,7 +1955,7 @@ window.SNM_DATA = {
    "brand": "Infant Dry",
    "brandSlug": "infant-dry",
    "category": "Body Care",
-   "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+   "image": "/assets/products/B0BTMSKZ5H-0.jpg",
    "rating": 4.2,
    "ratingCount": 102,
    "priceMin": 15.5,
@@ -1985,7 +1976,7 @@ window.SNM_DATA = {
      "listPrice": 0,
      "rating": 4.2,
      "ratingCount": 102,
-     "image": "https://m.media-amazon.com/images/I/619LWJgMkIL.jpg",
+     "image": "/assets/products/B0BTMSKZ5H-0.jpg",
      "gallery": [],
      "buyUrl": "https://www.amazon.com/dp/B0BTMSKZ5H?m=A8FR7JLOLEG97&psc=1",
      "fullTitle": "Squeaky Cheek Organic Talc-Free Unscented Dusting Powder (5oz) - Gentle, Nourishing, Fragrance-Free for Sensitive Skin"

@@ -1,5 +1,4 @@
-/* Sales N More preview — shared core for all three design directions (A/B/C).
-   The DOM contract (ids/classes) is identical across themes; only the stylesheet swaps. */
+/* Sales N More — shared front-end for the site (Design B / Modern Charcoal). */
 (function () {
   const D = window.SNM_DATA;
   if (!D || !D.products) return; // data failed to load — leave static content visible
@@ -9,7 +8,6 @@
   const money = (n) => "$" + n.toFixed(2);
   const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
   const SHOP_URL = document.documentElement.dataset.shop || "shop.html";
-  const THEME_LOCKED = !!document.documentElement.dataset.lock;
 
   /* Scroll reveal (respects prefers-reduced-motion via CSS). Defined before first use. */
   const io = new IntersectionObserver(
@@ -92,21 +90,6 @@
     });
   }
 
-  /* ---------- Hero floating brand logos (home) ---------- */
-  const hl = $("#hero-logos");
-  if (hl) {
-    const picks = D.brands.filter(function (b) { return b.hasProducts; }).slice(0, 5);
-    const pos = [
-      { t: 8, l: 20, s: 1 }, { t: 30, l: 62, s: .86 }, { t: 52, l: 12, s: .92 },
-      { t: 66, l: 58, s: .8 }, { t: 40, l: 36, s: 1.05 }
-    ];
-    hl.innerHTML = picks.map(function (b, i) {
-      const p = pos[i] || pos[0];
-      return '<span class="hl-chip" style="top:' + p.t + "%;left:" + p.l + "%;--s:" + p.s + ";--d:" + (i * 0.7) + 's">' +
-        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + '"></span>';
-    }).join("");
-  }
-
   /* ---------- Featured products (home) — top reviewed, one per brand for variety ---------- */
   const feat = $("#featured-grid");
   if (feat) {
@@ -132,7 +115,7 @@
       const items = D.listings.filter(function (l) { return l.brandSlug === b.slug; })
         .sort(function (x, y) { return y.ratingCount - x.ratingCount; });
       return (
-        '<section class="brand-block rv" id="brand-' + esc(b.slug) + '">' +
+        '<section class="brand-block rv' + (items.length <= 2 ? " thin" : "") + '" id="brand-' + esc(b.slug) + '">' +
         '<div class="bb-head">' +
         '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">' +
         '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
@@ -200,7 +183,8 @@
     let current = (askedAsin && listing.variants.find(function (v) { return v.asin === askedAsin; })) || listing.variants[0];
 
     function priceHTML(v) {
-      return (v.listPrice && v.listPrice > v.price ? '<span class="list-price">' + money(v.listPrice) + "</span>" : "") + money(v.price);
+      // No discount/strikethrough display — always show the plain price, never listPrice.
+      return money(v.price);
     }
 
     function renderThumbs(v, mainSrc) {
@@ -302,15 +286,34 @@
     }
   }
 
-  /* ---------- Contact form (preview only) ---------- */
+  /* ---------- Contact form ----------
+     Posts to FormSubmit.co (no backend to host, no account needed to wire up —
+     first submission sends kenny@salesnmorellc.com a one-time confirmation link
+     to activate the address, per https://formsubmit.co). If the fetch fails
+     (offline, blocked, JS disabled), the form's own action/method attributes
+     still submit it as a normal POST + redirect, so nothing is form-only-JS. */
   const form = $("#contact-form");
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      form.querySelectorAll("input, textarea, button").forEach(function (el) { el.disabled = true; });
       const st = $("#form-status");
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
       st.hidden = false;
-      st.textContent = "Thanks — this is a design preview, no message was sent.";
+      st.classList.remove("form-status--error");
+      st.textContent = "Sending…";
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("bad status");
+          form.reset();
+          form.querySelectorAll("input, textarea").forEach(function (el) { el.disabled = true; });
+          st.textContent = "Thanks — your message was sent. We'll get back to you shortly.";
+        })
+        .catch(function () {
+          st.classList.add("form-status--error");
+          st.textContent = "Something went wrong sending that — please email kenny@salesnmorellc.com directly.";
+          btn.disabled = false;
+        });
     });
   }
 
@@ -322,32 +325,6 @@
       burger.setAttribute("aria-expanded", $(".nav").classList.contains("open"));
     });
   }
-
-  /* ---------- Theme switcher (A/B/C) ---------- */
-  (function themeSwitch() {
-    if (THEME_LOCKED) return;
-    const names = { a: "Gold Editorial", b: "Modern Charcoal", c: "Crisp Minimal" };
-    const cur = document.documentElement.dataset.theme || "a";
-    const wrap = document.createElement("div");
-    wrap.className = "theme-switch";
-    wrap.innerHTML =
-      '<span class="ts-label">Design</span>' +
-      ["a", "b", "c"].map(function (k) {
-        return '<button type="button" class="ts-btn' + (k === cur ? " active" : "") + '" data-t="' + k + '" title="' + names[k] + '">' + k.toUpperCase() + "</button>";
-      }).join("");
-    document.body.appendChild(wrap);
-    wrap.addEventListener("click", function (e) {
-      const b = e.target.closest(".ts-btn");
-      if (!b) return;
-      const t = b.dataset.t;
-      document.documentElement.dataset.theme = t;
-      const link = document.getElementById("theme-css");
-      if (link) link.href = "theme-" + t + ".css";
-      try { localStorage.setItem("snm-theme", t); } catch (err) {}
-      const u = new URL(location); u.searchParams.set("theme", t); history.replaceState(null, "", u);
-      wrap.querySelectorAll(".ts-btn").forEach(function (x) { x.classList.toggle("active", x === b); });
-    });
-  })();
 
   observeReveals();
   setTimeout(function () {

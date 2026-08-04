@@ -5,14 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sales N More — Your Trusted E-Commerce Marketplace Partner</title>
 <meta name="description" content="Sales N More buys your inventory upfront, optimizes your listings for free, and grows your brand across every major online channel. More Solutions. More Success.">
-<link rel="icon" href="assets/favicon-32.png">
+<link rel="canonical" href="https://www.salesnmorellc.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.salesnmorellc.com/">
+<meta property="og:title" content="Sales N More — Your Trusted E-Commerce Marketplace Partner">
+<meta property="og:description" content="Sales N More buys your inventory upfront, optimizes your listings for free, and grows your brand across every major online channel. More Solutions. More Success.">
+<meta property="og:image" content="https://www.salesnmorellc.com/assets/logo-header-800.png">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" id="theme-css" href="theme-a.css">
-<script>(function(){var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('snm-theme')||'a';if(!/^[abc]$/.test(t))t='a';document.documentElement.dataset.theme=t;var l=document.getElementById('theme-css');if(l)l.href='theme-'+t+'.css';})();</script>
+<link rel="stylesheet" id="theme-css" href="theme-b.css?v=5">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="container">
@@ -28,10 +39,9 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-arc" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-copy">
         <div class="eyebrow rv">More Solutions. More Success.</div>
@@ -48,7 +58,29 @@
         </ul>
       </div>
       <div class="hero-visual rv" aria-hidden="true">
-        <div class="hero-logos" id="hero-logos"></div>
+        <div class="ld-wrap">
+          <svg viewBox="0 0 420 380" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="#C6892B" stroke-width="1.5">
+              <path d="M30 300 L30 260 L70 260 L70 300 Z"/>
+              <path d="M30 260 L50 248 L90 248 L70 260 Z"/>
+              <path d="M70 260 L90 248 L90 288 L70 300 Z"/>
+              <path d="M78 235 L78 195 L118 195 L118 235 Z"/>
+              <path d="M78 195 L98 183 L138 183 L118 195 Z"/>
+              <path d="M118 195 L138 183 L138 223 L118 235 Z"/>
+              <path d="M8 235 L8 195 L48 195 L48 235 Z"/>
+              <path d="M8 195 L28 183 L68 183 L48 195 Z"/>
+              <path d="M48 195 L68 183 L68 223 L48 235 Z"/>
+            </g>
+            <line x1="0" y1="300" x2="140" y2="300" stroke="#C6892B" stroke-width="1.5"/>
+            <path class="ld-dash" d="M100 230 C 180 180, 230 130, 300 90" stroke="#E7B24A" stroke-width="2" stroke-linecap="round"/>
+            <g transform="translate(300 60) rotate(12)">
+              <rect x="-46" y="-46" width="92" height="92" stroke="#C6892B" stroke-width="1.5"/>
+              <rect x="-30" y="-30" width="60" height="60" stroke="#C6892B" stroke-width="1" opacity=".6"/>
+            </g>
+            <circle cx="340" cy="110" r="4" fill="none" stroke="#E7B24A" stroke-width="1.5"/>
+            <circle cx="360" cy="130" r="3" fill="none" stroke="#E7B24A" stroke-width="1.5"/>
+          </svg>
+        </div>
       </div>
     </div>
   </section>
@@ -158,7 +190,11 @@
         <p class="contact-lede">Tell us about your brand and product line — we'll get back to you with a plan.</p>
         <a class="mail" href="mailto:kenny@salesnmorellc.com">kenny@salesnmorellc.com</a>
       </div>
-      <form class="form rv" id="contact-form">
+      <form class="form rv" id="contact-form" action="https://formsubmit.co/kenny@salesnmorellc.com" method="POST">
+        <input type="hidden" name="_subject" value="New inquiry — salesnmorellc.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <label>Name<input type="text" name="name" required autocomplete="name"></label>
         <label>Email<input type="email" name="email" required autocomplete="email"></label>
         <label>Company / Brand<input type="text" name="company" autocomplete="organization"></label>
@@ -192,6 +228,6 @@
 </footer>
 
 <script src="data.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
