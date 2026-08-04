@@ -331,14 +331,9 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .footer-links a:hover { color: var(--gold-bright); }
 .footer-note { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid rgba(255, 255, 255, .12); font-size: .8rem; color: var(--on-char-3); }
 
-/* Product detail modal */
-.pm-overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: rgba(22, 21, 20, .62); backdrop-filter: blur(6px); opacity: 0; transition: opacity .2s ease-out; padding: 4vh 4vw; }
-.pm-overlay.show { opacity: 1; }
-body.pm-open { overflow: hidden; }
-.pm { position: relative; background: var(--card); border: 1px solid var(--border-2); border-radius: var(--radius); box-shadow: 0 30px 70px rgba(0, 0, 0, .45); width: min(920px, 100%); max-height: 92vh; overflow: auto; transform: translateY(14px) scale(.985); transition: transform .2s ease-out; }
-.pm-overlay.show .pm { transform: none; }
-.pm-close { position: absolute; top: 12px; right: 12px; z-index: 3; width: 44px; height: 44px; border-radius: var(--radius); border: 1px solid var(--border-2); background: var(--card); font-size: 1.5rem; line-height: 1; color: var(--ink-2); transition: var(--tr); }
-.pm-close:hover { border-color: var(--gold); color: var(--gold-ink); }
+/* Shared product-media/info classes — originally the product modal, now reused as the
+   PDP's inner layout (see .pdp-panel below for the page-level wrapper that replaced
+   the old .pm-overlay/.pm modal chrome). */
 .pm-inner { display: grid; grid-template-columns: 1fr 1.1fr; }
 .pm-media { background: #fff; display: grid; place-items: center; align-content: center; gap: 1rem; padding: 2.6rem; border-right: 1px solid var(--border); }
 .pm-media > img { max-height: 460px; object-fit: contain; }
@@ -355,17 +350,11 @@ body.pm-open { overflow: hidden; }
 .pm-feats { list-style: none; display: grid; gap: .45rem; margin: .2rem 0; }
 .pm-feats li { position: relative; padding-left: 1.15rem; font-size: .92rem; color: var(--ink-2); }
 .pm-feats li::before { content: ""; position: absolute; left: 0; top: .5em; width: 7px; height: 7px; border-radius: 1px; background: var(--gold); }
-.pm-buy-row { display: flex; align-items: center; gap: 1.2rem; margin-top: auto; padding-top: .6rem; }
-.pm-price { font-family: var(--f-head); font-weight: 800; font-size: 1.85rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.pm-buy { padding: .9rem 2.6rem; }
 @media (max-width: 860px) {
-  .pm-overlay { padding: 0; place-items: end center; }
-  .pm { width: 100%; max-height: 94dvh; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 0; }
   .pm-inner { grid-template-columns: 1fr; }
   .pm-media { border-right: 0; border-bottom: 1px solid var(--border); padding: 1.4rem; }
   .pm-media > img { max-height: 240px; }
   .pm-info { padding: 1.5rem 1.4rem 2rem; }
-  .pm-buy-row { position: sticky; bottom: 0; background: var(--card); margin: 0 -1.4rem; padding: .8rem 1.4rem; border-top: 1px solid var(--border); box-shadow: 0 -8px 16px -12px rgba(22, 21, 20, .18); }
 }
 
 /* Theme switcher — charcoal pill, sharp corners, amber active */
@@ -418,3 +407,85 @@ html.js .rv.is-in { opacity: 1; transform: none; }
 }
 
 .p-newlabel { font-family: var(--f-ui); font-size: .8rem; font-weight: 700; letter-spacing: .05em; opacity: .7; }
+
+/* Listing card — options tag (multi-variant products on shop/home grids) */
+.p-options-tag {
+  align-self: flex-start; margin-top: -.1rem; font-family: var(--f-ui); font-size: .7rem; font-weight: 700;
+  letter-spacing: .04em; text-transform: uppercase; color: var(--gold-ink); background: var(--gold-soft);
+  border-radius: var(--radius-pill); padding: .18rem .55rem;
+}
+.p-card { text-decoration: none; }
+
+/* ---------------------------------------------------------------------- */
+/* Product detail page (PDP)                                              */
+/* ---------------------------------------------------------------------- */
+
+.pdp-hero { padding: 28px 0 8px; }
+.pdp-breadcrumb {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-family: var(--f-ui);
+  font-size: .8rem; font-weight: 600; color: var(--ink-3); margin-bottom: 1.4rem;
+}
+.pdp-breadcrumb a { color: var(--ink-3); transition: var(--tr); }
+.pdp-breadcrumb a:hover { color: var(--gold-ink); }
+.pdp-breadcrumb span[aria-hidden] { opacity: .5; }
+.pdp-breadcrumb .current { color: var(--ink); font-weight: 700; }
+
+/* Panel — plain card boundary (not a floating modal), reuses .pm-inner/.pm-media/.pm-info grid+column styling as-is */
+.pdp-panel {
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); overflow: hidden;
+  opacity: 0; transform: translateY(14px) scale(.985); transition: opacity .2s ease-out, transform .2s ease-out;
+}
+.pdp-panel.show { opacity: 1; transform: none; }
+
+/* Hero product image — entrance on load AND crossfade on variant switch share one rule
+   (JS toggles the same opacity/scale state for both moments; .fading = "hidden" state).
+   Scoped via .pdp-panel ancestor since the image itself reuses the shared .pm-media class. */
+.pdp-panel .pm-media > img { transition: opacity .3s ease-out, transform .3s ease-out; }
+.pdp-panel .pm-media > img.fading { opacity: 0; transform: scale(.97); }
+
+.pdp-buy-row { display: flex; align-items: center; gap: 1.2rem; margin-top: auto; padding-top: .6rem; flex-wrap: wrap; }
+.pdp-price { font-family: var(--f-head); font-weight: 800; font-size: 1.85rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.pdp-price .list-price { font-size: 1.05rem; font-weight: 600; color: var(--ink-3); text-decoration: line-through; margin-right: .5rem; }
+.pdp-buy { padding: .9rem 2.6rem; }
+.pdp-buy:active { transform: scale(.97); }
+.pdp-trust-note { font-size: .78rem; color: var(--ink-3); margin-top: .5rem; flex-basis: 100%; }
+
+/* Variant chips */
+.variant-row { display: flex; flex-direction: column; gap: .5rem; margin: .3rem 0 .2rem; }
+.variant-row .variant-label { font-family: var(--f-ui); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.variant-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.variant-chip {
+  font-family: var(--f-ui); font-size: .82rem; font-weight: 600; min-height: 44px; min-width: 44px;
+  display: inline-flex; align-items: center; padding: .5rem 1.1rem; border-radius: var(--radius);
+  border: 1.5px solid var(--border-2); background: var(--card); color: var(--ink-2); transition: var(--tr); cursor: pointer;
+}
+.variant-chip:hover { border-color: var(--gold); color: var(--gold-ink); }
+.variant-chip.active { background: var(--gold-soft); border-color: var(--gold); color: var(--gold-ink); font-weight: 700; }
+
+/* Related products */
+.pdp-related { padding: 3.5rem 0 4rem; margin-top: 2rem; border-top: 1px solid var(--border); }
+.pdp-related-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 1.4rem; }
+
+/* Sticky mobile Add to Cart bar */
+.sticky-cart-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; display: none; align-items: center; gap: .9rem;
+  background: var(--card); border-top: 1px solid var(--border); padding: .7rem 5%;
+  box-shadow: 0 -8px 20px -12px rgba(22, 21, 20, .22);
+  transform: translateY(100%); transition: transform .25s ease-out;
+}
+.sticky-cart-bar.show { transform: none; }
+.sticky-cart-bar .scb-price { font-family: var(--f-head); font-weight: 800; font-size: 1.05rem; flex: 1; }
+.sticky-cart-bar .btn { padding: .65rem 1.4rem; min-height: 44px; }
+
+/* Note: .pm-inner/.pm-media/.pm-info already get correct mobile stacking from the
+   existing @media (max-width: 860px) block above (those selectors are bare, not
+   scoped to .pm-overlay, so they apply here too since the PDP reuses those classes). */
+@media (min-width: 861px) { .sticky-cart-bar { display: none !important; } }
+@media (max-width: 860px) {
+  .sticky-cart-bar { display: flex; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdp-panel, .pdp-panel .pm-media > img, .sticky-cart-bar { transition: none !important; opacity: 1 !important; transform: none !important; }
+  .pdp-buy:active { transform: none !important; }
+}

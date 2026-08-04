@@ -8,6 +8,8 @@
   const $ = (s, r) => (r || document).querySelector(s);
   const money = (n) => "$" + n.toFixed(2);
   const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+  const SHOP_URL = document.documentElement.dataset.shop || "shop.html";
+  const THEME_LOCKED = !!document.documentElement.dataset.lock;
 
   /* Scroll reveal (respects prefers-reduced-motion via CSS). Defined before first use. */
   const io = new IntersectionObserver(
@@ -35,90 +37,33 @@
     );
   }
 
-  function productCard(p) {
+  /* ---------- Listing card (shared home + shop grids) ----------
+     Renders one card per grouped listing (Shopify-style: a multi-variant
+     product collapses to ONE card with an "N options" tag; every one of
+     the underlying SKUs remains reachable via the product page's variant
+     chips — nothing in D.listings is ever dropped). Real <a> link, no JS
+     click-binding needed for navigation. */
+  const PRODUCT_BASE = document.documentElement.dataset.productBase || "product/";
+
+  function listingHref(l) { return PRODUCT_BASE + l.slug + "/"; }
+
+  function listingCard(l) {
+    const n = l.variants.length;
+    const priceHTML = n > 1 && l.priceMin !== l.priceMax
+      ? money(l.priceMin) + "&nbsp;&ndash;&nbsp;" + money(l.priceMax)
+      : money(l.priceMin);
     return (
-      '<article class="p-card rv" data-asin="' + esc(p.asin) + '">' +
-      '<div class="p-img"><img src="' + esc(p.image) + '" alt="' + esc(p.brand + " " + p.name) + '" loading="lazy"></div>' +
+      '<a class="p-card rv" href="' + esc(listingHref(l)) + '">' +
+      '<div class="p-img"><img src="' + esc(l.image) + '" alt="' + esc(l.brand + " " + l.name) + '" loading="lazy"></div>' +
       '<div class="p-body">' +
-      '<span class="p-brand">' + esc(p.brand) + "</span>" +
-      '<p class="p-name"><button type="button" class="p-link">' + esc(p.name) + "</button></p>" +
-      '<div class="p-rating">' + starsHTML(p.rating, p.ratingCount) + "</div>" +
-      '<div class="p-price">' + money(p.price) + "</div>" +
-      "</div></article>"
+      '<span class="p-brand">' + esc(l.brand) + "</span>" +
+      (n > 1 ? '<span class="p-options-tag">' + n + " options</span>" : "") +
+      '<p class="p-name">' + esc(l.name) + "</p>" +
+      '<div class="p-rating">' + starsHTML(l.rating, l.ratingCount) + "</div>" +
+      '<div class="p-price">' + priceHTML + "</div>" +
+      "</div></a>"
     );
   }
-
-  const byAsin = {};
-  D.products.forEach(function (p) { byAsin[p.asin] = p; });
-
-  function bindCards(root) {
-    (root || document).querySelectorAll(".p-card[data-asin]").forEach(function (c) {
-      c.addEventListener("click", function () { openModal(byAsin[c.dataset.asin]); });
-    });
-  }
-
-  /* ---------- Product detail modal ---------- */
-  let lastFocus = null;
-  const modal = document.createElement("div");
-  modal.className = "pm-overlay";
-  modal.setAttribute("hidden", "");
-  modal.innerHTML = '<div class="pm" role="dialog" aria-modal="true" aria-labelledby="pm-title"><button class="pm-close" aria-label="Close">&times;</button><div class="pm-inner"></div></div>';
-  document.body.appendChild(modal);
-
-  function renderModal(p, imgIdx) {
-    const images = [p.image].concat(p.gallery || []).slice(0, 5);
-    const mainImg = images[Math.min(imgIdx || 0, images.length - 1)];
-    const thumbs = images.length > 1
-      ? '<div class="pm-thumbs">' + images.map(function (u, i) {
-          return '<button type="button" class="pm-thumb' + (i === (imgIdx || 0) ? " active" : "") + '" data-img="' + i + '" aria-label="Image ' + (i + 1) + '"><img src="' + esc(u) + '" alt=""></button>';
-        }).join("") + "</div>"
-      : "";
-    const feats = (p.features && p.features.length)
-      ? '<ul class="pm-feats">' + p.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>"
-      : "";
-    $(".pm-inner", modal).innerHTML =
-      '<div class="pm-media"><img src="' + esc(mainImg) + '" alt="' + esc(p.brand + " " + p.name) + '">' + thumbs + "</div>" +
-      '<div class="pm-info">' +
-      '<span class="p-brand">' + esc(p.brand) + "</span>" +
-      '<h3 class="pm-title" id="pm-title">' + esc(p.name) + "</h3>" +
-      '<div class="p-rating">' + starsHTML(p.rating, p.ratingCount) + '<a class="pm-reviews-link" href="' + esc(p.buyUrl) + '#customerReviews" target="_blank" rel="nofollow noopener">Read reviews</a></div>' +
-      (p.shortDesc ? '<p class="pm-desc">' + esc(p.shortDesc) + "</p>" : "") +
-      feats +
-      '<div class="pm-buy-row">' +
-      '<div class="pm-price">' + money(p.price) + "</div>" +
-      '<a class="btn btn-gold pm-buy" href="' + esc(p.buyUrl) + '" target="_blank" rel="nofollow noopener">Buy</a>' +
-      "</div>" +
-      "</div>";
-    modal.querySelectorAll(".pm-thumb").forEach(function (b) {
-      b.addEventListener("click", function () { renderModal(p, +b.dataset.img); });
-    });
-  }
-
-  function openModal(p) {
-    if (!p) return;
-    lastFocus = document.activeElement;
-    renderModal(p, 0);
-    modal.removeAttribute("hidden");
-    document.body.classList.add("pm-open");
-    requestAnimationFrame(function () { modal.classList.add("show"); $(".pm-close", modal).focus(); });
-  }
-  function closeModal() {
-    modal.classList.remove("show");
-    document.body.classList.remove("pm-open");
-    setTimeout(function () { modal.setAttribute("hidden", ""); }, 200);
-    if (lastFocus) lastFocus.focus();
-  }
-  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
-  $(".pm-close", modal).addEventListener("click", closeModal);
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !modal.hasAttribute("hidden")) closeModal();
-    if (e.key === "Tab" && !modal.hasAttribute("hidden")) {
-      const f = modal.querySelectorAll("button, a, [tabindex]");
-      const first = f[0], last = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
 
   /* ---------- Brand marquee (home) — two counter-scrolling rows ---------- */
   const mq = $("#brand-marquee");
@@ -126,7 +71,7 @@
     const tile = function (b, clone) {
       const label = b.hasProducts ? b.productCount + (b.productCount === 1 ? " product" : " products") : "Coming soon";
       return (
-        '<a class="brand-tile" href="shop.html' + (b.hasProducts ? "#brand-" + b.slug : "") + '"' +
+        '<a class="brand-tile" href="' + SHOP_URL + (b.hasProducts ? "#brand-" + b.slug : "") + '"' +
         (clone ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="' + esc(b.name) + '"') + ">" +
         '<span class="bt-sheen" aria-hidden="true"></span>' +
         '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '">' +
@@ -166,11 +111,11 @@
   const feat = $("#featured-grid");
   if (feat) {
     const seen = {}, picks = [];
-    D.products.slice().sort(function (a, b) { return b.ratingCount - a.ratingCount; }).forEach(function (p) {
-      if (!seen[p.brand]) { seen[p.brand] = 1; picks.push(p); }
+    D.listings.slice().sort(function (a, b) { return b.ratingCount - a.ratingCount; }).forEach(function (l) {
+      if (!seen[l.brand]) { seen[l.brand] = 1; picks.push(l); }
     });
-    feat.innerHTML = picks.slice(0, 4).map(productCard).join("");
-    bindCards(feat);
+    feat.innerHTML = picks.slice(0, 4).map(listingCard).join("");
+    observeReveals(feat);
   }
 
   /* ---------- Shop page — brand sections + jump nav ---------- */
@@ -184,7 +129,7 @@
       }).join("");
     }
     sections.innerHTML = active.map(function (b) {
-      const items = D.products.filter(function (p) { return p.brandSlug === b.slug; })
+      const items = D.listings.filter(function (l) { return l.brandSlug === b.slug; })
         .sort(function (x, y) { return y.ratingCount - x.ratingCount; });
       return (
         '<section class="brand-block rv" id="brand-' + esc(b.slug) + '">' +
@@ -193,11 +138,10 @@
         '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
         '<span class="bb-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></div>" +
         "</div>" +
-        '<div class="shop-grid">' + items.map(productCard).join("") + "</div>" +
+        '<div class="shop-grid">' + items.map(listingCard).join("") + "</div>" +
         "</section>"
       );
     }).join("");
-    bindCards(sections);
 
     const soon = $("#coming-soon");
     if (soon) {
@@ -225,6 +169,139 @@
     observeReveals(sections);
   }
 
+  /* ---------- Product detail page (PDP) hydration ----------
+     The static HTML (generated by scripts/build_product_pages.py) already has
+     correct, real content for the default variant baked in — this only adds
+     interactivity (variant switching, image crossfade, sticky mobile bar,
+     entrance animation) on top of it. Every price/title/desc/image element
+     below is re-derived from D.listings (the single source of truth also
+     used to build the static markup), so the two can never drift apart. */
+  const pdpSlug = document.body && document.body.dataset.listingSlug;
+  if (pdpSlug && D.listings) {
+    const listing = D.listings.find(function (l) { return l.slug === pdpSlug; });
+    if (listing) hydratePDP(listing);
+  }
+
+  function hydratePDP(listing) {
+    const panel = $("#pdp-panel");
+    const mainImg = $("#pdp-main-img");
+    const thumbs = $("#pdp-thumbs");
+    const title = $("#pdp-title");
+    const rating = $("#pdp-rating");
+    const price = $("#pdp-price");
+    const buyBtn = $("#pdp-buy-btn");
+    const chipsWrap = $("#pdp-variant-chips");
+    const stickyBar = $("#pdp-sticky-bar");
+    const scbPrice = $("#scb-price");
+    const scbBuyBtn = $("#scb-buy-btn");
+    if (!panel || !mainImg) return;
+
+    const askedAsin = new URL(location).searchParams.get("variant");
+    let current = (askedAsin && listing.variants.find(function (v) { return v.asin === askedAsin; })) || listing.variants[0];
+
+    function priceHTML(v) {
+      return (v.listPrice && v.listPrice > v.price ? '<span class="list-price">' + money(v.listPrice) + "</span>" : "") + money(v.price);
+    }
+
+    function renderThumbs(v, mainSrc) {
+      const images = [v.image].concat(v.gallery || []).slice(0, 5);
+      thumbs.innerHTML = images.length > 1
+        ? images.map(function (u, i) {
+            return '<button type="button" class="pm-thumb' + (u === mainSrc ? " active" : "") + '" data-img="' + esc(u) + '" aria-label="Image ' + (i + 1) + '"><img src="' + esc(u) + '" alt=""></button>';
+          }).join("")
+        : "";
+    }
+
+    let pendingImageSwap = null;
+
+    function render(v, opts) {
+      opts = opts || {};
+      current = v;
+
+      /* Buy link, price, and title update SYNCHRONOUSLY, never inside the crossfade's
+         setTimeout — a customer who clicks a variant chip and immediately clicks
+         Add to Cart must always land on the variant they just selected, not whatever
+         was showing a moment before. Only the product photo itself gets the delayed
+         crossfade treatment (purely visual, no purchase decision rides on it). */
+      title.textContent = v.fullTitle || (listing.name + (v.label ? " — " + v.label : ""));
+      rating.innerHTML = starsHTML(v.rating, v.ratingCount) + '<a class="pm-reviews-link" href="' + esc(v.buyUrl) + '#customerReviews" target="_blank" rel="nofollow noopener">Read reviews</a>';
+      price.innerHTML = priceHTML(v);
+      buyBtn.href = v.buyUrl;
+      if (scbPrice) scbPrice.innerHTML = priceHTML(v);
+      if (scbBuyBtn) scbBuyBtn.href = v.buyUrl;
+      document.title = (v.fullTitle || listing.name) + " — Sales N More";
+      if (chipsWrap) {
+        chipsWrap.querySelectorAll(".variant-chip").forEach(function (c) {
+          c.classList.toggle("active", c.dataset.asin === v.asin);
+        });
+      }
+      if (opts.updateHistory !== false) {
+        const u = new URL(location);
+        if (listing.variants.length > 1) u.searchParams.set("variant", v.asin); else u.searchParams.delete("variant");
+        history.replaceState(null, "", u);
+      }
+
+      const swapImage = function () {
+        mainImg.src = v.image;
+        mainImg.alt = esc(listing.brand + " " + listing.name);
+        renderThumbs(v, v.image);
+      };
+      if (pendingImageSwap) { clearTimeout(pendingImageSwap); pendingImageSwap = null; }
+      if (opts.crossfade) {
+        mainImg.classList.add("fading");
+        pendingImageSwap = setTimeout(function () {
+          swapImage();
+          mainImg.classList.remove("fading");
+          pendingImageSwap = null;
+        }, 300);
+      } else {
+        swapImage();
+      }
+    }
+
+    render(current, { updateHistory: false });
+    /* Add the pre-entrance hidden state only now, synchronously — never baked into the
+       static HTML — so a no-JS visitor always sees the fully-visible, correct image
+       (same technique already used by the site's .rv scroll-reveal: html.js is added
+       synchronously first, before any hidden-state CSS can apply). */
+    mainImg.classList.add("fading");
+
+    if (chipsWrap) {
+      chipsWrap.addEventListener("click", function (e) {
+        const chip = e.target.closest(".variant-chip");
+        if (!chip) return;
+        const v = listing.variants.find(function (x) { return x.asin === chip.dataset.asin; });
+        if (v && v !== current) render(v, { crossfade: true });
+      });
+    }
+    if (thumbs) {
+      thumbs.addEventListener("click", function (e) {
+        const b = e.target.closest(".pm-thumb");
+        if (!b) return;
+        mainImg.classList.add("fading");
+        setTimeout(function () {
+          mainImg.src = b.dataset.img;
+          mainImg.classList.remove("fading");
+          thumbs.querySelectorAll(".pm-thumb").forEach(function (t) { t.classList.toggle("active", t === b); });
+        }, 300);
+      });
+    }
+
+    requestAnimationFrame(function () {
+      panel.classList.add("show");
+      mainImg.classList.remove("fading");
+    });
+
+    if (stickyBar) {
+      const buyRow = $(".pdp-buy-row", panel);
+      if (buyRow && "IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          stickyBar.classList.toggle("show", !entries[0].isIntersecting);
+        }, { threshold: 0 }).observe(buyRow);
+      }
+    }
+  }
+
   /* ---------- Contact form (preview only) ---------- */
   const form = $("#contact-form");
   if (form) {
@@ -248,6 +325,7 @@
 
   /* ---------- Theme switcher (A/B/C) ---------- */
   (function themeSwitch() {
+    if (THEME_LOCKED) return;
     const names = { a: "Gold Editorial", b: "Modern Charcoal", c: "Crisp Minimal" };
     const cur = document.documentElement.dataset.theme || "a";
     const wrap = document.createElement("div");
