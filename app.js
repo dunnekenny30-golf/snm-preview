@@ -45,19 +45,31 @@
 
   function listingHref(l) { return PRODUCT_BASE + l.slug + "/"; }
 
-  function listingCard(l) {
+  /* Optional override o = { label, asin }: pins the card to ONE variant of a
+     multi-variant listing (custom display name, that variant's single price and
+     image, href preselecting it) — used by the owner-curated Featured grid. */
+  function listingCard(l, o) {
+    o = o || {};
+    const v = o.asin && l.variants.find(function (x) { return x.asin === o.asin; });
     const n = l.variants.length;
-    const priceHTML = n > 1 && l.priceMin !== l.priceMax
-      ? money(l.priceMin) + "&nbsp;&ndash;&nbsp;" + money(l.priceMax)
-      : money(l.priceMin);
+    const priceHTML = v
+      ? money(v.price)
+      : (n > 1 && l.priceMin !== l.priceMax
+          ? money(l.priceMin) + "&nbsp;&ndash;&nbsp;" + money(l.priceMax)
+          : money(l.priceMin));
+    const href = listingHref(l) + (v ? "?variant=" + v.asin : "");
+    const name = o.label || l.name;
+    const img = v ? v.image : l.image;
+    const rating = v ? v.rating : l.rating;
+    const ratingCount = v ? v.ratingCount : l.ratingCount;
     return (
-      '<a class="p-card rv" href="' + esc(listingHref(l)) + '">' +
-      '<div class="p-img"><img src="' + esc(l.image) + '" alt="' + esc(l.brand + " " + l.name) + '" loading="lazy"></div>' +
+      '<a class="p-card rv" href="' + esc(href) + '">' +
+      '<div class="p-img"><img src="' + esc(img) + '" alt="' + esc(l.brand + " " + name) + '" loading="lazy"></div>' +
       '<div class="p-body">' +
       '<span class="p-brand">' + esc(l.brand) + "</span>" +
-      (n > 1 ? '<span class="p-options-tag">' + n + " options</span>" : "") +
-      '<p class="p-name">' + esc(l.name) + "</p>" +
-      '<div class="p-rating">' + starsHTML(l.rating, l.ratingCount) + "</div>" +
+      (n > 1 && !v ? '<span class="p-options-tag">' + n + " options</span>" : "") +
+      '<p class="p-name">' + esc(name) + "</p>" +
+      '<div class="p-rating">' + starsHTML(rating, ratingCount) + "</div>" +
       '<div class="p-price">' + priceHTML + "</div>" +
       "</div></a>"
     );
@@ -92,14 +104,21 @@
     });
   }
 
-  /* ---------- Featured products (home) — top reviewed, one per brand for variety ---------- */
+  /* ---------- Featured products (home) — owner-curated (Kenny, 2026-08-05) ----------
+     Fixed picks, not a heuristic. TQ-20 is one variant of the 7-option Infinity
+     Target listing, so its entry pins that variant for a clean name + single price. */
   const feat = $("#featured-grid");
   if (feat) {
-    const seen = {}, picks = [];
-    D.listings.slice().sort(function (a, b) { return b.ratingCount - a.ratingCount; }).forEach(function (l) {
-      if (!seen[l.brand]) { seen[l.brand] = 1; picks.push(l); }
-    });
-    feat.innerHTML = picks.slice(0, 4).map(listingCard).join("");
+    const FEATURED = [
+      { slug: "gun-butter-pen-oiler-1-4-fl-oz" },
+      { slug: "boulder-ball-boulder-ball-3d-climbing-ball" },
+      { slug: "goon-tape-raid-tape-grip-tape" },
+      { slug: "infinite-defense-self-healing-infinity-target", label: "TQ-20 Infinity Target", asin: "B0CPGMKLRL" }
+    ];
+    feat.innerHTML = FEATURED.map(function (f) {
+      const l = D.listings.find(function (x) { return x.slug === f.slug; });
+      return l ? listingCard(l, f) : "";
+    }).join("");
     observeReveals(feat);
   }
 
@@ -342,7 +361,7 @@
 
   /* ---------- Contact form ----------
      Posts to FormSubmit.co (no backend to host, no account needed to wire up —
-     first submission sends kenny@salesnmorellc.com a one-time confirmation link
+     first submission sends info@salesnmorellc.com a one-time confirmation link
      to activate the address, per https://formsubmit.co). If the fetch fails
      (offline, blocked, JS disabled), the form's own action/method attributes
      still submit it as a normal POST + redirect, so nothing is form-only-JS. */
@@ -365,7 +384,7 @@
         })
         .catch(function () {
           st.classList.add("form-status--error");
-          st.textContent = "Something went wrong sending that — please email kenny@salesnmorellc.com directly.";
+          st.textContent = "Something went wrong sending that — please email info@salesnmorellc.com directly.";
           btn.disabled = false;
         });
     });

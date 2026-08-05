@@ -149,9 +149,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 4rem; align-items: center; position: relative; }
 .hero-sub { margin: 1.4rem 0 2rem; font-size: 1.13rem; color: var(--on-char-2); max-width: 480px; }
 .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
-.hero-props { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin-top: 2.4rem; }
-.hero-props li { display: flex; align-items: center; gap: .5rem; font-family: var(--f-ui); font-weight: 600; font-size: .9rem; color: var(--on-char-2); }
-.hero-props svg { width: 18px; height: 18px; color: var(--gold-bright); flex: none; }
 
 /* Hero visual — "Loading Dock" line-art: boxes flowing via an animated dash trail
    into the destination square (the site's amber double-outline motif, reused here
@@ -187,11 +184,11 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
   padding: 1.5rem 1rem; width: 196px; flex: none;
   transition: transform var(--tr), box-shadow var(--tr), border-color var(--tr);
 }
-.brand-tile img { height: 56px; width: auto; max-width: 82%; object-fit: contain; filter: grayscale(1); opacity: .68; transition: filter var(--tr), opacity var(--tr); }
+/* Full color by default (owner request 2026-08-05) — no grayscale-until-hover. */
+.brand-tile img { height: 56px; width: auto; max-width: 82%; object-fit: contain; }
 .bt-sheen { position: absolute; top: 0; left: -60%; width: 40%; height: 100%; transform: skewX(-18deg);
   background: linear-gradient(90deg, transparent, rgba(231, 178, 74, .38), transparent); transition: left .5s ease; }
 .brand-tile:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
-.brand-tile:hover img { filter: none; opacity: 1; }
 .brand-tile:hover .bt-sheen { left: 120%; }
 
 /* Services */
@@ -207,7 +204,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .steps-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
 .steps-col { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 2.2rem; }
 .steps-col h3 { display: flex; align-items: center; gap: .6rem; margin-bottom: 1.4rem; font-size: 1.22rem; }
-.free-badge { font-size: .66rem; letter-spacing: .14em; font-weight: 700; color: var(--gold-bright); background: var(--char); padding: .3rem .6rem; border-radius: var(--radius-sm); text-transform: uppercase; }
 .step { display: flex; gap: 1rem; padding: .8rem 0; }
 .step + .step { border-top: 1px solid var(--border); }
 .step-n { font-family: var(--f-ui); font-weight: 800; color: var(--gold-ink); font-size: 1.05rem; width: 30px; flex: none; padding-top: .15rem; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
