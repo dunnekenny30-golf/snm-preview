@@ -198,7 +198,7 @@ window.SNM_DATA = {
     "Precision Tip for Tight Spots - Apply oil exactly where needed with a micro-needle tip, designed for hard-to-reach areas on pocket knives, blades, and EDC gear.",
     "Mess-Free Application - Pen-style design is intended to help prevent spills and over-oiling, delivering a controlled amount of lubricant.",
     "Wear Protection - Designed to reduce friction and metal-to-metal contact for smoother opening and closing, less wear, and increased reliability.",
-    "Extreme Temp Performance - Formulated to perform in extreme heat or cold, Knife Butter is designed to stay in place and resist drying out or burning off over…"
+    "Extreme Temp Performance - Formulated to perform in extreme heat or cold, Knife Butter is designed to stay in place and resist drying out or burning off over time."
    ],
    "parent": "B0FHBFLB5M",
    "variantLabel": "Knife Butter",
@@ -257,10 +257,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0FFTP3RRG?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Precision Needle Applicator for Targeted Lubrication - The slim needle-tip design delivers oil exactly where you need it - pivot points, rails…",
    "features": [
-    "Precision Needle Applicator for Targeted Lubrication - The slim needle-tip design delivers oil exactly where you need it - pivot points, rails, trigger groups…",
-    "Cleans & Lubricates in One Step - This dual-action formula is designed to help cut through carbon buildup, powder residue, and grime while laying down a…",
-    "Long-Lasting Formula That Stays Put - Gun Butter LITE is formulated to cling to metal surfaces for extended protection between cleanings, helping reduce how…",
-    "Versatile Compatibility for Any Firearm - Designed for use on semi-automatics, revolvers, bolt-action rifles, shotguns, and more. The compact 1 fl oz size is…"
+    "Precision Needle Applicator for Targeted Lubrication - The slim needle-tip design delivers oil exactly where you need it - pivot points, rails, trigger groups, and tight tolerances - with minimal waste and controlled…",
+    "Cleans & Lubricates in One Step - This dual-action formula is designed to help cut through carbon buildup, powder residue, and grime while laying down a lubricating film intended to reduce maintenance time.",
+    "Long-Lasting Formula That Stays Put - Gun Butter LITE is formulated to cling to metal surfaces for extended protection between cleanings, helping reduce how often reapplication is needed - suited for everyday carry and…",
+    "Versatile Compatibility for Any Firearm - Designed for use on semi-automatics, revolvers, bolt-action rifles, shotguns, and more. The compact 1 fl oz size is range-bag ready, making Gun Butter LITE a convenient…"
    ],
    "parent": "B0FV89NR54",
    "variantLabel": "LITE",
@@ -314,9 +314,9 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B00BR1TK4S?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "CLEANS, LUBRICATES & PROTECTS IN ONE APPLICATION - Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need…",
    "features": [
-    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning…",
-    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all…",
-    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm…",
+    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning, lubrication, and long-lasting protection.",
+    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all firearm parts.",
+    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm performance.",
     "Seal 1 CLP Plus Liquid works on all firearm surfaces and materials, making it a versatile all-in-one solution for complete firearm maintenance."
    ],
    "parent": "B0GTFV4SNW",
@@ -345,9 +345,9 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0FSL5Y1V9?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "CLEANS, LUBRICATES & PROTECTS IN ONE APPLICATION - Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need…",
    "features": [
-    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning…",
-    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all…",
-    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm…",
+    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning, lubrication, and long-lasting protection.",
+    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all firearm parts.",
+    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm performance.",
     "Seal 1 CLP Plus Liquid works on all firearm surfaces and materials, making it a versatile all-in-one solution for complete firearm maintenance."
    ],
    "parent": "B0GTFV4SNW",
@@ -376,9 +376,9 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0CBN9QYZQ?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "CLEANS, LUBRICATES & PROTECTS IN ONE APPLICATION - Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need…",
    "features": [
-    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning…",
-    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all…",
-    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm…",
+    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning, lubrication, and long-lasting protection.",
+    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all firearm parts.",
+    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm performance.",
     "Seal 1 CLP Plus Liquid works on all firearm surfaces and materials, making it a versatile all-in-one solution for complete firearm maintenance."
    ],
    "parent": "B0GTFV4SNW",
@@ -624,10 +624,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0DZ3LWMYF?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure…",
    "features": [
-    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on…",
-    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme…",
-    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports…",
-    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and…"
+    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on firearms, knives, tools, and gear.",
+    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme environments without losing performance.",
+    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports equipment, or fitness gear.",
+    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and any handle that needs a better grip."
    ],
    "parent": "B0H1VPVXP5",
    "variantLabel": "Black",
@@ -655,10 +655,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0GRWL3LKF?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure…",
    "features": [
-    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on…",
-    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme…",
-    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports…",
-    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and…"
+    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on firearms, knives, tools, and gear.",
+    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme environments without losing performance.",
+    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports equipment, or fitness gear.",
+    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and any handle that needs a better grip."
    ],
    "parent": "B0H1VPVXP5",
    "variantLabel": "OD Green",
@@ -686,10 +686,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0GXJ626F7?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Liquid chalk alternative that dries completely clear - GRPSAUCE goes on, bonds to your skin, and dries invisible. Zero white residue on your hands…",
    "features": [
-    "Liquid chalk alternative that dries completely clear - GRPSAUCE goes on, bonds to your skin, and dries invisible. Zero white residue on your hands, your…",
-    "Non-corrosive formula specifically designed to be safe for firearms - Most liquid chalks and grip enhancers on the market use corrosive agents formulated for…",
-    "Competition and dry fire ready - no chalk packing into your controls - Loose chalk and standard liquid chalks infiltrate trigger guards, grip textures, and…",
-    "Fast-drying, skin-bonding grip that locks in and stays put - GRPSAUCE bonds directly to your skin and dries fast so you stay focused on your shooting, not on…"
+    "Liquid chalk alternative that dries completely clear - GRPSAUCE goes on, bonds to your skin, and dries invisible. Zero white residue on your hands, your firearm, your controls, your holster, or your range bag. All the…",
+    "Non-corrosive formula specifically designed to be safe for firearms - Most liquid chalks and grip enhancers on the market use corrosive agents formulated for gym equipment, not guns. GRPSAUCE is built differently - the…",
+    "Competition and dry fire ready - no chalk packing into your controls - Loose chalk and standard liquid chalks infiltrate trigger guards, grip textures, and magazine wells, creating buildup that affects feel and…",
+    "Fast-drying, skin-bonding grip that locks in and stays put - GRPSAUCE bonds directly to your skin and dries fast so you stay focused on your shooting, not on reapplying product. Consistent, locked-in grip for pistols…"
    ],
    "parent": "",
    "variantLabel": "",
@@ -717,10 +717,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0DJWBNXF1?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Instant Tire Repair: Seals punctures and inflates tires simultaneously for quick, on-the-go flat tire solutions. No need to remove the wheel-just…",
    "features": [
-    "Instant Tire Repair: Seals punctures and inflates tires simultaneously for quick, on-the-go flat tire solutions. No need to remove the wheel-just attach and…",
-    "Versatile Compatibility: Suitable for mountain, road, cyclocross, and gravel bikes, with a hose top adapter that fits both Schrader and Presta valves. Also…",
-    "Compact and Lightweight: At 122g, this portable canister fits easily in your saddle bag or backpack for flat tire emergencies. Pair with the GUP Holster for…",
-    "Race Day Ready: Perfect for enduro MTB, XC MTB, gravel, road, and triathlon events. The foaming action seals sidewall tears and reseats burped tires trailside.…"
+    "Instant Tire Repair: Seals punctures and inflates tires simultaneously for quick, on-the-go flat tire solutions. No need to remove the wheel-just attach and inflate with the easy push-button actuator. Compatible with…",
+    "Versatile Compatibility: Suitable for mountain, road, cyclocross, and gravel bikes, with a hose top adapter that fits both Schrader and Presta valves. Also effective for EMTB, EBIKES, wheelchair tires, and jogging…",
+    "Compact and Lightweight: At 122g, this portable canister fits easily in your saddle bag or backpack for flat tire emergencies. Pair with the GUP Holster for quick, secure access on your ride with our reliable bicycle…",
+    "Race Day Ready: Perfect for enduro MTB, XC MTB, gravel, road, and triathlon events. The foaming action seals sidewall tears and reseats burped tires trailside. Also serves as a portable compressor for inflating with…"
    ],
    "parent": "B0DJH84GJ4",
    "variantLabel": "2 Pack",
@@ -748,10 +748,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B07Y7LL7P5?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "EASY TO USE push button actuator. WATCH company video TUTORIALS. No need to remove the wheel. Seals and Inflates Most Punctures in Seconds. NO extra…",
    "features": [
-    "EASY TO USE push button actuator. WATCH company video TUTORIALS. No need to remove the wheel. Seals and Inflates Most Punctures in Seconds. NO extra TOOLS…",
-    "SEAT TUBELESS TIRES while injecting about 4oz of sealant. Great to use as a PORTABLE COMPRESSOR while at events or bike races. Perfect for ENDURO MTB, XC MTB…",
-    "LONG LASTING formula continues to seal punctures 60-90 days after initial use. Proven to seal 6mm tubeless punctures and 3mm tubed. Recyclable AL Canister can…",
-    "SEALS and INFLATES TIRES and TUBES in SECONDS. Focus on the ride, not the fix. Perfect for EMTB or EBIKES. Works well with wheelchair and jogging baby stroller…"
+    "EASY TO USE push button actuator. WATCH company video TUTORIALS. No need to remove the wheel. Seals and Inflates Most Punctures in Seconds. NO extra TOOLS needed. Compatible with other sealants. LIGHTWEIGHT 122g…",
+    "SEAT TUBELESS TIRES while injecting about 4oz of sealant. Great to use as a PORTABLE COMPRESSOR while at events or bike races. Perfect for ENDURO MTB, XC MTB, GRAVEL, ROAD, TRIATHLON. Foaming action can seal SIDEWALL…",
+    "LONG LASTING formula continues to seal punctures 60-90 days after initial use. Proven to seal 6mm tubeless punctures and 3mm tubed. Recyclable AL Canister can be sent to company for credit towards FREE products.…",
+    "SEALS and INFLATES TIRES and TUBES in SECONDS. Focus on the ride, not the fix. Perfect for EMTB or EBIKES. Works well with wheelchair and jogging baby stroller tires as well."
    ],
    "parent": "B0DJH84GJ4",
    "variantLabel": "1 Pack",
@@ -779,10 +779,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B00K35VHHW?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils is HIGHLY EFFECTIVE, and will keep…",
    "features": [
-    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils is HIGHLY EFFECTIVE, and will keep your feet…",
+    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils is HIGHLY EFFECTIVE, and will keep your feet and body dry all day.",
     "Will PREVENT BLISTERS, RASH, and CHAFING. Squeaky Cheeks Active Blend is a superior rash powder, and will relieve pain associated with chafing and rash.",
-    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor…",
-    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to…"
+    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor for UP TO SIX MONTHS when used twice a week.",
+    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to be responsible for various cancers such as ovarian cancer.…"
    ],
    "parent": "B0CLZ5XK61",
    "variantLabel": "Active Blend",
@@ -810,9 +810,9 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0B9ZD8GVV?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils, is HIGHLY EFFECTIVE, and will keep…",
    "features": [
-    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils, is HIGHLY EFFECTIVE, and will keep your feet…",
-    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor…",
-    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to…",
+    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils, is HIGHLY EFFECTIVE, and will keep your feet and body dry all day.",
+    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor for UP TO SIX MONTHS when used twice a week.",
+    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to be responsible for various cancers such as ovarian cancer.…",
     "Contains ALL NATURAL INGREDIENTS, free of harsh and toxic chemicals and parabens. HYPOALLERGENIC AND NOT TESTED ON ANIMALS."
    ],
    "parent": "B0CLZ5XK61",
@@ -844,7 +844,7 @@ window.SNM_DATA = {
     "TALC-FREE, UNSCENTED and HYPOALLERGENIC. Its pure and gentle and specially designed for newborns and toddlers. It restores soft and healthy skin.",
     "100% NATURAL and 100% ORGANIC - It does not contain oils, perfumes or additives that can cause discomfort.",
     "CRAFTED FOR DELICATE and SENSITIVE SKIN. Naturally crated baby powder that absorbs moisture naturally, soothes diaper rash and gets the red out.",
-    "Our talc free baby powder provides a safe, natural and effective way to reduce wetness, prevent rashes and keep your baby's bottom happy. Many adults use our…"
+    "Our talc free baby powder provides a safe, natural and effective way to reduce wetness, prevent rashes and keep your baby's bottom happy. Many adults use our unscented natural powder as a body powder for themselves to…"
    ],
    "parent": "",
    "variantLabel": "",
@@ -872,10 +872,10 @@ window.SNM_DATA = {
    "buyUrl": "https://www.amazon.com/dp/B0BLP3Y7RK?m=A8FR7JLOLEG97&psc=1",
    "shortDesc": "Climb anywhere, no wall required - Experience the thrill of bouldering and climbing from the comfort of your home, office, or on the go. Compact…",
    "features": [
-    "Climb anywhere, no wall required - Experience the thrill of bouldering and climbing from the comfort of your home, office, or on the go. Compact, lightweight…",
-    "Improves fine motor skills, coordination and focus - Developed by climbers for everyone who wants to train finger dexterity, grip strength, and hand-eye…",
-    "Supports concentration and learning in children - Regular play with the Boulderball helps children aged 9 and above improve attention, concentration, and focus…",
-    "The smart alternative to climbing gyms - One-time purchase with no subscription fees, no location restrictions, and no opening hours. Train whenever and…"
+    "Climb anywhere, no wall required - Experience the thrill of bouldering and climbing from the comfort of your home, office, or on the go. Compact, lightweight, and ready to use straight out of the box without any…",
+    "Improves fine motor skills, coordination and focus - Developed by climbers for everyone who wants to train finger dexterity, grip strength, and hand-eye coordination in a fun and engaging way. Ideal for athletes…",
+    "Supports concentration and learning in children - Regular play with the Boulderball helps children aged 9 and above improve attention, concentration, and focus through active and playful engagement - making it a smart…",
+    "The smart alternative to climbing gyms - One-time purchase with no subscription fees, no location restrictions, and no opening hours. Train whenever and wherever it suits you - more freedom, more flexibility, and more…"
    ],
    "parent": "B0GNLWVZRW",
    "variantLabel": "",
@@ -1245,9 +1245,9 @@ window.SNM_DATA = {
    "priceMax": 32.98,
    "shortDesc": "CLEANS, LUBRICATES & PROTECTS IN ONE APPLICATION - Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need…",
    "features": [
-    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning…",
-    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all…",
-    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm…",
+    "Seal 1 CLP Plus Liquid delivers a complete three-in-one maintenance solution, eliminating the need for multiple products. One liquid handles cleaning, lubrication, and long-lasting protection.",
+    "The advanced liquid formula penetrates and breaks down stubborn carbon buildup, copper, lead, fouling, and other residues from bore, barrel, slide, and all firearm parts.",
+    "Upon application, CLP Plus Liquid forms a protective layer that guards against future carbon buildup, corrosion, rust, and wear for extended firearm performance.",
     "Seal 1 CLP Plus Liquid works on all firearm surfaces and materials, making it a versatile all-in-one solution for complete firearm maintenance."
    ],
    "variantKind": "Option",
@@ -1461,10 +1461,10 @@ window.SNM_DATA = {
    "priceMax": 20.99,
    "shortDesc": "",
    "features": [
-    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on…",
-    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme…",
-    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports…",
-    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and…"
+    "Moisture-Activated Tactical Grip - Goon Tape is designed for superior grip when you need it most. Simply activate with moisture for a secure, non-slip hold on firearms, knives, tools, and gear.",
+    "Durable & Weather Resistant - Built to perform in all conditions. Whether in the field, gym, or outdoors, Goon Tape withstands sweat, rain, and extreme environments without losing performance.",
+    "Comfortable & No Residue - Soft cotton and synthetic blend provides all-day comfort with clean removal. Won't leave sticky residue on weapons, sports equipment, or fitness gear.",
+    "Versatile Multi-Sport & Tactical Use - Perfect for firearms, hunting gear, knives, hockey sticks, lacrosse sticks, baseball bats, barbells, pull-up bars, and any handle that needs a better grip."
    ],
    "variantKind": "Color",
    "variants": [
@@ -1518,10 +1518,10 @@ window.SNM_DATA = {
    "priceMax": 23.99,
    "shortDesc": "",
    "features": [
-    "Liquid chalk alternative that dries completely clear - GRPSAUCE goes on, bonds to your skin, and dries invisible. Zero white residue on your hands, your…",
-    "Non-corrosive formula specifically designed to be safe for firearms - Most liquid chalks and grip enhancers on the market use corrosive agents formulated for…",
-    "Competition and dry fire ready - no chalk packing into your controls - Loose chalk and standard liquid chalks infiltrate trigger guards, grip textures, and…",
-    "Fast-drying, skin-bonding grip that locks in and stays put - GRPSAUCE bonds directly to your skin and dries fast so you stay focused on your shooting, not on…"
+    "Liquid chalk alternative that dries completely clear - GRPSAUCE goes on, bonds to your skin, and dries invisible. Zero white residue on your hands, your firearm, your controls, your holster, or your range bag. All the…",
+    "Non-corrosive formula specifically designed to be safe for firearms - Most liquid chalks and grip enhancers on the market use corrosive agents formulated for gym equipment, not guns. GRPSAUCE is built differently - the…",
+    "Competition and dry fire ready - no chalk packing into your controls - Loose chalk and standard liquid chalks infiltrate trigger guards, grip textures, and magazine wells, creating buildup that affects feel and…",
+    "Fast-drying, skin-bonding grip that locks in and stays put - GRPSAUCE bonds directly to your skin and dries fast so you stay focused on your shooting, not on reapplying product. Consistent, locked-in grip for pistols…"
    ],
    "variantKind": "Option",
    "variants": [
@@ -1558,10 +1558,10 @@ window.SNM_DATA = {
    "priceMax": 29.99,
    "shortDesc": "",
    "features": [
-    "Instant Tire Repair: Seals punctures and inflates tires simultaneously for quick, on-the-go flat tire solutions. No need to remove the wheel-just attach and…",
-    "Versatile Compatibility: Suitable for mountain, road, cyclocross, and gravel bikes, with a hose top adapter that fits both Schrader and Presta valves. Also…",
-    "Compact and Lightweight: At 122g, this portable canister fits easily in your saddle bag or backpack for flat tire emergencies. Pair with the GUP Holster for…",
-    "Race Day Ready: Perfect for enduro MTB, XC MTB, gravel, road, and triathlon events. The foaming action seals sidewall tears and reseats burped tires trailside.…"
+    "Instant Tire Repair: Seals punctures and inflates tires simultaneously for quick, on-the-go flat tire solutions. No need to remove the wheel-just attach and inflate with the easy push-button actuator. Compatible with…",
+    "Versatile Compatibility: Suitable for mountain, road, cyclocross, and gravel bikes, with a hose top adapter that fits both Schrader and Presta valves. Also effective for EMTB, EBIKES, wheelchair tires, and jogging…",
+    "Compact and Lightweight: At 122g, this portable canister fits easily in your saddle bag or backpack for flat tire emergencies. Pair with the GUP Holster for quick, secure access on your ride with our reliable bicycle…",
+    "Race Day Ready: Perfect for enduro MTB, XC MTB, gravel, road, and triathlon events. The foaming action seals sidewall tears and reseats burped tires trailside. Also serves as a portable compressor for inflating with…"
    ],
    "variantKind": "Option",
    "variants": [
@@ -1615,10 +1615,10 @@ window.SNM_DATA = {
    "priceMax": 28.99,
    "shortDesc": "",
    "features": [
-    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils is HIGHLY EFFECTIVE, and will keep your feet…",
+    "And it's ALL NATURAL FOOT POWDER, our proprietary formula composed of bentonite clay, elm bark and essential oils is HIGHLY EFFECTIVE, and will keep your feet and body dry all day.",
     "Will PREVENT BLISTERS, RASH, and CHAFING. Squeaky Cheeks Active Blend is a superior rash powder, and will relieve pain associated with chafing and rash.",
-    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor…",
-    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to…"
+    "Our blend will keep your feet smelling fresh and clean for the whole day. Will effectively prevent foot odor and body odor. Effectively eliminates shoe odor for UP TO SIX MONTHS when used twice a week.",
+    "Talcum powder can be incredibly dangerous for you and extended exposure may result in chronic lung irritation, also known as Talcosis. Talcum is also known to be responsible for various cancers such as ovarian cancer.…"
    ],
    "variantKind": "Option",
    "variants": [
@@ -1675,7 +1675,7 @@ window.SNM_DATA = {
     "TALC-FREE, UNSCENTED and HYPOALLERGENIC. Its pure and gentle and specially designed for newborns and toddlers. It restores soft and healthy skin.",
     "100% NATURAL and 100% ORGANIC - It does not contain oils, perfumes or additives that can cause discomfort.",
     "CRAFTED FOR DELICATE and SENSITIVE SKIN. Naturally crated baby powder that absorbs moisture naturally, soothes diaper rash and gets the red out.",
-    "Our talc free baby powder provides a safe, natural and effective way to reduce wetness, prevent rashes and keep your baby's bottom happy. Many adults use our…"
+    "Our talc free baby powder provides a safe, natural and effective way to reduce wetness, prevent rashes and keep your baby's bottom happy. Many adults use our unscented natural powder as a body powder for themselves to…"
    ],
    "variantKind": "Option",
    "variants": [
@@ -1712,10 +1712,10 @@ window.SNM_DATA = {
    "priceMax": 54.99,
    "shortDesc": "",
    "features": [
-    "Climb anywhere, no wall required - Experience the thrill of bouldering and climbing from the comfort of your home, office, or on the go. Compact, lightweight…",
-    "Improves fine motor skills, coordination and focus - Developed by climbers for everyone who wants to train finger dexterity, grip strength, and hand-eye…",
-    "Supports concentration and learning in children - Regular play with the Boulderball helps children aged 9 and above improve attention, concentration, and focus…",
-    "The smart alternative to climbing gyms - One-time purchase with no subscription fees, no location restrictions, and no opening hours. Train whenever and…"
+    "Climb anywhere, no wall required - Experience the thrill of bouldering and climbing from the comfort of your home, office, or on the go. Compact, lightweight, and ready to use straight out of the box without any…",
+    "Improves fine motor skills, coordination and focus - Developed by climbers for everyone who wants to train finger dexterity, grip strength, and hand-eye coordination in a fun and engaging way. Ideal for athletes…",
+    "Supports concentration and learning in children - Regular play with the Boulderball helps children aged 9 and above improve attention, concentration, and focus through active and playful engagement - making it a smart…",
+    "The smart alternative to climbing gyms - One-time purchase with no subscription fees, no location restrictions, and no opening hours. Train whenever and wherever it suits you - more freedom, more flexibility, and more…"
    ],
    "variantKind": "Option",
    "variants": [

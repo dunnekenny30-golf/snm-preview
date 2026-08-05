@@ -67,24 +67,26 @@
   const mq = $("#brand-marquee");
   if (mq) {
     const tile = function (b, clone) {
-      const label = b.hasProducts ? b.productCount + (b.productCount === 1 ? " product" : " products") : "Coming soon";
       return (
         '<a class="brand-tile" href="' + SHOP_URL + (b.hasProducts ? "#brand-" + b.slug : "") + '"' +
         (clone ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="' + esc(b.name) + '"') + ">" +
         '<span class="bt-sheen" aria-hidden="true"></span>' +
-        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '">' +
-        '<span class="bt-label">' + label + "</span></a>"
+        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '"></a>'
       );
     };
+    /* Each row = one real strip + three aria-hidden clones. The clones give the track
+       enough width for a seamless loop on wide screens (track = 4 strips, keyframes
+       translate -50% = exactly 2 strips). Reduced-motion CSS hides all .mq-dup spans,
+       so the static fallback shows each brand exactly once — never pre-double the
+       real strip itself. */
     const row = function (list, dir) {
       const strip = list.map(function (b) { return tile(b, false); }).join("");
-      const clone = list.map(function (b) { return tile(b, true); }).join("");
-      return '<div class="mq-row mq-' + dir + '"><div class="mq-track">' + strip + '<span class="mq-dup" aria-hidden="true">' + clone + "</span></div></div>";
+      const clone = '<span class="mq-dup" aria-hidden="true">' + list.map(function (b) { return tile(b, true); }).join("") + "</span>";
+      return '<div class="mq-row mq-' + dir + '"><div class="mq-track">' + strip + clone + clone + clone + "</div></div>";
     };
     const brands = D.brands;
     const half = Math.ceil(brands.length / 2);
-    mq.innerHTML = row(brands.slice(0, half).concat(brands.slice(0, half)), "left") +
-                   row(brands.slice(half).concat(brands.slice(half)), "right");
+    mq.innerHTML = row(brands.slice(0, half), "left") + row(brands.slice(half), "right");
     mq.closest(".marquee").addEventListener("pointerdown", function (e) {
       if (e.pointerType === "touch") this.classList.toggle("paused");
     });
@@ -101,39 +103,45 @@
     observeReveals(feat);
   }
 
-  /* ---------- Shop page — brand sections + jump nav ---------- */
+  /* ---------- Shop page — brand sections + jump nav ----------
+     build_product_pages.py bakes the chips/sections/coming-soon statically into
+     shop.html (crawlable product links); when that baked content is present we
+     skip the rebuild and only attach behavior. The JS build below is the fallback
+     for a shop.html that hasn't been through the generator. */
   const sections = $("#shop-sections");
   if (sections) {
     const nav = $("#shop-nav-list");
-    const active = D.brands.filter(function (b) { return b.hasProducts; });
-    if (nav) {
-      nav.innerHTML = active.map(function (b) {
-        return '<a class="chip" href="#brand-' + esc(b.slug) + '">' + esc(b.name) + "</a>";
+    if (!sections.querySelector(".brand-block")) {
+      const active = D.brands.filter(function (b) { return b.hasProducts; });
+      if (nav) {
+        nav.innerHTML = active.map(function (b) {
+          return '<a class="chip" href="#brand-' + esc(b.slug) + '">' + esc(b.name) + "</a>";
+        }).join("");
+      }
+      sections.innerHTML = active.map(function (b) {
+        const items = D.listings.filter(function (l) { return l.brandSlug === b.slug; })
+          .sort(function (x, y) { return y.ratingCount - x.ratingCount; });
+        return (
+          '<section class="brand-block rv' + (items.length <= 2 ? " thin" : "") + '" id="brand-' + esc(b.slug) + '">' +
+          '<div class="bb-head">' +
+          '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">' +
+          '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
+          '<span class="bb-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></div>" +
+          "</div>" +
+          '<div class="shop-grid">' + items.map(listingCard).join("") + "</div>" +
+          "</section>"
+        );
       }).join("");
-    }
-    sections.innerHTML = active.map(function (b) {
-      const items = D.listings.filter(function (l) { return l.brandSlug === b.slug; })
-        .sort(function (x, y) { return y.ratingCount - x.ratingCount; });
-      return (
-        '<section class="brand-block rv' + (items.length <= 2 ? " thin" : "") + '" id="brand-' + esc(b.slug) + '">' +
-        '<div class="bb-head">' +
-        '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">' +
-        '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
-        '<span class="bb-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></div>" +
-        "</div>" +
-        '<div class="shop-grid">' + items.map(listingCard).join("") + "</div>" +
-        "</section>"
-      );
-    }).join("");
 
-    const soon = $("#coming-soon");
-    if (soon) {
-      const cs = D.brands.filter(function (b) { return !b.hasProducts; });
-      soon.innerHTML =
-        '<h2 class="cs-title">More brands, on the way</h2>' +
-        '<div class="cs-row">' + cs.map(function (b) {
-          return '<div class="cs-tile"><img src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo"><span>Coming soon</span></div>';
-        }).join("") + "</div>";
+      const soon = $("#coming-soon");
+      if (soon) {
+        const cs = D.brands.filter(function (b) { return !b.hasProducts; });
+        soon.innerHTML =
+          '<h2 class="cs-title">More brands, on the way</h2>' +
+          '<div class="cs-row">' + cs.map(function (b) {
+            return '<div class="cs-tile"><img src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo"><span>Coming soon</span></div>';
+          }).join("") + "</div>";
+      }
     }
 
     // scroll-spy: highlight active brand chip
@@ -162,7 +170,17 @@
   const pdpSlug = document.body && document.body.dataset.listingSlug;
   if (pdpSlug && D.listings) {
     const listing = D.listings.find(function (l) { return l.slug === pdpSlug; });
-    if (listing) hydratePDP(listing);
+    if (listing) {
+      try {
+        hydratePDP(listing);
+      } catch (err) {
+        /* Hydration must never leave the product invisible — the static HTML is
+           complete and correct on its own, so on any error just reveal it. */
+        const p = $("#pdp-panel"), im = $("#pdp-main-img");
+        if (p) p.classList.add("show");
+        if (im) im.classList.remove("fading");
+      }
+    }
   }
 
   function hydratePDP(listing) {
@@ -188,12 +206,36 @@
     }
 
     function renderThumbs(v, mainSrc) {
+      if (!thumbs) return; // single-image products have no thumb strip at all
       const images = [v.image].concat(v.gallery || []).slice(0, 5);
       thumbs.innerHTML = images.length > 1
         ? images.map(function (u, i) {
             return '<button type="button" class="pm-thumb' + (u === mainSrc ? " active" : "") + '" data-img="' + esc(u) + '" aria-label="Image ' + (i + 1) + '"><img src="' + esc(u) + '" alt=""></button>';
           }).join("")
         : "";
+    }
+
+    /* Per-variant description + feature bullets — the variants of one listing can be
+       genuinely different products (Gun Butter vs Knife Butter), so the copy must
+       follow the selected variant, not stay frozen on the default's. */
+    function renderCopy(v) {
+      const p = (D.products || []).find(function (x) { return x.asin === v.asin; }) || {};
+      const feats = p.features || [];
+      const featsEl = $("#pdp-feats");
+      if (featsEl) {
+        featsEl.innerHTML = feats.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("");
+        featsEl.hidden = !feats.length;
+      }
+      let sd = p.shortDesc || "";
+      if (sd && feats.length && feats[0].toLowerCase().indexOf(sd.slice(0, 28).toLowerCase()) !== -1) sd = "";
+      let descEl = $("#pdp-desc");
+      if (!descEl && sd && featsEl) {
+        descEl = document.createElement("p");
+        descEl.className = "pm-desc";
+        descEl.id = "pdp-desc";
+        featsEl.parentNode.insertBefore(descEl, featsEl);
+      }
+      if (descEl) { descEl.textContent = sd; descEl.hidden = !sd; }
     }
 
     let pendingImageSwap = null;
@@ -207,13 +249,19 @@
          Add to Cart must always land on the variant they just selected, not whatever
          was showing a moment before. Only the product photo itself gets the delayed
          crossfade treatment (purely visual, no purchase decision rides on it). */
-      title.textContent = v.fullTitle || (listing.name + (v.label ? " — " + v.label : ""));
+      /* Clean display name (never the keyword-stuffed Amazon title): listing name +
+         variant label, with a doubled brand prefix stripped ("Infant Dry Infant Dry…"). */
+      let base = listing.name;
+      if (base.toLowerCase().indexOf(listing.brand.toLowerCase() + " ") === 0) base = base.slice(listing.brand.length + 1);
+      const dispName = base + (v.label && listing.variants.length > 1 && v.label !== base ? " — " + v.label : "");
+      title.textContent = dispName;
       rating.innerHTML = starsHTML(v.rating, v.ratingCount) + '<a class="pm-reviews-link" href="' + esc(v.buyUrl) + '#customerReviews" target="_blank" rel="nofollow noopener">Read reviews</a>';
       price.innerHTML = priceHTML(v);
       buyBtn.href = v.buyUrl;
       if (scbPrice) scbPrice.innerHTML = priceHTML(v);
       if (scbBuyBtn) scbBuyBtn.href = v.buyUrl;
-      document.title = (v.fullTitle || listing.name) + " — Sales N More";
+      renderCopy(v);
+      document.title = dispName + " | " + listing.brand + " | Sales N More";
       if (chipsWrap) {
         chipsWrap.querySelectorAll(".variant-chip").forEach(function (c) {
           c.classList.toggle("active", c.dataset.asin === v.asin);
@@ -227,7 +275,7 @@
 
       const swapImage = function () {
         mainImg.src = v.image;
-        mainImg.alt = esc(listing.brand + " " + listing.name);
+        mainImg.alt = listing.brand + " " + listing.name; // DOM property — no HTML-escaping
         renderThumbs(v, v.image);
       };
       if (pendingImageSwap) { clearTimeout(pendingImageSwap); pendingImageSwap = null; }
@@ -262,19 +310,25 @@
       thumbs.addEventListener("click", function (e) {
         const b = e.target.closest(".pm-thumb");
         if (!b) return;
+        /* Shares pendingImageSwap with render() so a thumb click followed quickly by a
+           variant switch (or another thumb) can never resurrect a stale image swap. */
+        if (pendingImageSwap) clearTimeout(pendingImageSwap);
         mainImg.classList.add("fading");
-        setTimeout(function () {
+        pendingImageSwap = setTimeout(function () {
           mainImg.src = b.dataset.img;
           mainImg.classList.remove("fading");
           thumbs.querySelectorAll(".pm-thumb").forEach(function (t) { t.classList.toggle("active", t === b); });
+          pendingImageSwap = null;
         }, 300);
       });
     }
 
-    requestAnimationFrame(function () {
+    /* setTimeout, not requestAnimationFrame: rAF is suspended in background/hidden
+       tabs, which would leave the panel invisible until the tab is refocused. */
+    setTimeout(function () {
       panel.classList.add("show");
       mainImg.classList.remove("fading");
-    });
+    }, 0);
 
     if (stickyBar) {
       const buyRow = $(".pdp-buy-row", panel);
@@ -320,9 +374,16 @@
   /* ---------- Mobile nav ---------- */
   const burger = $(".burger");
   if (burger) {
-    burger.addEventListener("click", function () {
-      $(".nav").classList.toggle("open");
-      burger.setAttribute("aria-expanded", $(".nav").classList.contains("open"));
+    const nav = $(".nav");
+    const setOpen = function (open) {
+      nav.classList.toggle("open", open);
+      burger.setAttribute("aria-expanded", open);
+    };
+    burger.addEventListener("click", function () { setOpen(!nav.classList.contains("open")); });
+    // Same-page anchor taps scroll but don't navigate — close the menu so it doesn't sit over the target.
+    nav.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) { setOpen(false); burger.focus(); }
     });
   }
 

@@ -188,7 +188,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
   transition: transform var(--tr), box-shadow var(--tr), border-color var(--tr);
 }
 .brand-tile img { height: 56px; width: auto; max-width: 82%; object-fit: contain; filter: grayscale(1); opacity: .68; transition: filter var(--tr), opacity var(--tr); }
-.bt-label { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
 .bt-sheen { position: absolute; top: 0; left: -60%; width: 40%; height: 100%; transform: skewX(-18deg);
   background: linear-gradient(90deg, transparent, rgba(231, 178, 74, .38), transparent); transition: left .5s ease; }
 .brand-tile:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
@@ -246,9 +245,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .p-body { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .45rem; flex: 1; }
 .p-brand { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
 .p-name { font-family: var(--f-ui); font-weight: 700; font-size: 1rem; line-height: 1.35; }
-.p-link { all: unset; cursor: pointer; font: inherit; color: inherit; }
-.p-link::after { content: ""; position: absolute; inset: 0; }
-.p-link:focus-visible::after { outline: 2px solid var(--gold); outline-offset: -2px; border-radius: var(--radius); }
 .p-rating { display: flex; align-items: center; gap: .45rem; font-size: .85rem; color: var(--ink-3); }
 .stars { position: relative; display: inline-block; line-height: 1; font-size: .95rem; letter-spacing: 2px; color: #D6D3D1; }
 .stars::before { content: "★★★★★"; }
@@ -340,7 +336,8 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
    the old .pm-overlay/.pm modal chrome). */
 .pm-inner { display: grid; grid-template-columns: 1fr 1.1fr; }
 .pm-media { background: #fff; display: grid; place-items: center; align-content: center; gap: 1rem; padding: 2.6rem; border-right: 1px solid var(--border); }
-.pm-media > img { max-height: 460px; object-fit: contain; }
+/* aspect-ratio reserves the hero image's box before it loads (no CLS on the info column) */
+.pm-media > img { width: 100%; aspect-ratio: 1; max-height: 460px; object-fit: contain; }
 .pm-thumbs { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
 .pm-thumb { width: 48px; height: 48px; padding: 5px; border-radius: var(--radius-sm); border: 1.5px solid var(--border-2); background: #fff; transition: var(--tr); }
 .pm-thumb img { width: 100%; height: 100%; object-fit: contain; }
@@ -380,8 +377,9 @@ html.js .rv.is-in { opacity: 1; transform: none; }
 }
 @media (max-width: 768px) {
   .section { padding: 64px 0; }
-  .nav { position: fixed; inset: 76px 0 auto 0; background: var(--card); border-bottom: 1px solid var(--border); flex-direction: column; padding: 1.4rem 5% 2rem; align-items: flex-start; gap: .6rem; transform: translateY(-130%); transition: transform .25s ease-out; box-shadow: var(--shadow-sm); }
-  .nav.open { transform: none; }
+  /* visibility rides along with the transform so closed-menu links can't be tabbed into */
+  .nav { position: fixed; inset: 76px 0 auto 0; background: var(--card); border-bottom: 1px solid var(--border); flex-direction: column; padding: 1.4rem 5% 2rem; align-items: flex-start; gap: .6rem; transform: translateY(-130%); visibility: hidden; transition: transform .25s ease-out, visibility 0s .25s; box-shadow: var(--shadow-sm); }
+  .nav.open { transform: none; visibility: visible; transition: transform .25s ease-out; }
   .nav a { padding: 6px 0; width: 100%; }
   .nav .btn { margin-top: .6rem; }
   .burger { display: block; }
@@ -390,6 +388,11 @@ html.js .rv.is-in { opacity: 1; transform: none; }
   .map-grid, .contact-grid { gap: 2rem; }
   .hero { padding: 64px 0 76px; }
   .bb-head { gap: .9rem; }
+  /* Brand jump-nav: one horizontally-scrollable row instead of 3-4 wrapped rows
+     eating the viewport under the sticky header. */
+  .shop-nav .chips { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; }
+  .shop-nav .chips::-webkit-scrollbar { display: none; }
+  .shop-nav .chip { flex: none; white-space: nowrap; }
 }
 @media (max-width: 480px) {
   .shop-grid, .featured-scroll { grid-template-columns: 1fr; }
@@ -426,12 +429,13 @@ html.js .rv.is-in { opacity: 1; transform: none; }
 .pdp-breadcrumb span[aria-hidden] { opacity: .5; }
 .pdp-breadcrumb .current { color: var(--ink); font-weight: 700; }
 
-/* Panel — plain card boundary (not a floating modal), reuses .pm-inner/.pm-media/.pm-info grid+column styling as-is */
-.pdp-panel {
-  border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); overflow: hidden;
+/* Panel — plain card boundary (not a floating modal), reuses .pm-inner/.pm-media/.pm-info grid+column styling as-is.
+   The pre-entrance hidden state is gated on html.js so a JS failure can never leave the product invisible. */
+.pdp-panel { border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); overflow: hidden; }
+html.js .pdp-panel {
   opacity: 0; transform: translateY(14px) scale(.985); transition: opacity .2s ease-out, transform .2s ease-out;
 }
-.pdp-panel.show { opacity: 1; transform: none; }
+html.js .pdp-panel.show { opacity: 1; transform: none; }
 
 /* Hero product image — entrance on load AND crossfade on variant switch share one rule
    (JS toggles the same opacity/scale state for both moments; .fading = "hidden" state).
@@ -441,10 +445,8 @@ html.js .rv.is-in { opacity: 1; transform: none; }
 
 .pdp-buy-row { display: flex; align-items: center; gap: 1.2rem; margin-top: auto; padding-top: .6rem; flex-wrap: wrap; }
 .pdp-price { font-family: var(--f-head); font-weight: 800; font-size: 1.85rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.pdp-price .list-price { font-size: 1.05rem; font-weight: 600; color: var(--ink-3); text-decoration: line-through; margin-right: .5rem; }
 .pdp-buy { padding: .9rem 2.6rem; }
 .pdp-buy:active { transform: scale(.97); }
-.pdp-trust-note { font-size: .78rem; color: var(--ink-3); margin-top: .5rem; flex-basis: 100%; }
 
 /* Variant chips */
 .variant-row { display: flex; flex-direction: column; gap: .5rem; margin: .3rem 0 .2rem; }
@@ -479,6 +481,8 @@ html.js .rv.is-in { opacity: 1; transform: none; }
 @media (min-width: 861px) { .sticky-cart-bar { display: none !important; } }
 @media (max-width: 860px) {
   .sticky-cart-bar { display: flex; }
+  /* Reserve room so the sticky bar never sits over the footer's last lines. */
+  .shop-page .site-footer { padding-bottom: 5.5rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
