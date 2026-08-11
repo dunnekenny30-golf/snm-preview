@@ -99,9 +99,61 @@
     const brands = D.brands;
     const half = Math.ceil(brands.length / 2);
     mq.innerHTML = row(brands.slice(0, half), "left") + row(brands.slice(half), "right");
-    mq.closest(".marquee").addEventListener("pointerdown", function (e) {
-      if (e.pointerType === "touch") this.classList.toggle("paused");
-    });
+    /* Swipeable marquee: JS drives the scroll (CSS keyframes are turned off below),
+       so a finger can drag either row, fling it, and auto-scroll resumes on release.
+       Falls back to the CSS animation when reduced-motion or old browsers. */
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "PointerEvent" in window) {
+      Array.prototype.forEach.call(mq.querySelectorAll(".mq-row"), function (rowEl) {
+        const track = rowEl.querySelector(".mq-track");
+        const dirRight = rowEl.classList.contains("mq-right");
+        track.style.animation = "none";
+        rowEl.style.touchAction = "pan-y";
+        rowEl.style.cursor = "grab";
+        let period = 0, x = 0, vx = 0, dragging = false, hover = false, moved = 0, lastX = 0, lastT = 0;
+        const measure = function () {
+          const dup = track.querySelector(".mq-dup");
+          period = dup ? dup.offsetLeft : track.scrollWidth / 4;
+        };
+        measure();
+        window.addEventListener("resize", measure);
+        const speed = function () { return period > 0 ? (2 * period) / (dirRight ? 60 : 48) : 40; };
+        if (dirRight) x = -period; /* right row starts shifted, drifts toward 0 like the old keyframes */
+        let prev = performance.now();
+        const frame = function (now) {
+          const dt = Math.min((now - prev) / 1000, 0.1);
+          prev = now;
+          if (!dragging) {
+            if (Math.abs(vx) > 1) { x += vx * dt; vx *= Math.pow(0.001, dt); } /* fling decay */
+            else if (!hover) x += (dirRight ? 1 : -1) * speed() * dt;
+          }
+          if (period > 0) { x = ((x % period) + period) % period - period; } /* wrap into [-period, 0) */
+          track.style.transform = "translateX(" + x + "px)";
+          requestAnimationFrame(frame);
+        };
+        requestAnimationFrame(frame);
+        rowEl.addEventListener("mouseenter", function () { hover = true; });
+        rowEl.addEventListener("mouseleave", function () { hover = false; });
+        rowEl.addEventListener("pointerdown", function (e) {
+          dragging = true; moved = 0; vx = 0; lastX = e.clientX; lastT = e.timeStamp;
+          rowEl.style.cursor = "grabbing";
+          rowEl.setPointerCapture(e.pointerId);
+        });
+        rowEl.addEventListener("pointermove", function (e) {
+          if (!dragging) return;
+          const dx = e.clientX - lastX;
+          moved += Math.abs(dx);
+          x += dx;
+          const dtms = e.timeStamp - lastT;
+          if (dtms > 0) vx = 0.8 * vx + 0.2 * (dx / (dtms / 1000));
+          lastX = e.clientX; lastT = e.timeStamp;
+        });
+        const release = function () { dragging = false; rowEl.style.cursor = "grab"; };
+        rowEl.addEventListener("pointerup", release);
+        rowEl.addEventListener("pointercancel", release);
+        /* a real drag shouldn't count as a tap on a brand tile */
+        rowEl.addEventListener("click", function (e) { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
+      });
+    }
   }
 
   /* ---------- Featured products (home) — owner-curated (Kenny, 2026-08-05) ----------
