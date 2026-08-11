@@ -43,7 +43,7 @@ window.SNM_DATA = {
    "category": "Shooting Sports",
    "order": 5,
    "hasProducts": true,
-   "logo": "gripster.svg",
+   "logo": "gripster.png",
    "productCount": 1
   },
   {
