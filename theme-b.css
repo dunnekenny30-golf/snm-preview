@@ -186,6 +186,7 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 }
 /* Full color by default (owner request 2026-08-05) — no grayscale-until-hover. */
 .brand-tile img { height: 56px; width: auto; max-width: 82%; object-fit: contain; }
+.bt-text { font-family: var(--f-head); font-weight: 800; font-size: 1.35rem; letter-spacing: .02em; color: var(--ink); text-align: center; line-height: 1.15; }
 .bt-sheen { position: absolute; top: 0; left: -60%; width: 40%; height: 100%; transform: skewX(-18deg);
   background: linear-gradient(90deg, transparent, rgba(231, 178, 74, .38), transparent); transition: left .5s ease; }
 .brand-tile:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
@@ -277,6 +278,7 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); ou
 .brand-block.thin { background: var(--bg-soft); border-radius: var(--radius); padding: 3.5rem 1.5rem 2.5rem; margin-bottom: 1rem; }
 .bb-head { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.6rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
 .bb-logo { height: 52px; width: auto; max-width: 160px; object-fit: contain; }
+.bb-logo-text { font-family: var(--f-head); font-weight: 800; font-size: 1.4rem; letter-spacing: .02em; color: var(--ink); }
 .bb-name { font-size: 1.55rem; }
 .bb-count { font-family: var(--f-ui); font-size: .82rem; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
 .shop-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }

@@ -83,7 +83,9 @@
         '<a class="brand-tile" href="' + SHOP_URL + (b.hasProducts ? "#brand-" + b.slug : "") + '"' +
         (clone ? ' tabindex="-1" aria-hidden="true"' : ' aria-label="' + esc(b.name) + '"') + ">" +
         '<span class="bt-sheen" aria-hidden="true"></span>' +
-        '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '"></a>'
+        (b.logo
+          ? '<img src="logos/' + (b.logo || b.slug + '.svg') + '" alt="' + (clone ? "" : esc(b.name) + " logo") + '">'
+          : '<span class="bt-text">' + esc(b.name) + '</span>') + "</a>"
       );
     };
     /* Each row = one real strip + three aria-hidden clones. The clones give the track
@@ -195,7 +197,9 @@
         return (
           '<section class="brand-block rv' + (items.length <= 2 ? " thin" : "") + '" id="brand-' + esc(b.slug) + '">' +
           '<div class="bb-head">' +
-          '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">' +
+          (b.logo
+            ? '<img class="bb-logo" src="logos/' + esc(b.logo || b.slug + '.svg') + '" alt="' + esc(b.name) + ' logo">'
+            : '<span class="bb-logo-text">' + esc(b.name) + '</span>') +
           '<div><h2 class="bb-name">' + esc(b.name) + "</h2>" +
           '<span class="bb-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></div>" +
           "</div>" +
