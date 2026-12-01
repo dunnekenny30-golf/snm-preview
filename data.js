@@ -115,7 +115,7 @@ window.SNM_DATA = {
    "category": "Ski & Snowboard",
    "order": 13,
    "hasProducts": true,
-   "logo": null,
+   "logo": "toko.svg",
    "productCount": 15
   },
   {
@@ -124,7 +124,7 @@ window.SNM_DATA = {
    "category": "Shooting Targets",
    "order": 14,
    "hasProducts": true,
-   "logo": null,
+   "logo": "shooting-targets-usa.jpg",
    "productCount": 13
   },
   {
@@ -133,7 +133,7 @@ window.SNM_DATA = {
    "category": "Climbing & Fitness",
    "order": 15,
    "hasProducts": true,
-   "logo": null,
+   "logo": "nature-climbing.png",
    "productCount": 8
   },
   {
@@ -142,7 +142,7 @@ window.SNM_DATA = {
    "category": "Tactical Gear",
    "order": 16,
    "hasProducts": true,
-   "logo": null,
+   "logo": "texas-defense-group.png",
    "productCount": 3
   },
   {
@@ -151,7 +151,7 @@ window.SNM_DATA = {
    "category": "Firearm & Blade Care",
    "order": 17,
    "hasProducts": true,
-   "logo": null,
+   "logo": "r-tool.png",
    "productCount": 1
   },
   {
@@ -160,7 +160,7 @@ window.SNM_DATA = {
    "category": "Sports Supplements",
    "order": 18,
    "hasProducts": true,
-   "logo": null,
+   "logo": "aml.jpg",
    "productCount": 2
   },
   {
@@ -178,7 +178,7 @@ window.SNM_DATA = {
    "category": "Tactical Gear",
    "order": 20,
    "hasProducts": true,
-   "logo": null,
+   "logo": "allied-threads.png",
    "productCount": 3
   },
   {
@@ -187,7 +187,7 @@ window.SNM_DATA = {
    "category": "Body Care",
    "order": 21,
    "hasProducts": true,
-   "logo": null,
+   "logo": "fresh-dry-feet.png",
    "productCount": 1
   },
   {
