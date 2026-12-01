@@ -101,6 +101,23 @@
   text-transform: uppercase; color: var(--gold-ink); margin-bottom: .8rem;
 }
 
+/* Numbered pillars (strategy list) */
+.pillars { list-style: none; display: grid; gap: .9rem; counter-reset: pillar; }
+.pillars li { position: relative; padding-left: 2.1rem; color: var(--ink-2); font-size: .97rem; }
+.pillars li::before {
+  counter-increment: pillar; content: counter(pillar);
+  position: absolute; left: 0; top: .05em;
+  font-family: var(--f-head); font-weight: 800; font-size: .95rem; color: var(--gold-ink);
+}
+
+/* Before / after strip */
+.ba-strip { display: flex; align-items: center; gap: 1.6rem; margin: 2.2rem 0 0; max-width: 720px; }
+.ba-strip .ba-cell { display: flex; flex-direction: column; gap: .15rem; }
+.ba-strip .ba-label { font-family: var(--f-ui); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+.ba-strip .ba-num { font-family: var(--f-head); font-weight: 800; font-size: 1.9rem; letter-spacing: -.02em; color: var(--gold-ink); font-variant-numeric: tabular-nums; }
+.ba-strip .ba-cap { font-size: .9rem; color: var(--ink-2); }
+.ba-strip .ba-arrow { font-size: 1.6rem; color: var(--gold); font-weight: 800; }
+
 /* Data footnote */
 .data-note { font-size: .85rem; color: var(--ink-3); margin-top: 2.5rem; }
 
@@ -158,8 +175,8 @@
       <article class="featured-card rv" aria-label="Featured case study: Gun Butter">
         <div class="featured-num">
           <div class="brand">Gun Butter</div>
-          <div class="big">$223K</div>
-          <div class="cap">in Amazon sales, 11 months &mdash; 9,410 units sold, ~70% organic</div>
+          <div class="big">$224K</div>
+          <div class="cap">in Amazon sales, 11 months &mdash; 9,464 units sold, ~70% organic</div>
           <div class="meta">Gun Care &middot; 2026 &middot; Exclusive Amazon seller</div>
         </div>
         <div class="featured-copy">
@@ -171,8 +188,8 @@
 
       <div class="stat-grid" style="margin-top: 2.5rem;">
         <div class="stat-card rv">
-          <div class="num">$223K</div>
-          <p class="what">Gun Butter Amazon sales &mdash; 9,410 units, ~70% organic</p>
+          <div class="num">$224K</div>
+          <p class="what">Gun Butter Amazon sales &mdash; 9,464 units, ~70% organic</p>
           <div class="tag"><span>Gun Care</span><span>2026</span></div>
         </div>
         <div class="stat-card rv">
@@ -186,8 +203,8 @@
           <div class="tag"><span>Shooting Sports</span><span>2026</span></div>
         </div>
         <div class="stat-card rv">
-          <div class="num">$82K</div>
-          <p class="what">SnapPoint sales &mdash; 692 units and 643 orders in November alone</p>
+          <div class="num">$83K</div>
+          <p class="what">SnapPoint sales &mdash; 770 units and 712 orders in November alone</p>
           <div class="tag"><span>Shooting Sports</span><span>2026</span></div>
         </div>
         <div class="stat-card rv">
@@ -212,7 +229,7 @@
         </div>
       </div>
 
-      <p class="data-note rv">Sales figures are Amazon sales, January 1 &ndash; November 29, 2026. ACOS is ad spend as a share of ad-attributed sales. &ldquo;Organic&rdquo; means sales not attributed to advertising.</p>
+      <p class="data-note rv">Sales figures are Amazon sales, January 1 &ndash; November 30, 2026, verified in Sellerboard. ACOS is ad spend as a share of ad-attributed sales. &ldquo;Organic&rdquo; means sales not attributed to advertising.</p>
     </div>
   </section>
 
@@ -221,26 +238,56 @@
     <div class="container">
       <article class="case-article" id="gun-butter">
         <div class="section-head rv" style="margin-bottom: 0;">
-          <div class="eyebrow">Gun Care &middot; 2026</div>
+          <div class="eyebrow">Gun Care &middot; Jan&ndash;Nov 2026 &middot; Exclusive Amazon seller</div>
           <h2>Gun Butter</h2>
         </div>
-        <p class="result-line rv"><em>$223,097</em> in Amazon sales. <em>9,410 units</em> sold. <em>~70% organic.</em> January &ndash; November 2026.</p>
+        <p class="result-line rv"><em>$224,334</em> in Amazon sales. <em>9,464 units</em> sold. <em>~70% organic.</em> Best month: November, <em>$30,527</em>.</p>
         <div class="case-body">
           <div class="rv">
             <div class="col-head">Situation</div>
-            <p>Gun Butter is a gun-lubricant brand. Sales N More is the exclusive Amazon seller. The two volume drivers are the Needle Oiler and the Pen Oiler, with Knife Butter and Trigger Grease alongside.</p>
+            <p>Gun Butter is a gun-lubricant brand, and Sales N More is its exclusive Amazon seller. The brand started 2026 at $5,423 in January sales. The two volume drivers are the Needle Oiler and the Pen Oiler, with Knife Butter and Trigger Grease alongside.</p>
           </div>
           <div class="rv">
             <div class="col-head">What we did</div>
-            <p>Full Amazon operation: listings, pricing held at the 90-day market (Needle $27.99 vs. a $28.08 average &mdash; no headroom, so no raise), PPC managed inside a 10% blended ACOS guardrail, and restock discipline on the two drivers. We measure exactly how much of the volume is organic &mdash; in November 2026 we ran a clean ads pause test to prove it.</p>
+            <ol class="pillars">
+              <li><strong>Built the listings around the two drivers.</strong> Needle Oiler and Pen Oiler lead the catalog; Knife Butter and Trigger Grease fill it out.</li>
+              <li><strong>Advertised across Sponsored Products and Sponsored Brands.</strong> Full-funnel coverage on the products that convert.</li>
+              <li><strong>Held pricing at market on the drivers.</strong> No race to the bottom, no premium the market won&rsquo;t pay.</li>
+              <li><strong>Kept the drivers in stock.</strong> Restock discipline on the two products that carry the brand, so a stock-out never costs the month.</li>
+            </ol>
           </div>
+        </div>
+        <div class="ba-strip rv">
+          <div class="ba-cell">
+            <span class="ba-label">January 2026</span>
+            <span class="ba-num">$5,423</span>
+            <span class="ba-cap">291 units</span>
+          </div>
+          <div class="ba-arrow">&rarr;</div>
+          <div class="ba-cell">
+            <span class="ba-label">November 2026</span>
+            <span class="ba-num">$30,527</span>
+            <span class="ba-cap">1,289 units</span>
+          </div>
+        </div>
+        <div class="case-body" style="margin-top: 2.2rem;">
           <div class="rv">
             <div class="col-head">Results</div>
             <ul>
-              <li>$223,097 in sales / 9,410 units, January 1 &ndash; November 29, 2026</li>
-              <li>~70% of sales organic &mdash; the brand sells on its listing strength, not ad spend</li>
-              <li>Pricing held at the 90-day market: Needle Oiler $27.99 vs. a $28.08 average</li>
-              <li>November 2026: all Gun Butter ads paused to measure the organic share cleanly</li>
+              <li>$224,334 in sales / 9,464 units, January 1 &ndash; November 30, 2026</li>
+              <li>Best month: November 2026, $30,527 / 1,289 units</li>
+              <li>Second half up 18% on the first half ($121,223 vs. $103,111)</li>
+              <li>Needle Oiler: $156,793 / 5,635 units &mdash; 70% of the brand&rsquo;s sales</li>
+              <li>Pen Oiler: $40,898 / 2,530 units</li>
+              <li>~70% of sales organic ($156,676 of $224,334) &mdash; the brand sells on its listing strength, not ad spend</li>
+            </ul>
+          </div>
+          <div class="rv">
+            <div class="col-head">Key wins</div>
+            <ul>
+              <li>November was the best month of the year &mdash; $30,527, up from $5,423 in January</li>
+              <li>One product, the Needle Oiler, carries 70% of the brand</li>
+              <li>~70% organic: the listings do the selling, ads add the rest</li>
             </ul>
           </div>
         </div>
@@ -249,25 +296,56 @@
       <!-- Full case study 2 — SnapPoint -->
       <article class="case-article" id="snappoint">
         <div class="section-head rv" style="margin-bottom: 0;">
-          <div class="eyebrow">Shooting Sports &middot; 2026</div>
+          <div class="eyebrow">Shooting Sports &middot; 2026 &middot; Full Amazon operation</div>
           <h2>SnapPoint</h2>
         </div>
-        <p class="result-line rv"><em>$82,078</em> in Amazon sales, Jan&ndash;Nov 2026. November alone: <em>$23,790</em> in sales, <em>692 units</em>, <em>643 orders</em>.</p>
+        <p class="result-line rv"><em>$83,260</em> in Amazon sales since launch. Best month: October, <em>$28,912</em>. November: <em>$26,450</em> &mdash; 770 units, 712 orders.</p>
         <div class="case-body">
           <div class="rv">
             <div class="col-head">Situation</div>
-            <p>SnapPoint makes snap caps, dummy rounds, and MagBlocks for dry-fire training. Sales N More runs its Amazon channel end to end &mdash; listings, pricing, ads, and restock &mdash; working direct with the brand&rsquo;s team.</p>
+            <p>SnapPoint makes dry-fire dummy rounds &mdash; snap caps &mdash; and MagBlock magazine inserts for dry-fire training. Sales N More runs its Amazon channel end to end, working direct with the brand&rsquo;s team. The first Amazon sale came in July 2026: $415. The dummy rounds are the business &mdash; 614 of the 770 units sold in November were dummy rounds.</p>
           </div>
           <div class="rv">
             <div class="col-head">What we did</div>
-            <p>Built out the catalog (MagBlock combo listing, 147gr Blue), fixed listing foundations (title and browse-node corrections to put snap caps in Foam Ammunition, where buyers actually browse), and kept the two best sellers in stock through a monthly reorder cadence with the supplier.</p>
+            <ol class="pillars">
+              <li><strong>Built the dummy-round catalog first.</strong> 115gr, 124gr and 147gr in Blue and Orange, plus .357, .38, .40, .45, .380 and 10mm &mdash; the full dry-fire range, not one SKU.</li>
+              <li><strong>Fixed the listing foundations.</strong> Titles rebuilt and the browse node moved to Foam Ammunition, where dry-fire buyers actually browse.</li>
+              <li><strong>Kept the MagBlock as the supporting line.</strong> The 5-pack insert rides alongside the dummy rounds instead of competing with them.</li>
+              <li><strong>Kept the best sellers in stock.</strong> A monthly reorder cadence with the supplier, so the lead lines never go dark.</li>
+            </ol>
           </div>
+        </div>
+        <div class="ba-strip rv">
+          <div class="ba-cell">
+            <span class="ba-label">July 2026 &mdash; launch month</span>
+            <span class="ba-num">$415</span>
+            <span class="ba-cap">13 units</span>
+          </div>
+          <div class="ba-arrow">&rarr;</div>
+          <div class="ba-cell">
+            <span class="ba-label">October 2026 &mdash; best month</span>
+            <span class="ba-num">$28,912</span>
+            <span class="ba-cap">842 units</span>
+          </div>
+        </div>
+        <div class="case-body" style="margin-top: 2.2rem;">
           <div class="rv">
             <div class="col-head">Results</div>
             <ul>
-              <li>Year to date (Jan 1 &ndash; Nov 29, 2026): $82,078 in sales</li>
-              <li>November 2026: $23,790 in sales / 692 units / 643 orders &mdash; about 5% of the whole account&rsquo;s month, from one shooting-sports brand</li>
-              <li>Best lines: 124gr Blue (169 units in November) and MagBlock Blue 5-pack (125 units in November)</li>
+              <li>Since launch (Jul 1 &ndash; Nov 30, 2026): $83,260 in sales / 2,471 units</li>
+              <li>Best month: October 2026, $28,912 / 842 units</li>
+              <li>November 2026: $26,450 / 770 units / 712 orders</li>
+              <li>Dummy rounds: $21,867 / 614 units in November &mdash; 80% of the month&rsquo;s units</li>
+              <li>MagBlock: $4,582 / 156 units in November</li>
+              <li>Lead line: 124gr Blue, 171 units in November</li>
+            </ul>
+          </div>
+          <div class="rv">
+            <div class="col-head">Key wins</div>
+            <ul>
+              <li>From $415 in the launch month to a $28,912 peak month in four months</li>
+              <li>Dummy rounds carry the brand: 80% of November units</li>
+              <li>124gr Blue is the lead line &mdash; 171 units in November</li>
             </ul>
           </div>
         </div>
