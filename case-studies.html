@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Studies | Sales N More</title>
+<meta name="description" content="Selected Sales N More brand partnerships — real Amazon sales numbers and the strategies behind them. Gun Butter, SnapPoint, Goon Tape and more.">
+<link rel="canonical" href="https://www.salesnmorellc.com/case-studies.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.salesnmorellc.com/case-studies.html">
+<meta property="og:title" content="Case Studies | Sales N More">
+<meta property="og:description" content="The numbers do the talking. Selected brand partnerships — real Amazon sales, real strategies.">
+<meta property="og:image" content="https://www.salesnmorellc.com/assets/logo-header-800.png">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" id="theme-css" href="theme-b.css?v=9">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Case Studies | Sales N More",
+  "url": "https://www.salesnmorellc.com/case-studies.html",
+  "description": "Selected Sales N More brand partnerships — real Amazon sales numbers and the strategies behind them."
+}
+</script>
+<style>
+/* ---- Case Studies page components (theme-b.css carries the base system) ---- */
+.cs-hero-sub { margin: 1.4rem 0 2rem; font-size: 1.13rem; color: var(--on-char-2); max-width: 560px; }
+
+/* Featured story card — white card with hard offset shadow, gold number */
+.featured-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow-pop);
+  display: grid; grid-template-columns: .9fr 1.1fr; overflow: hidden;
+}
+.featured-num {
+  background: var(--char); color: var(--on-char); padding: 2.6rem 2.4rem;
+  display: flex; flex-direction: column; justify-content: center; gap: .4rem;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 62px 62px;
+}
+.featured-num .big {
+  font-family: var(--f-head); font-weight: 800; font-size: clamp(2.6rem, 5vw, 3.6rem);
+  line-height: 1; letter-spacing: -.02em; color: var(--gold-bright); font-variant-numeric: tabular-nums;
+}
+.featured-num .cap { font-size: 1.02rem; color: var(--on-char-2); }
+.featured-num .brand {
+  font-family: var(--f-head); font-weight: 800; font-size: 1.35rem; letter-spacing: .02em;
+  text-transform: uppercase; color: #fff; margin-top: .8rem;
+}
+.featured-num .meta { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--on-char-3); font-weight: 700; }
+.featured-copy { padding: 2.6rem 2.4rem; display: flex; flex-direction: column; gap: 1rem; justify-content: center; }
+.featured-copy p { color: var(--ink-2); }
+.featured-copy .read-more { font-family: var(--f-ui); font-weight: 700; font-size: .9rem; color: var(--gold-ink); }
+.featured-copy .read-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Stat cards — 4-up grid, big gold-ink number, hairline card */
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+.stat-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.9rem; transition: transform var(--tr), box-shadow var(--tr), border-color var(--tr);
+}
+.stat-card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+.stat-card .num {
+  font-family: var(--f-head); font-weight: 800; font-size: 2.3rem; line-height: 1.05;
+  letter-spacing: -.02em; color: var(--gold-ink); font-variant-numeric: tabular-nums;
+}
+.stat-card .what { margin-top: .55rem; font-size: .97rem; color: var(--ink-2); }
+.stat-card .tag {
+  margin-top: 1rem; font-family: var(--f-ui); font-size: .7rem; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3);
+}
+.stat-card .tag span + span::before { content: " · "; color: var(--border-2); }
+
+/* Full case-study articles */
+.case-article { padding: 4.5rem 0; border-top: 1px solid var(--border); }
+.case-article:first-of-type { border-top: 0; padding-top: 1rem; }
+.case-article .result-line {
+  font-family: var(--f-head); font-weight: 800; font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  line-height: 1.2; letter-spacing: -.015em; margin: 1rem 0 2rem; max-width: 720px;
+}
+.case-article .result-line em { font-style: normal; color: var(--gold-ink); }
+.case-body { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 960px; }
+.case-body h3 { font-size: 1.05rem; margin-bottom: .6rem; }
+.case-body p, .case-body li { color: var(--ink-2); font-size: .97rem; }
+.case-body ul { list-style: none; display: grid; gap: .45rem; }
+.case-body ul li { position: relative; padding-left: 1.15rem; }
+.case-body ul li::before {
+  content: ""; position: absolute; left: 0; top: .5em; width: 7px; height: 7px;
+  border-radius: 1px; background: var(--gold);
+}
+.case-body .col-head {
+  font-family: var(--f-ui); font-size: .72rem; font-weight: 700; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--gold-ink); margin-bottom: .8rem;
+}
+
+/* Visible TBD placeholder — shown on the page until the facts are filled in */
+.tbd {
+  margin-top: 2.5rem; max-width: 960px; background: var(--gold-soft);
+  border: 1.5px dashed var(--gold); border-radius: var(--radius); padding: 1.4rem 1.6rem;
+}
+.tbd b { font-family: var(--f-ui); font-weight: 700; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); }
+.tbd ul { list-style: none; margin-top: .6rem; display: grid; gap: .3rem; }
+.tbd li { font-size: .93rem; color: var(--ink-2); }
+.tbd li::before { content: "☐ "; color: var(--gold-ink); font-weight: 700; }
+
+/* Data footnote */
+.data-note { font-size: .85rem; color: var(--ink-3); margin-top: 2.5rem; }
+
+@media (max-width: 1024px) {
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .featured-card { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .case-body { grid-template-columns: 1fr; gap: 1.6rem; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .featured-num, .featured-copy { padding: 1.8rem 1.5rem; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="assets/logo-header-800.png" alt="Sales N More"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#brands">Brands</a>
+      <a href="case-studies.html" class="active" aria-current="page">Case Studies</a>
+      <a href="shop.html">Shop</a>
+      <a class="btn btn-gold" href="index.html#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow rv">Case Studies</div>
+      <h1 class="rv">The numbers do<br>the <em>talking.</em></h1>
+      <p class="cs-hero-sub rv">Selected brand partnerships. The numbers and the strategies are real either way.</p>
+      <div class="hero-ctas rv">
+        <a class="btn btn-gold" href="index.html#contact">Partner With Us</a>
+        <a class="btn btn-outline" href="#stories">Read the Stories</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured + stat cards -->
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-head rv">
+        <div class="eyebrow">Featured</div>
+        <h2>Partnerships, by the numbers</h2>
+        <p>Every figure below is Amazon sales, January through November 2026, unless noted.</p>
+      </div>
+
+      <article class="featured-card rv" aria-label="Featured case study: Gun Butter">
+        <div class="featured-num">
+          <div class="brand">Gun Butter</div>
+          <div class="big">$223K</div>
+          <div class="cap">in Amazon sales, 11 months &mdash; 9,410 units sold, ~70% organic</div>
+          <div class="meta">Gun Care &middot; 2026 &middot; Partnership since [TBD]</div>
+        </div>
+        <div class="featured-copy">
+          <h3>From exclusive seller to the brand&rsquo;s Amazon engine</h3>
+          <p>Gun Butter is a gun-lubricant brand. Sales N More is its exclusive Amazon seller &mdash; listings, pricing, advertising, and restock on the two volume drivers, the Needle Oiler and the Pen Oiler, with Knife Butter and Trigger Grease alongside.</p>
+          <a class="read-more" href="#gun-butter">Read the full case study &rarr;</a>
+        </div>
+      </article>
+
+      <div class="stat-grid" style="margin-top: 2.5rem;">
+        <div class="stat-card rv">
+          <div class="num">$223K</div>
+          <p class="what">Gun Butter Amazon sales, Jan&ndash;Nov 2026</p>
+          <div class="tag"><span>Gun Care</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$181K</div>
+          <p class="what">Goon Tape Amazon sales &mdash; 8,276 units</p>
+          <div class="tag"><span>Sports Tape</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$175K</div>
+          <p class="what">Infinity Targets sales at 6.9% ad ACOS</p>
+          <div class="tag"><span>Shooting Sports</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$82K</div>
+          <p class="what">SnapPoint sales &mdash; 692 units in November alone</p>
+          <div class="tag"><span>Shooting Sports</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$153K</div>
+          <p class="what">Boulderball, our own climbing-game brand &mdash; Amazon + Shopify</p>
+          <div class="tag"><span>Climbing</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$75K</div>
+          <p class="what">TOKO sales, led by one flagship ASIN</p>
+          <div class="tag"><span>Ski Tuning</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$73K</div>
+          <p class="what">Squeaky Cheeks sales</p>
+          <div class="tag"><span>Personal Care</span><span>2026</span></div>
+        </div>
+        <div class="stat-card rv">
+          <div class="num">$1.1M</div>
+          <p class="what">Combined partnership sales, Jan&ndash;Nov 2026</p>
+          <div class="tag"><span>Portfolio</span><span>2026</span></div>
+        </div>
+      </div>
+
+      <p class="data-note rv">Sales figures are Amazon sales, January 1 &ndash; November 29, 2026. ACOS is ad spend as a share of ad-attributed sales. &ldquo;Organic&rdquo; means sales not attributed to advertising.</p>
+    </div>
+  </section>
+
+  <!-- Full case study 1 — Gun Butter -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <article class="case-article" id="gun-butter">
+        <div class="section-head rv" style="margin-bottom: 0;">
+          <div class="eyebrow">Gun Care &middot; 2026</div>
+          <h2>Gun Butter</h2>
+        </div>
+        <p class="result-line rv"><em>$223,097</em> in Amazon sales. <em>9,410 units</em> sold. <em>~70% organic.</em> January &ndash; November 2026.</p>
+        <div class="case-body">
+          <div class="rv">
+            <div class="col-head">Situation</div>
+            <p>Gun Butter is a gun-lubricant brand. Sales N More is the exclusive Amazon seller. The two volume drivers are the Needle Oiler and the Pen Oiler, with Knife Butter and Trigger Grease alongside.</p>
+          </div>
+          <div class="rv">
+            <div class="col-head">What we did</div>
+            <p>Full Amazon operation: listings, pricing held at the 90-day market (Needle $27.99 vs. a $28.08 average &mdash; no headroom, so no raise), PPC managed inside a 10% blended ACOS guardrail, and restock discipline on the two drivers. We measure exactly how much of the volume is organic &mdash; in November 2026 we ran a clean ads pause test to prove it.</p>
+          </div>
+          <div class="rv">
+            <div class="col-head">Results</div>
+            <ul>
+              <li>$223,097 in sales / 9,410 units, January 1 &ndash; November 29, 2026</li>
+              <li>~70% of sales organic &mdash; the brand sells on its listing strength, not ad spend</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="tbd rv" aria-label="Still to confirm before this story goes live">
+          <b>Before this story goes live</b>
+          <ul>
+            <li>Partnership start date &mdash; to be filled in</li>
+            <li>Pre-partnership baseline &mdash; was Gun Butter at $0 on Amazon before Sales N More? Do not claim it without verification</li>
+            <li>Brand-owner sign-off on naming Gun Butter</li>
+          </ul>
+        </aside>
+      </article>
+
+      <!-- Full case study 2 — SnapPoint -->
+      <article class="case-article" id="snappoint">
+        <div class="section-head rv" style="margin-bottom: 0;">
+          <div class="eyebrow">Shooting Sports &middot; 2026</div>
+          <h2>SnapPoint</h2>
+        </div>
+        <p class="result-line rv"><em>$82,078</em> in Amazon sales, Jan&ndash;Nov 2026. November alone: <em>$23,790</em> in sales, <em>692 units</em>, <em>643 orders</em>.</p>
+        <div class="case-body">
+          <div class="rv">
+            <div class="col-head">Situation</div>
+            <p>SnapPoint makes snap caps, dummy rounds, and MagBlocks for dry-fire training. Sales N More runs its Amazon channel end to end &mdash; listings, pricing, ads, and restock &mdash; working direct with the brand&rsquo;s team.</p>
+          </div>
+          <div class="rv">
+            <div class="col-head">What we did</div>
+            <p>Built out the catalog (MagBlock combo listing, 147gr Blue), fixed listing foundations (title and browse-node corrections to put snap caps in Foam Ammunition, where buyers actually browse), and kept the two best sellers in stock through a monthly reorder cadence with the supplier.</p>
+          </div>
+          <div class="rv">
+            <div class="col-head">Results</div>
+            <ul>
+              <li>Year to date (Jan 1 &ndash; Nov 29, 2026): $82,078 in sales</li>
+              <li>November 2026: $23,790 in sales / 692 units / 643 orders &mdash; about 5% of the whole account&rsquo;s month, from one shooting-sports brand</li>
+              <li>Best lines: 124gr Blue (169 units in November) and MagBlock Blue 5-pack (125 units in November)</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="tbd rv" aria-label="Still to confirm before this story goes live">
+          <b>Before this story goes live</b>
+          <ul>
+            <li>Partnership start date &mdash; to be filled in</li>
+            <li>Pre-partnership baseline &mdash; to be filled in</li>
+            <li>Confirm with Connor (SnapPoint) that naming + numbers are OK to show prospective brands</li>
+          </ul>
+        </aside>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section cta-band">
+    <div class="container cta-inner">
+      <div class="rv">
+        <h2>More solutions. <em>More success.</em></h2>
+        <p>Ready to grow? Let&rsquo;s talk about your product line.</p>
+      </div>
+      <a class="btn btn-gold rv" href="index.html#contact">Get in touch</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><img src="assets/logo-header-800.png" alt="Sales N More"></a>
+        <p class="footer-tag">More solutions. <em>More success.</em></p>
+        <a class="footer-mail" href="mailto:info@salesnmorellc.com">info@salesnmorellc.com</a>
+      </div>
+      <nav class="footer-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#brands">Brands</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <span>&copy; 2026 Sales N More LLC. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Minimal page script: burger menu + scroll reveal (mirrors the homepage pattern). */
+(function () {
+  document.documentElement.classList.add('js');
+  var burger = document.querySelector('.burger');
+  var nav = document.querySelector('.nav');
+  if (burger && nav) {
+    burger.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add('is-in'); });
+  }
+})();
+</script>
+</body>
+</html>
