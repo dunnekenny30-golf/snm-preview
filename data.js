@@ -205,7 +205,7 @@ window.SNM_DATA = {
    "category": "Tools & Hardware",
    "order": 23,
    "hasProducts": false,
-   "logo": null,
+   "logo": "crowne-tools.png",
    "productCount": 0
   },
   {
@@ -214,7 +214,7 @@ window.SNM_DATA = {
    "category": "Shooting Sports",
    "order": 24,
    "hasProducts": false,
-   "logo": null,
+   "logo": "dopespin.png",
    "productCount": 0
   }
  ],
