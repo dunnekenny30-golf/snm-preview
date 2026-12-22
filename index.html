@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" id="theme-css" href="theme-b.css?v=14">
+<link rel="stylesheet" id="theme-css" href="theme-b.css?v=15">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -248,18 +248,11 @@
         <a class="mail" href="mailto:info@salesnmorellc.com">info@salesnmorellc.com</a>
         <p class="contact-meta">Sales N More</p>
       </div>
-      <form class="form rv" id="contact-form" action="https://formsubmit.co/info@salesnmorellc.com" method="POST">
-        <input type="hidden" name="_subject" value="New inquiry — salesnmorellc.com">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <label>Name<input type="text" name="name" required autocomplete="name"></label>
-        <label>Email<input type="email" name="email" required autocomplete="email"></label>
-        <label>Company / Brand<input type="text" name="company" autocomplete="organization"></label>
-        <label>Message<textarea name="message" rows="4" required></textarea></label>
-        <button class="btn btn-gold" type="submit">Send message</button>
-        <p class="form-status" id="form-status" role="status" hidden></p>
-      </form>
+      <div class="form contact-card rv">
+        <h3>Email us</h3>
+        <p>Include your brand name, a link to your products and what you need help with. A real person will reply.</p>
+        <a class="btn btn-gold" href="mailto:info@salesnmorellc.com?subject=New%20inquiry%20from%20salesnmorellc.com">Email info@salesnmorellc.com</a>
+      </div>
     </div>
   </section>
 </main>
@@ -282,11 +275,12 @@
     </div>
     <div class="footer-note">
       <span>© 2026 Sales N More. All rights reserved.</span><span>Ayer, Massachusetts</span>
+      <span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></span>
     </div>
   </div>
 </footer>
 
 <script src="data.js?v=8"></script>
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>

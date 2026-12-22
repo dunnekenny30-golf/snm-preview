@@ -415,37 +415,6 @@
     }
   }
 
-  /* ---------- Contact form ----------
-     Posts to FormSubmit.co (no backend to host, no account needed to wire up —
-     first submission sends info@salesnmorellc.com a one-time confirmation link
-     to activate the address, per https://formsubmit.co). If the fetch fails
-     (offline, blocked, JS disabled), the form's own action/method attributes
-     still submit it as a normal POST + redirect, so nothing is form-only-JS. */
-  const form = $("#contact-form");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const st = $("#form-status");
-      const btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true;
-      st.hidden = false;
-      st.classList.remove("form-status--error");
-      st.textContent = "Sending…";
-      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
-        .then(function (res) {
-          if (!res.ok) throw new Error("bad status");
-          form.reset();
-          form.querySelectorAll("input, textarea").forEach(function (el) { el.disabled = true; });
-          st.textContent = "Thanks — your message was sent. We'll get back to you shortly.";
-        })
-        .catch(function () {
-          st.classList.add("form-status--error");
-          st.textContent = "Something went wrong sending that — please email info@salesnmorellc.com directly.";
-          btn.disabled = false;
-        });
-    });
-  }
-
   /* ---------- Mobile nav ---------- */
   const burger = $(".burger");
   if (burger) {
