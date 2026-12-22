@@ -169,7 +169,7 @@ window.SNM_DATA = {
    "category": "Shooting Sports",
    "order": 19,
    "hasProducts": true,
-   "logo": null,
+   "logo": "drill-index.png",
    "productCount": 1
   },
   {
@@ -196,8 +196,26 @@ window.SNM_DATA = {
    "category": "Firearm & Blade Care",
    "order": 22,
    "hasProducts": true,
-   "logo": null,
+   "logo": "pewtips.png",
    "productCount": 1
+  },
+  {
+   "name": "Crowne Tools",
+   "slug": "crowne-tools",
+   "category": "Tools & Hardware",
+   "order": 23,
+   "hasProducts": false,
+   "logo": null,
+   "productCount": 0
+  },
+  {
+   "name": "DopeSpin",
+   "slug": "dopespin",
+   "category": "Shooting Sports",
+   "order": 24,
+   "hasProducts": false,
+   "logo": null,
+   "productCount": 0
   }
  ],
  "products": [
