@@ -196,7 +196,7 @@ window.SNM_DATA = {
    "category": "Firearm & Blade Care",
    "order": 22,
    "hasProducts": true,
-   "logo": "pewtips.png",
+   "logo": "pewtips-v2.png",
    "productCount": 1
   },
   {
@@ -205,7 +205,7 @@ window.SNM_DATA = {
    "category": "Tools & Hardware",
    "order": 23,
    "hasProducts": false,
-   "logo": "crowne-tools.png",
+   "logo": "crowne-tools-v2.png",
    "productCount": 0
   },
   {
@@ -214,7 +214,7 @@ window.SNM_DATA = {
    "category": "Shooting Sports",
    "order": 24,
    "hasProducts": false,
-   "logo": "dopespin.png",
+   "logo": "dopespin-v2.png",
    "productCount": 0
   }
  ],
