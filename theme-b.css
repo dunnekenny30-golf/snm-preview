@@ -487,3 +487,28 @@ html.js .pdp-panel.show { opacity: 1; transform: none; }
   .pdp-panel, .pdp-panel .pm-media > img, .sticky-cart-bar { transition: none !important; opacity: 1 !important; transform: none !important; }
   .pdp-buy:active { transform: none !important; }
 }
+
+/* ===== Professional polish layer (Dec 22, 2026) ===== */
+:root{--radius:10px;--radius-sm:6px}
+body{font-size:16.5px}
+.container{max-width:1240px}
+.site-header{backdrop-filter:saturate(1.4) blur(10px);background:rgba(255,255,255,.92);box-shadow:0 1px 0 var(--border)}
+.btn{text-transform:none;letter-spacing:.01em;font-size:.95rem;padding:.85rem 1.6rem;border-radius:999px}
+.hero-proof{display:flex;gap:2.2rem;list-style:none;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);flex-wrap:wrap}
+.hero-proof li{display:flex;flex-direction:column;gap:.15rem}
+.hero-proof strong{font-size:1.35rem;font-weight:800;color:#fff;letter-spacing:-.01em}
+.hero-proof span{font-size:.82rem;color:var(--on-char-2);text-transform:uppercase;letter-spacing:.08em}
+.svc-card{border-radius:14px;box-shadow:0 1px 3px rgba(22,21,20,.06);transition:transform .2s ease,box-shadow .2s ease}
+.svc-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,21,20,.10)}
+.process-band{background:var(--bg-soft)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;list-style:none}
+.process-grid li{background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.6rem}
+.process-grid span{font-weight:800;color:var(--gold-ink);font-size:.85rem;letter-spacing:.14em}
+.process-grid h3{margin:.6rem 0 .4rem}
+.process-grid p{color:var(--ink-2);font-size:.95rem}
+.contact-meta{margin-top:1.2rem;color:var(--ink-2);line-height:1.7}
+.contact-meta a{color:var(--gold-ink);font-weight:600}
+.footer-note{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand-tile{border-radius:12px}
+@media(max-width:900px){.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.process-grid{grid-template-columns:1fr}.hero-proof{gap:1.4rem}}
