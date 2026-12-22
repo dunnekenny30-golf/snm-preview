@@ -532,3 +532,19 @@ body{font-size:16.5px}
 .faq-list p{color:var(--ink-2);margin-top:.6rem}
 @media(max-width:900px){.trust-grid{grid-template-columns:repeat(2,1fr)}.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.cat-grid{grid-template-columns:1fr}}
+
+/* Full ProStar-style build */
+.hero-promos{display:grid;gap:1rem}
+.promo-card{display:grid;grid-template-columns:130px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;align-items:center;transition:transform .2s ease,box-shadow .2s ease}
+.promo-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(22,21,20,.12)}
+.promo-card img{width:130px;height:130px;object-fit:contain;border-radius:12px;background:var(--bg-soft)}
+.promo-tag{color:var(--gold-ink);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}
+.promo-card h3{margin:.35rem 0}
+.promo-card p{color:var(--ink-2);margin-bottom:.6rem}
+.promo-cta{font-weight:700;color:var(--gold-ink)}
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.why-img{width:100%;border-radius:18px;object-fit:cover;max-height:440px}
+.why-checks{list-style:none;padding:0;margin:1.2rem 0;display:grid;gap:.55rem;font-weight:600}
+.why-checks li::before{content:"✓ ";color:var(--gold-ink);font-weight:800}
+.help-band{background:var(--bg-soft)}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr}.promo-card{grid-template-columns:96px 1fr}.promo-card img{width:96px;height:96px}}
